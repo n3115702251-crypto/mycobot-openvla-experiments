@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 720001,
+    "split": "train",
+    "shape": "cylinder-side",
+    "sampling": {
+      "direction": 0,
+      "yaw": 0
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-rounded-rim-20261113/episodes/train-cylinder-side-720001-c96d705e/episode.json",
+    "low_tick": 15,
+    "reference_phase": "descend",
+    "band": "clear",
+    "min_target_z_m": 0.005388556254074223
+  },
+  {
+    "seed": 720008,
+    "split": "train",
+    "shape": "cylinder-side",
+    "sampling": {
+      "direction": 4,
+      "yaw": 4
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-rounded-rim-20261113/episodes/train-cylinder-side-720008-6f4380d4/episode.json",
+    "low_tick": 31,
+    "reference_phase": "place",
+    "band": "middle",
+    "min_target_z_m": 0.0033288714997261742
+  },
+  {
+    "seed": 720012,
+    "split": "train",
+    "shape": "cylinder-side",
+    "sampling": {
+      "direction": 7,
+      "yaw": 1
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-rounded-rim-20261113/episodes/train-cylinder-side-720012-5b5111a9/episode.json",
+    "low_tick": 13,
+    "reference_phase": "descend",
+    "band": "low",
+    "min_target_z_m": 0.0007433415435815216
+  }
+]

@@ -1,0 +1,6 @@
+RESUME parallel expert comparison 46983
+START feedback
+RESULT feedback 0 [(680039, 'stalled_retreat'), (680041, 'stalled_retreat'), (680050, 'stalled_retreat'), (680164, 'stalled_retreat'), (680168, 'stalled_retreat'), (680169, 'stalled_retreat'), (680173, 'stalled_retreat'), (680177, 'stalled_retreat'), (680184, 'stalled_retreat'), (680190, 'stalled_retreat')]
+START original
+RESULT original 0 [(680039, 'object_did_not_lift'), (680041, 'stalled_retreat'), (680050, 'placed_and_stable'), (680164, 'object_did_not_lift'), (680168, 'placed_and_stable'), (680169, 'placed_and_stable'), (680173, 'placed_and_stable'), (680177, 'placed_and_stable'), (680184, 'placed_and_stable'), (680190, 'placed_and_stable')]
+DONE

@@ -1,0 +1,820 @@
+{
+  "definition": "mean masked action-token cross entropy including EOS",
+  "dataset_manifest": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-expert-filter-v2/rlds/dataset-manifest.json",
+  "sample_set": "heldout15",
+  "sample_seed": 25200,
+  "episode_seeds": [
+    2650024,
+    2650030,
+    2650015,
+    2640021,
+    2640020,
+    2640026,
+    2660011,
+    2660008,
+    2660001,
+    2670036,
+    2670037,
+    2670006,
+    2680103,
+    2680006,
+    2680049
+  ],
+  "episodes": 15,
+  "action_frames": 818,
+  "results": [
+    {
+      "checkpoint": "19200",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00019200",
+      "loss": 1.7668628495887906,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 465.39889907836914,
+          "loss": 0.9695810397466024
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 1918.7800979614258,
+          "loss": 2.998093903064728
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1445.4508571624756,
+          "loss": 2.0075706349478826
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1562.4275789260864,
+          "loss": 2.244867211100699
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1662.3679761886597,
+          "loss": 1.4531188603047724
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 374.92566299438477,
+          "loss": 0.7810951312383015
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 659.8570327758789,
+          "loss": 1.5562665867355634
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1289.6859397888184,
+          "loss": 2.303010606765747
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2183.456442832947,
+          "loss": 1.5596117448806763
+        }
+      }
+    },
+    {
+      "checkpoint": "21600",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00021600",
+      "loss": 1.9562241462740164,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 532.7634620666504,
+          "loss": 1.1099238793055217
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2187.0264892578125,
+          "loss": 3.417228889465332
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1583.7875080108643,
+          "loss": 2.1997048722373114
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1648.2592754364014,
+          "loss": 2.3681886141327606
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1831.5432996749878,
+          "loss": 1.6009993878277866
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 421.22134494781494,
+          "loss": 0.8775444686412811
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 685.1932010650635,
+          "loss": 1.6160217006251496
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1571.6938095092773,
+          "loss": 2.8065960884094237
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2340.042423248291,
+          "loss": 1.6714588737487792
+        }
+      }
+    },
+    {
+      "checkpoint": "25200",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00025200",
+      "loss": 2.1705336101845014,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 505.3637800216675,
+          "loss": 1.052841208378474
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2372.559371948242,
+          "loss": 3.7071240186691283
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1730.2881145477295,
+          "loss": 2.4031779368718467
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1961.1433246135712,
+          "loss": 2.817734661801108
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1886.2489862442017,
+          "loss": 1.6488190439197568
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 400.0892195701599,
+          "loss": 0.8335192074378331
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 743.5944185256958,
+          "loss": 1.7537604210511692
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1807.406307220459,
+          "loss": 3.227511262893677
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2797.278422355652,
+          "loss": 1.9980560159683227
+        }
+      }
+    },
+    {
+      "checkpoint": "26400-old",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00026400",
+      "loss": 2.333751798259017,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 627.8254556655884,
+          "loss": 1.3079696993033092
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2545.189712524414,
+          "loss": 3.976858925819397
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1855.8070182800293,
+          "loss": 2.5775097476111517
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 2148.5028018951416,
+          "loss": 3.086929313067732
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 2003.1795282363892,
+          "loss": 1.7510310561506899
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 502.66258811950684,
+          "loss": 1.0472137252489726
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 806.6833400726318,
+          "loss": 1.9025550473411128
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1987.3983840942383,
+          "loss": 3.548925685882568
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2794.8229389190674,
+          "loss": 1.9963020992279052
+        }
+      }
+    },
+    {
+      "checkpoint": "26400-new",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-retreat-training-25200/checkpoints/step-00026400",
+      "loss": 2.2911878582317846,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 632.8035869598389,
+          "loss": 1.3183408061663309
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2596.6905670166016,
+          "loss": 4.05732901096344
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1858.3289604187012,
+          "loss": 2.5810124450259737
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1917.9267177581787,
+          "loss": 2.755641835859452
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 2053.0579538345337,
+          "loss": 1.7946310785266903
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 456.63111877441406,
+          "loss": 0.9513148307800293
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 886.8734827041626,
+          "loss": 2.0916827422267987
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1838.4295806884766,
+          "loss": 3.282909965515137
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2752.7913761138916,
+          "loss": 1.9662795543670655
+        }
+      }
+    },
+    {
+      "checkpoint": "15600",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800/checkpoints/step-00015600",
+      "loss": 1.546462986827771,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 437.0758876800537,
+          "loss": 0.9105747660001119
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 1563.0017929077148,
+          "loss": 2.4421903014183046
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1265.563238143921,
+          "loss": 1.7577267196443347
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1328.6752758026123,
+          "loss": 1.9090162008658222
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1445.1354184150696,
+          "loss": 1.2632302608523336
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 310.2313461303711,
+          "loss": 0.6463153044382731
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 598.1700248718262,
+          "loss": 1.4107783605467599
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1082.333423614502,
+          "loss": 1.9327382564544677
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2089.8673782348633,
+          "loss": 1.4927624130249024
+        }
+      }
+    },
+    {
+      "checkpoint": "16800",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800/checkpoints/step-00016800",
+      "loss": 1.6512026370008883,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 498.3030652999878,
+          "loss": 1.0381313860416412
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 1746.6568756103516,
+          "loss": 2.7291513681411743
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1389.4300174713135,
+          "loss": 1.929763913154602
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1368.7122077941895,
+          "loss": 1.9665405284399273
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1579.1552209854126,
+          "loss": 1.3803804379243116
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 298.0226716995239,
+          "loss": 0.6208805660406749
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 648.9618549346924,
+          "loss": 1.5305704125818216
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1202.5454406738281,
+          "loss": 2.1474025726318358
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2073.682702064514,
+          "loss": 1.4812019300460815
+        }
+      }
+    },
+    {
+      "checkpoint": "18000",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00018000",
+      "loss": 1.6498889143426145,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 472.1322956085205,
+          "loss": 0.9836089491844178
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 1811.1709671020508,
+          "loss": 2.8299546360969545
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1348.6670188903809,
+          "loss": 1.8731486373477513
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1374.8002738952637,
+          "loss": 1.9752877498495167
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1563.4242191314697,
+          "loss": 1.3666295621778581
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 363.876259803772,
+          "loss": 0.7580755412578583
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 626.188817024231,
+          "loss": 1.4768604175099787
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1188.0378856658936,
+          "loss": 2.1214962244033813
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2048.575318336487,
+          "loss": 1.463268084526062
+        }
+      }
+    },
+    {
+      "checkpoint": "20400",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00020400",
+      "loss": 1.9358328446782305,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 505.46466398239136,
+          "loss": 1.0530513832966486
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2115.260940551758,
+          "loss": 3.3050952196121215
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1591.5414428710938,
+          "loss": 2.2104742262098522
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1672.697759628296,
+          "loss": 2.403301378776287
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1739.7140760421753,
+          "loss": 1.520729087449454
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 386.73148107528687,
+          "loss": 0.8056905855735143
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 713.5080127716064,
+          "loss": 1.6828019169141661
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1512.2727966308594,
+          "loss": 2.7004871368408203
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2430.898962020874,
+          "loss": 1.7363564014434814
+        }
+      }
+    },
+    {
+      "checkpoint": "22492",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00022492",
+      "loss": 2.1613871807865523,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 622.7559204101562,
+          "loss": 1.2974081675211588
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2407.070785522461,
+          "loss": 3.761048102378845
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1779.7995109558105,
+          "loss": 2.4719437652164036
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 1862.9132041931152,
+          "loss": 2.676599431311947
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 2033.3583374023438,
+          "loss": 1.777411134092958
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 393.70684909820557,
+          "loss": 0.8202226022879283
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 804.1023988723755,
+          "loss": 1.89646792186881
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1721.1150398254395,
+          "loss": 3.073419713973999
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2519.2956647872925,
+          "loss": 1.7994969034194945
+        }
+      }
+    },
+    {
+      "checkpoint": "22800",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00022800",
+      "loss": 2.3376502062405815,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 620.1261796951294,
+          "loss": 1.2919295410315195
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2573.5911560058594,
+          "loss": 4.021236181259155
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 2061.735164642334,
+          "loss": 2.8635210620032416
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 2019.455958366394,
+          "loss": 2.901517181560911
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1999.1579523086548,
+          "loss": 1.7475156925774955
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 388.85060691833496,
+          "loss": 0.8101054310798645
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 810.5098705291748,
+          "loss": 1.9115798833235256
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1894.1909637451172,
+          "loss": 3.3824838638305663
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2929.965097427368,
+          "loss": 2.09283221244812
+        }
+      }
+    },
+    {
+      "checkpoint": "24000",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00024000",
+      "loss": 2.256959991561463,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 694.1606941223145,
+          "loss": 1.4461681127548218
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2460.300033569336,
+          "loss": 3.8442188024520876
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 1863.7377662658691,
+          "loss": 2.588524675369263
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 2046.7404172420502,
+          "loss": 2.940718990290302
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 1969.7509183883667,
+          "loss": 1.7218102433464744
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 435.6950640678406,
+          "loss": 0.9076980501413345
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 799.5544204711914,
+          "loss": 1.885741557715074
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1788.5506553649902,
+          "loss": 3.1938404560089113
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2711.056215286255,
+          "loss": 1.9364687252044677
+        }
+      }
+    },
+    {
+      "checkpoint": "26944",
+      "path": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00026944",
+      "loss": 2.369650948382823,
+      "by_phase": {
+        "close": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 634.1301193237305,
+          "loss": 1.3211044152577718
+        },
+        "descend": {
+          "frames": 80,
+          "tokens": 640,
+          "total": 2582.9559020996094,
+          "loss": 4.03586859703064
+        },
+        "lift": {
+          "frames": 90,
+          "tokens": 720,
+          "total": 2007.0724296569824,
+          "loss": 2.787600596745809
+        },
+        "place": {
+          "frames": 87,
+          "tokens": 696,
+          "total": 2135.416275501251,
+          "loss": 3.0681268326167404
+        },
+        "pregrasp": {
+          "frames": 143,
+          "tokens": 1144,
+          "total": 2131.5629262924194,
+          "loss": 1.8632543061996674
+        },
+        "release": {
+          "frames": 60,
+          "tokens": 480,
+          "total": 450.6289749145508,
+          "loss": 0.9388103644053142
+        },
+        "retreat": {
+          "frames": 53,
+          "tokens": 424,
+          "total": 760.9617500305176,
+          "loss": 1.7947211085625414
+        },
+        "transfer": {
+          "frames": 70,
+          "tokens": 560,
+          "total": 1896.5857315063477,
+          "loss": 3.3867602348327637
+        },
+        "transfer_via": {
+          "frames": 175,
+          "tokens": 1400,
+          "total": 2907.6816968917847,
+          "loss": 2.0769154977798463
+        }
+      }
+    }
+  ]
+}

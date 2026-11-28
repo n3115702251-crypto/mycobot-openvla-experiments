@@ -1,0 +1,8 @@
+2026-11-16T00:09:07+08:00 TRAINING_LIMIT_SET 19200 12157
+QUEUE_UPDATED 19200_ONLY
+2026-11-16T00:24:15+08:00 TRAINING_LIMIT_SET 19200 12157
+2026-11-16T00:34:03+08:00 TRAINING_LIMIT_COMPLETE 19200 /root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00019200
+2026-11-16T00:34:03+08:00 EVAL_START acceptance-19200-10 10 1 33977
+2026-11-16T00:56:13+08:00 EVAL_COMPLETE acceptance-19200-10 {'cube': (2, 2), 'box': (1, 2), 'cylinder': (1, 2), 'cylinder-side': (2, 2), 'sphere': (1, 2)}
+2026-11-16T00:56:13+08:00 GROUP_VERIFIED 19200 7 10 /root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800-19200-eval/acceptance-19200-10/summary.json
+2026-11-16T00:56:13+08:00 REQUESTED_GROUP_VERIFIED

@@ -1,0 +1,63 @@
+{
+  "resolution": [
+    1280,
+    960
+  ],
+  "look_at": [
+    0.155,
+    0,
+    0.075
+  ],
+  "scene_seed": 2520208,
+  "shape": "box",
+  "candidates": [
+    {
+      "id": "near10-down50",
+      "position": [
+        0.46,
+        0,
+        0.37
+      ]
+    },
+    {
+      "id": "near10-down60",
+      "position": [
+        0.46,
+        0,
+        0.36
+      ]
+    },
+    {
+      "id": "near10-down70",
+      "position": [
+        0.46,
+        0,
+        0.35
+      ]
+    },
+    {
+      "id": "near10-down80",
+      "position": [
+        0.46,
+        0,
+        0.34
+      ]
+    },
+    {
+      "id": "near10-down90",
+      "position": [
+        0.46,
+        0,
+        0.33
+      ]
+    },
+    {
+      "id": "near10-down100",
+      "position": [
+        0.46,
+        0,
+        0.32
+      ]
+    }
+  ]
+}

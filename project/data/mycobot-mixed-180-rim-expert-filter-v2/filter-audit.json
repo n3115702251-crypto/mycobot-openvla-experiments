@@ -1,0 +1,132 @@
+{
+  "source_manifest": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-train-clean-v3/rlds/dataset-manifest.json",
+  "counts_before": {
+    "test": 150,
+    "train": 1405,
+    "validation": 15
+  },
+  "counts_after": {
+    "test": 150,
+    "train": 1061,
+    "validation": 15
+  },
+  "rules": {
+    "preclose_xy_displacement_mm": 6.0,
+    "first_close_xy_error_mm": 8.0
+  },
+  "excluded_total": 344,
+  "kept_train": 1061,
+  "groups": [
+    {
+      "shape": "box",
+      "rim": "flat",
+      "excluded": 82,
+      "preclose_object_shift": 82,
+      "off_center_first_close": 59,
+      "kept": 264
+    },
+    {
+      "shape": "cube",
+      "rim": "flat",
+      "excluded": 45,
+      "preclose_object_shift": 45,
+      "off_center_first_close": 32,
+      "kept": 139
+    },
+    {
+      "shape": "cylinder",
+      "rim": "flat",
+      "kept": 132,
+      "excluded": 31,
+      "preclose_object_shift": 31,
+      "off_center_first_close": 22
+    },
+    {
+      "shape": "cylinder-side",
+      "rim": "flat",
+      "kept": 129,
+      "excluded": 70,
+      "preclose_object_shift": 70,
+      "off_center_first_close": 38
+    },
+    {
+      "shape": "cylinder-side",
+      "rim": "rounded",
+      "kept": 61,
+      "excluded": 39,
+      "preclose_object_shift": 39,
+      "off_center_first_close": 22
+    },
+    {
+      "shape": "sphere",
+      "rim": "flat",
+      "kept": 186,
+      "excluded": 77,
+      "preclose_object_shift": 76,
+      "off_center_first_close": 60,
+      "sphere_outside_target_at_release_and_end": 1
+    },
+    {
+      "shape": "sphere",
+      "rim": "rounded",
+      "kept": 150
+    }
+  ],
+  "counts_by_criterion": {
+    "preclose_object_shift": 343,
+    "off_center_first_close": 233,
+    "sphere_outside_target_at_release_and_end": 1
+  },
+  "both_criteria": 233,
+  "missing_sampling_bins": [],
+  "samples_user_flagged": [
+    {
+      "seed": 650288,
+      "shape": "box",
+      "rim": "flat",
+      "status": "excluded",
+      "flags": "preclose_object_shift|off_center_first_close",
+      "preclose_peak_mm": 15.603,
+      "preclose_peak_s": 3.4,
+      "first_close_error_mm": 11.648,
+      "first_close_s": 3.6,
+      "direction": 2,
+      "yaw_bin": 5,
+      "frames": 49,
+      "episode": "data/mycobot-advanced-180-20261112/episodes/train-box-650288-5bbf4d7f"
+    },
+    {
+      "seed": 640043,
+      "shape": "cube",
+      "rim": "flat",
+      "status": "excluded",
+      "flags": "preclose_object_shift",
+      "preclose_peak_mm": 8.1021,
+      "preclose_peak_s": 3.0,
+      "first_close_error_mm": 6.8926,
+      "first_close_s": 3.4,
+      "direction": 1,
+      "yaw_bin": null,
+      "frames": 56,
+      "episode": "data/mycobot-advanced-180-20261112/episodes/train-cube-640043-3079e073"
+    },
+    {
+      "seed": 720065,
+      "shape": "cylinder-side",
+      "rim": "rounded",
+      "status": "excluded",
+      "flags": "preclose_object_shift",
+      "preclose_peak_mm": 13.4333,
+      "preclose_peak_s": 2.8,
+      "first_close_error_mm": 5.86,
+      "first_close_s": 3.0,
+      "direction": 0,
+      "yaw_bin": 0,
+      "frames": 46,
+      "episode": "data/mycobot-rounded-rim-20261113/episodes/train-cylinder-side-720065-1a56a67e"
+    }
+  ],
+  "additional_exclusions": {
+    "680075": "sphere_outside_target_at_release_and_end"
+  }
+}

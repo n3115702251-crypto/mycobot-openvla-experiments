@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-28",
+  "source_root": "/root/autodl-tmp/vla-project",
+  "repositories": {
+    "dataset": "jklrc/mycobot-openvla-experiments",
+    "model": "jklrc/mycobot-openvla-adapters"
+  },
+  "checkpoint_count": 41,
+  "resume_count": 3,
+  "logical_aliases": 145174,
+  "files": {
+    "dataset": {
+      "files": 157056,
+      "bytes": 45111062793
+    },
+    "model": {
+      "files": 498,
+      "bytes": 21272805936
+    }
+  },
+  "episodes": 3396
+}

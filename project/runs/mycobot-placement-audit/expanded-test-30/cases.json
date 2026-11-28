@@ -1,0 +1,152 @@
+[
+  {
+    "shape": "cube",
+    "seed": 2520100,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "box",
+    "seed": 2520200,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520300,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520101,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520201,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520301,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520102,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "box",
+    "seed": 2520202,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520302,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520103,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520203,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520303,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520104,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "box",
+    "seed": 2520204,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520304,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520105,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520205,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520305,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520106,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "box",
+    "seed": 2520206,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520306,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520107,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520207,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520307,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520108,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "box",
+    "seed": 2520208,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520308,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cube",
+    "seed": 2520109,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520209,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2520309,
+    "appearance": "everyday"
+  }
+]

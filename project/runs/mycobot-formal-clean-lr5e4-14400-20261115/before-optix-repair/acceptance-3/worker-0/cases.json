@@ -1,0 +1,32 @@
+[
+  {
+    "split": "validation",
+    "shape": "cube",
+    "seed": 1800000,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "box",
+    "seed": 1801002,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 4,
+      "yaw": 2
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "cylinder-side",
+    "seed": 1803000,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 6,
+      "yaw": 0
+    }
+  }
+]

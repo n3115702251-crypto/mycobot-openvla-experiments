@@ -1,0 +1,46 @@
+{"time": "2026-11-09T08:42:45.828229+00:00", "event": "BATCH_START", "batch": "cylinder-everyday-top-up", "try_number": 1, "missing": 2, "command": ["/root/autodl-tmp/vla-project/tools/collect_mycobot.sh", "--split", "train", "--shape", "cylinder", "--appearance", "everyday", "--seed", "950000", "--count", "2", "--max-attempts", "12", "--output", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/top-up"]}
+{"time": "2026-11-09T08:43:36.835841+00:00", "event": "BATCH_COMPLETE", "batch": "cylinder-everyday-top-up", "successes": 2, "recorded_misses": 0, "wall_seconds": 51.0}
+BALANCED_EPISODES_READY {'test': 9, 'validation': 9, 'train': 480} {'cube': {'nominal': 80, 'everyday': 80}, 'box': {'nominal': 74, 'everyday': 86}, 'cylinder': {'nominal': 71, 'everyday': 89}}
+COMMAND ["/root/miniconda3/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_dataset.py", "--episodes", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/episodes", "--output", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/rlds-build.log
+Traceback (most recent call last):
+  File "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/collect-and-train.py", line 141, in <module>
+    train(prepare_data())
+          ^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/collect-and-train.py", line 108, in prepare_data
+    logged(["/root/miniconda3/bin/python", str(PROJECT/"tools/mycobot_dataset.py"),
+  File "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/collect-and-train.py", line 64, in logged
+    raise RuntimeError(f"Command failed with {rc}, see {path}")
+RuntimeError: Command failed with 1, see /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/rlds-build.log
+
+--- Resume with OpenVLA Python ---
+{"time": "2026-11-09T08:44:41.481829+00:00", "event": "BATCH_REUSED", "batch": "cylinder-everyday-top-up", "successes": 2}
+BALANCED_EPISODES_READY {'test': 9, 'validation': 9, 'train': 480} {'cube': {'nominal': 80, 'everyday': 80}, 'box': {'nominal': 74, 'everyday': 86}, 'cylinder': {'nominal': 71, 'everyday': 89}}
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_dataset.py", "--episodes", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/episodes", "--output", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/rlds-build.log
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_train.py", "--dataset", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "--cpu-data-check"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/rlds-build.log
+EXPERT_160_RLDS_AND_INPUT_OK /root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json 17623
+TRAIN_SELECTED {"training_actions": 17623, "effective_batch": 24, "optimizer_steps": 2205, "steps_per_pass_approx": 735, "examples_seen": 52920, "learning_rate": 0.0005, "dataset": "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "initial_model": "/root/autodl-tmp/vla-project/models/openvla-7b"}
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_train.py", "--dataset", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "--accumulate", "1", "--lr", "0.0005", "--seed", "123", "--output", "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/checkpoints", "--steps", "2205", "--micro-batch", "24", "--save-every", "735"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/training.log
+Traceback (most recent call last):
+  File "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/collect-and-train.py", line 141, in <module>
+    train(prepare_data())
+  File "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/collect-and-train.py", line 129, in train
+    logged([str(PYTHON),str(PROJECT/"tools/mycobot_train.py"),"--dataset",str(MANIFEST),
+  File "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/collect-and-train.py", line 62, in logged
+    rc = collector.run_process(command, log, ENV, timeout)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/collect-v3.py", line 61, in run_process
+    raise InterruptedError("Collection stop requested")
+InterruptedError: Collection stop requested
+
+--- Resume with higher-VRAM batch profiling ---
+{"time": "2026-11-09T08:46:52.944500+00:00", "event": "BATCH_REUSED", "batch": "cylinder-everyday-top-up", "successes": 2}
+BALANCED_EPISODES_READY {'test': 9, 'validation': 9, 'train': 480} {'cube': {'nominal': 80, 'everyday': 80}, 'box': {'nominal': 74, 'everyday': 86}, 'cylinder': {'nominal': 71, 'everyday': 89}}
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_train.py", "--dataset", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "--cpu-data-check"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/rlds-build.log
+EXPERT_160_RLDS_AND_INPUT_OK /root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json 17623
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_train.py", "--dataset", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "--steps", "4", "--micro-batch", "30", "--accumulate", "1", "--profile-only"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/profile-b30.log
+PROFILE_OK {"batch": 30, "peak_reserved_gib": 86.10546875, "samples_per_second": 18.34164140902582}
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_train.py", "--dataset", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "--steps", "4", "--micro-batch", "32", "--accumulate", "1", "--profile-only"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/profile-b32.log
+PROFILE_OK {"batch": 32, "peak_reserved_gib": 90.83984375, "samples_per_second": 18.201062414697166}
+TRAIN_SELECTED {"training_actions": 17623, "effective_batch": 32, "optimizer_steps": 1653, "batch_profile": {"batch": 32, "peak_reserved_gib": 90.83984375, "samples_per_second": 18.201062414697166}, "profiles": [{"batch": 30, "peak_reserved_gib": 86.10546875, "samples_per_second": 18.34164140902582}, {"batch": 32, "peak_reserved_gib": 90.83984375, "samples_per_second": 18.201062414697166}], "reserved_budget_gib": 92.0927734375, "steps_per_pass_approx": 551, "examples_seen": 52896, "learning_rate": 0.0005, "dataset": "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "initial_model": "/root/autodl-tmp/vla-project/models/openvla-7b"}
+COMMAND ["/root/autodl-tmp/vla-project/envs/openvla/bin/python", "/root/autodl-tmp/vla-project/tools/mycobot_train.py", "--dataset", "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json", "--accumulate", "1", "--lr", "0.0005", "--seed", "123", "--output", "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/checkpoints", "--steps", "1653", "--micro-batch", "32", "--save-every", "551"] /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/training.log
+FIRST_ROUND_COMPLETE /root/autodl-tmp/vla-project/runs/mycobot-front-high-160/checkpoints/step-00001653

@@ -1,0 +1,23 @@
+{
+  "train": {
+    "cube": 150,
+    "box": 300,
+    "cylinder": 150,
+    "cylinder-side": 200,
+    "sphere": 150
+  },
+  "validation": {
+    "cube": 3,
+    "box": 3,
+    "cylinder": 3,
+    "cylinder-side": 3,
+    "sphere": 3
+  },
+  "test": {
+    "cube": 30,
+    "box": 30,
+    "cylinder": 30,
+    "cylinder-side": 30,
+    "sphere": 30
+  }
+}

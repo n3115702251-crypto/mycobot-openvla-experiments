@@ -1,0 +1,4 @@
+TRAINING_STOPPED_AFTER_12000
+ACCEPTANCE_START /root/autodl-tmp/vla-project/runs/mycobot-formal-clean-13200-20261115/checkpoints/step-00012000
+2026-11-15T13:44:39+08:00 EVAL_START step-00012000-acceptance-10 10 1 41107
+2026-11-15T14:03:25+08:00 EVAL_COMPLETE step-00012000-acceptance-10 {'cube': (2, 2), 'box': (1, 2), 'cylinder': (2, 2), 'cylinder-side': (0, 2), 'sphere': (0, 2)}

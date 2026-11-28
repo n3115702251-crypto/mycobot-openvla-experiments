@@ -1,0 +1,36 @@
+default
+VULKAN_CREATE_RESULT -9
+WARNING | LAYER: loader_add_layer_properties: 'layers' tag not supported until file version 1.0.1, but /etc/vulkan/implicit_layer.d/nvidia_layers.json is reporting version �
+DRIVER: Searching for driver manifest files
+DRIVER:    In following folders:
+DRIVER:       /root/.config/vulkan/icd.d
+DRIVER:       /etc/xdg/vulkan/icd.d
+DRIVER:       /etc/vulkan/icd.d
+DRIVER:       /root/.local/share/vulkan/icd.d
+DRIVER:       /usr/local/share/vulkan/icd.d
+DRIVER:       /usr/share/vulkan/icd.d
+DRIVER:    Found the following files:
+DRIVER:       /etc/vulkan/icd.d/nvidia_icd.json
+ERROR: loader_scanned_icd_add: Could not get 'vkCreateInstance' via 'vk_icdGetInstanceProcAddr' for ICD libGLX_nvidia.so.0
+
+GLX
+VULKAN_CREATE_RESULT -9
+WARNING | LAYER: loader_add_layer_properties: 'layers' tag not supported until file version 1.0.1, but /etc/vulkan/implicit_layer.d/nvidia_layers.json is reporting version D
+DRIVER: Searching for driver manifest files
+DRIVER:    In following folders:
+DRIVER:       /root/autodl-tmp/vla-project/checks/migration-11225/GLX-icd.json
+DRIVER:    Found the following files:
+DRIVER:       /root/autodl-tmp/vla-project/checks/migration-11225/GLX-icd.json
+ERROR: loader_scanned_icd_add: Could not get 'vkCreateInstance' via 'vk_icdGetInstanceProcAddr' for ICD /usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.0
+
+EGL
+VULKAN_CREATE_RESULT 0
+VULKAN_DEVICES 0 1
+DEVICE NVIDIA RTX PRO 6000 Blackwell Server Edition
+WARNING | LAYER: loader_add_layer_properties: 'layers' tag not supported until file version 1.0.1, but /etc/vulkan/implicit_layer.d/nvidia_layers.json is reporting version w'
+DRIVER: Searching for driver manifest files
+DRIVER:    In following folders:
+DRIVER:       /root/autodl-tmp/vla-project/checks/migration-11225/EGL-icd.json
+DRIVER:    Found the following files:
+DRIVER:       /root/autodl-tmp/vla-project/checks/migration-11225/EGL-icd.json
+

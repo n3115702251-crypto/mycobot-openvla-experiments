@@ -1,0 +1,47 @@
+{
+  "resolution": [
+    1280,
+    960
+  ],
+  "look_at": [
+    0.155,
+    0,
+    0.075
+  ],
+  "scene_seed": 2520208,
+  "shape": "box",
+  "candidates": [
+    {
+      "id": "A-reference",
+      "position": [
+        0.47,
+        0,
+        0.42
+      ]
+    },
+    {
+      "id": "B-mild",
+      "position": [
+        0.425,
+        0,
+        0.385
+      ]
+    },
+    {
+      "id": "C-medium",
+      "position": [
+        0.39,
+        0,
+        0.35
+      ]
+    },
+    {
+      "id": "D-close",
+      "position": [
+        0.355,
+        0,
+        0.32
+      ]
+    }
+  ]
+}

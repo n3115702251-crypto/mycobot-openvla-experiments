@@ -1,0 +1,82 @@
+{
+  "best": {
+    "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+    "step": 160,
+    "selection_scores": [
+      6,
+      6,
+      8,
+      -160
+    ],
+    "expert_frame_hits": {
+      "preclose": 7,
+      "close": 9,
+      "lift": 8,
+      "settle": 9,
+      "transfer": 9,
+      "mid": 9,
+      "release": 9,
+      "approach": 9,
+      "grasp_descent": 9,
+      "before_place": 9,
+      "place": 8,
+      "place_lower": 9,
+      "retreat": 3
+    },
+    "summary": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/validation-160/summary.json"
+  },
+  "candidates": [
+    {
+      "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+      "step": 160,
+      "selection_scores": [
+        6,
+        6,
+        8,
+        -160
+      ],
+      "expert_frame_hits": {
+        "preclose": 7,
+        "close": 9,
+        "lift": 8,
+        "settle": 9,
+        "transfer": 9,
+        "mid": 9,
+        "release": 9,
+        "approach": 9,
+        "grasp_descent": 9,
+        "before_place": 9,
+        "place": 8,
+        "place_lower": 9,
+        "retreat": 3
+      },
+      "summary": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/validation-160/summary.json"
+    },
+    {
+      "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000480",
+      "step": 480,
+      "selection_scores": [
+        5,
+        5,
+        6,
+        -480
+      ],
+      "expert_frame_hits": {
+        "preclose": 7,
+        "close": 9,
+        "lift": 8,
+        "settle": 9,
+        "transfer": 8,
+        "mid": 9,
+        "release": 9,
+        "approach": 9,
+        "grasp_descent": 9,
+        "before_place": 9,
+        "place": 8,
+        "place_lower": 9,
+        "retreat": 3
+      },
+      "summary": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/validation-480/summary.json"
+    }
+  ]
+}

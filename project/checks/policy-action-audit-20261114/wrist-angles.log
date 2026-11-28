@@ -1,0 +1,51 @@
+wrist 1801001 7200 target yaw in expert ref -37.1
+0 err -37.1 signed world z -37.1 pos err mm 14.7 tcp z mm 98.7 requested yaw -8.5
+2 err -20.1 signed world z -20.1 pos err mm 14.3 tcp z mm 65.5 requested yaw -8.5
+4 err -3.1 signed world z -3.1 pos err mm 9.5 tcp z mm 49.1 requested yaw -8.5
+6 err 13.9 signed world z 13.9 pos err mm 9.4 tcp z mm 49.4 requested yaw -8.5
+8 err 30.9 signed world z 30.9 pos err mm 9.4 tcp z mm 49.6 requested yaw -8.5
+10 err 47.9 signed world z 47.9 pos err mm 9.5 tcp z mm 49.8 requested yaw -8.5
+12 err 64.9 signed world z 64.9 pos err mm 9.7 tcp z mm 49.8 requested yaw -8.5
+14 err 81.9 signed world z 81.9 pos err mm 9.7 tcp z mm 50.1 requested yaw -8.5
+16 err -81.1 signed world z 98.9 pos err mm 9.7 tcp z mm 50.4 requested yaw -8.5
+18 err -64.1 signed world z 115.9 pos err mm 9.6 tcp z mm 50.7 requested yaw -8.5
+19 err -57.0 signed world z 123.0 pos err mm 9.5 tcp z mm 50.8 requested yaw None
+wrist 1801001 9600 target yaw in expert ref -37.1
+0 err -37.1 signed world z -37.1 pos err mm 14.7 tcp z mm 98.7 requested yaw -8.5
+2 err -20.1 signed world z -20.1 pos err mm 14.1 tcp z mm 65.5 requested yaw -8.5
+4 err -3.1 signed world z -3.1 pos err mm 14.1 tcp z mm 49.1 requested yaw -8.5
+6 err 13.9 signed world z 13.9 pos err mm 14.0 tcp z mm 49.3 requested yaw -8.5
+8 err 30.9 signed world z 30.9 pos err mm 14.0 tcp z mm 49.5 requested yaw -8.5
+10 err 47.9 signed world z 47.9 pos err mm 14.1 tcp z mm 49.8 requested yaw -8.5
+12 err 64.9 signed world z 64.9 pos err mm 14.2 tcp z mm 50.0 requested yaw -8.5
+14 err 81.9 signed world z 81.9 pos err mm 14.2 tcp z mm 50.3 requested yaw -8.5
+16 err -81.1 signed world z 98.9 pos err mm 14.1 tcp z mm 50.6 requested yaw -8.5
+18 err -65.2 signed world z 114.8 pos err mm 13.9 tcp z mm 50.9 requested yaw 8.5
+20 err -72.9 signed world z 107.1 pos err mm 10.3 tcp z mm 48.9 requested yaw -8.5
+22 err -59.1 signed world z 120.9 pos err mm 9.9 tcp z mm 49.0 requested yaw None
+wrist 1803002 7200 target yaw in expert ref -17.7
+0 err -17.7 signed world z -17.7 pos err mm 198.9 tcp z mm 98.7 requested yaw -3.4
+2 err -22.9 signed world z -22.9 pos err mm 159.9 tcp z mm 88.3 requested yaw 0.0
+4 err -22.9 signed world z -22.9 pos err mm 122.8 tcp z mm 78.8 requested yaw 0.0
+6 err -22.9 signed world z -22.9 pos err mm 87.6 tcp z mm 70.4 requested yaw 0.0
+8 err -21.5 signed world z -21.5 pos err mm 50.6 tcp z mm 62.5 requested yaw 0.0
+10 err -21.5 signed world z -21.5 pos err mm 13.4 tcp z mm 55.0 requested yaw 0.0
+12 err -13.0 signed world z -13.0 pos err mm 5.8 tcp z mm 53.7 requested yaw -8.5
+14 err 4.0 signed world z 4.0 pos err mm 6.2 tcp z mm 53.5 requested yaw -8.5
+16 err 21.0 signed world z 21.0 pos err mm 6.6 tcp z mm 53.6 requested yaw -8.5
+18 err 38.0 signed world z 38.0 pos err mm 7.2 tcp z mm 54.0 requested yaw -8.5
+20 err 52.4 signed world z 52.4 pos err mm 7.7 tcp z mm 54.4 requested yaw None
+wrist 1803002 9600 target yaw in expert ref -17.7
+0 err -17.7 signed world z -17.7 pos err mm 198.9 tcp z mm 98.7 requested yaw -3.4
+2 err -14.4 signed world z -14.4 pos err mm 160.3 tcp z mm 88.4 requested yaw 0.0
+4 err -14.4 signed world z -14.4 pos err mm 122.4 tcp z mm 78.7 requested yaw 0.0
+6 err -14.4 signed world z -14.4 pos err mm 87.0 tcp z mm 70.1 requested yaw 0.0
+8 err -14.4 signed world z -14.4 pos err mm 50.0 tcp z mm 62.3 requested yaw -4.6
+10 err -10.6 signed world z -10.6 pos err mm 13.1 tcp z mm 56.2 requested yaw -8.5
+12 err -2.1 signed world z -2.1 pos err mm 8.8 tcp z mm 55.6 requested yaw -8.5
+14 err 15.0 signed world z 15.0 pos err mm 8.5 tcp z mm 55.7 requested yaw -8.5
+16 err 32.0 signed world z 32.0 pos err mm 7.9 tcp z mm 55.9 requested yaw 0.0
+18 err 40.5 signed world z 40.5 pos err mm 14.3 tcp z mm 53.8 requested yaw -8.5
+19 err 49.0 signed world z 49.0 pos err mm 14.6 tcp z mm 54.0 requested yaw None
+train max continuous yaw >=8 deg box 346 p50 p95 max [ 3.  9. 10.] gte 10 16
+train max continuous yaw >=8 deg cylinder-side 303 p50 p95 max [ 3.  9. 10.] gte 10 10

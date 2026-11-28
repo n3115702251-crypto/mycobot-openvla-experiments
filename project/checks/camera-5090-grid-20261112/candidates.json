@@ -1,0 +1,79 @@
+{
+  "resolution": [
+    1280,
+    960
+  ],
+  "look_at": [
+    0.155,
+    0,
+    0.075
+  ],
+  "scene_seed": 2520208,
+  "shape": "box",
+  "candidates": [
+    {
+      "id": "near20-down30",
+      "position": [
+        0.45,
+        0,
+        0.39
+      ]
+    },
+    {
+      "id": "near30-down30",
+      "position": [
+        0.44,
+        0,
+        0.39
+      ]
+    },
+    {
+      "id": "near20-down40",
+      "position": [
+        0.45,
+        0,
+        0.38
+      ]
+    },
+    {
+      "id": "near30-down40",
+      "position": [
+        0.44,
+        0,
+        0.38
+      ]
+    },
+    {
+      "id": "near20-down50",
+      "position": [
+        0.45,
+        0,
+        0.37
+      ]
+    },
+    {
+      "id": "near30-down50",
+      "position": [
+        0.44,
+        0,
+        0.37
+      ]
+    },
+    {
+      "id": "near20-down60",
+      "position": [
+        0.45,
+        0,
+        0.36
+      ]
+    },
+    {
+      "id": "near30-down60",
+      "position": [
+        0.44,
+        0,
+        0.36
+      ]
+    }
+  ]
+}

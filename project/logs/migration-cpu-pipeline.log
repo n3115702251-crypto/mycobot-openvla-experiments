@@ -1,0 +1,18 @@
+KINEMATICS_PREFLIGHT_OK 48
+Downloading and preparing dataset Unknown size (download: Unknown size, generated: Unknown size, total: Unknown size) to checks/migration-11225/rlds/mycobot_pick_place/1.0.0...
+Generating splits...:   0%|          | 0/3 [00:00<?, ? splits/s]
+Generating train examples...: 0 examples [00:00, ? examples/s][A
+                                                              [A
+Shuffling checks/migration-11225/rlds/mycobot_pick_place/incomplete.C5JL6L_1.0.0/mycobot_pick_place-train.tfrecord*...:   0%|          | 0/1 [00:00<?, ? examples/s][A
+                                                                                                                                                                    [A
+Generating validation examples...: 0 examples [00:00, ? examples/s][A
+                                                                   [A
+Shuffling checks/migration-11225/rlds/mycobot_pick_place/incomplete.C5JL6L_1.0.0/mycobot_pick_place-validation.tfrecord*...:   0%|          | 0/1 [00:00<?, ? examples/s][A
+                                                                                                                                                                         [A
+Generating test examples...: 0 examples [00:00, ? examples/s][A
+                                                             [A
+Shuffling checks/migration-11225/rlds/mycobot_pick_place/incomplete.C5JL6L_1.0.0/mycobot_pick_place-test.tfrecord*...:   0%|          | 0/1 [00:00<?, ? examples/s][A
+                                                                                                                                                                   [A                                                                Dataset mycobot_pick_place downloaded and prepared to checks/migration-11225/rlds/mycobot_pick_place/1.0.0. Subsequent calls will reuse this data.
+RLDS_CPU_SMOKE_OK {'train': 1, 'validation': 1, 'test': 1} checks/migration-11225/rlds/mycobot_pick_place/1.0.0
+W1108 23:01:25.513000 1883 site-packages/torch/utils/cpp_extension.py:118] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+OPENVLA_CPU_INPUT_OK (6, 224, 224) 35

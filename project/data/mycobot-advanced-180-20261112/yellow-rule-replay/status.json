@@ -1,0 +1,34 @@
+{
+  "cube": {
+    "planned": 37,
+    "replayed": 37,
+    "recovered": 34,
+    "mismatched": 0,
+    "baseline_attempts": 195,
+    "baseline_success": 150
+  },
+  "box": {
+    "planned": 56,
+    "replayed": 56,
+    "recovered": 46,
+    "mismatched": 0,
+    "baseline_attempts": 299,
+    "baseline_success": 223
+  },
+  "cylinder": {
+    "planned": 21,
+    "replayed": 21,
+    "recovered": 15,
+    "mismatched": 0,
+    "baseline_attempts": 174,
+    "baseline_success": 150
+  },
+  "cylinder-side": {
+    "planned": 47,
+    "replayed": 7,
+    "recovered": 3,
+    "mismatched": 0,
+    "baseline_attempts": 155,
+    "baseline_success": 86
+  }
+}

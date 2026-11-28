@@ -1,0 +1,8 @@
+REAL_OPENVLA_INPUT_OK dict_keys(['input_ids', 'labels', 'pixel_values']) {'input_ids': (35,), 'labels': (35,), 'pixel_values': (6, 224, 224)}
+SUCCESS_EPISODE /root/autodl-tmp/vla-project/checks/westb-commission-08/train-cube-100-82f5bcd7 source expert images 36 actions 35 duration_s 7.0 std_min 34.88
+LIFT_M 0.04484308138489723 FINAL_CENTER_ERROR_M 0.002790470213568059 LIFT_IMAGE 000018.jpg FINAL_IMAGE 000035.jpg
+CUBE_PROPERTIES {'size_m': (0.024, 0.024, 0.024), 'mass_kg': 0.017999999225139618, 'rigid': True, 'collider': True, 'physics_materials': [], 'material_bindings': ['material:binding'], 'gravity': 9.8100004196167, 'up': 'Z'}
+2026-11-09 13:41:28.954394: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-09 13:41:28.986794: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+W1109 13:41:32.280000 10157 site-packages/torch/utils/cpp_extension.py:118] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'

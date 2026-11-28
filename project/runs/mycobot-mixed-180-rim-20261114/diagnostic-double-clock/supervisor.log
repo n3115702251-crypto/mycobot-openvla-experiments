@@ -1,0 +1,13 @@
+2026-11-14T16:10:16+08:00 EVAL_START validation-baseline 30 1 57797
+2026-11-14T16:10:42+08:00 WORKER_RETRY validation-baseline 0 1
+2026-11-14T16:10:57+08:00 WORKER_RETRY validation-baseline 0 1
+Traceback (most recent call last):
+  File "/root/autodl-tmp/vla-project/runs/mycobot-mixed-180-rim-20261114/evaluate.py", line 262, in <module>
+    main(args.workers)
+  File "/root/autodl-tmp/vla-project/runs/mycobot-mixed-180-rim-20261114/evaluate.py", line 239, in main
+    base=evaluate('validation-baseline',BASELINE,validation,workers)
+  File "/root/autodl-tmp/vla-project/runs/mycobot-mixed-180-rim-20261114/evaluate.py", line 199, in evaluate
+    summary=summarize(root,cases)
+  File "/root/autodl-tmp/vla-project/runs/mycobot-mixed-180-rim-20261114/evaluate.py", line 159, in summarize
+    if rows.keys()!=intended.keys(): raise RuntimeError(f'Missing cases: {sorted(intended.keys()-rows.keys())}')
+RuntimeError: Missing cases: [1800000, 1800001, 1800002, 1800003, 1800004, 1800005, 1801000, 1801001, 1801002, 1801003, 1801004, 1801005, 1802000, 1802001, 1802002, 1802003, 1802004, 1802005, 1803000, 1803001, 1803002, 1803003, 1803004, 1803005, 1804000, 1804001, 1804002, 1804003, 1804004, 1804005]

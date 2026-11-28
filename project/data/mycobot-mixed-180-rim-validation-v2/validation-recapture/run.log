@@ -1,0 +1,6 @@
+START box
+EXIT box 0
+START cube
+EXIT cube 0
+START cylinder
+EXIT cylinder 0

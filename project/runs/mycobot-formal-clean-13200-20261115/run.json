@@ -1,0 +1,32 @@
+{
+  "train_command": [
+    "/root/autodl-tmp/vla-project/envs/openvla/bin/python",
+    "-B",
+    "-u",
+    "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-13200-20261115/train.py",
+    "--dataset",
+    "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-train-clean-v3/rlds/dataset-manifest.json",
+    "--start",
+    "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/checkpoints/step-00009600",
+    "--history-version",
+    "previous-grip-and-tool-travel-v2",
+    "--lr",
+    "0.00008",
+    "--seed",
+    "1623",
+    "--micro-batch",
+    "28",
+    "--steps",
+    "4800",
+    "--save-every",
+    "1200",
+    "--resume",
+    "--extend",
+    "--until",
+    "13200",
+    "--output",
+    "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-13200-20261115/checkpoints"
+  ],
+  "cases": "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-13200-20261115/cases-20.json",
+  "renderer": "PathTracing 64 spp, OptiX spatial, blend=0"
+}

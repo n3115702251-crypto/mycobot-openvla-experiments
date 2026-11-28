@@ -1,0 +1,8 @@
+{
+  "supervisor_pid": 10956,
+  "trainer_pid": 12157,
+  "checkpoints": {
+    "16800": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800/checkpoints/step-00016800",
+    "19200": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00019200"
+  }
+}

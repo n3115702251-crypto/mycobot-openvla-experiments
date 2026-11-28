@@ -1,0 +1,170 @@
+2026-11-14 15:46:49.949366: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-14 15:46:49.975140: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Downloading and preparing dataset Unknown size (download: Unknown size, generated: Unknown size, total: Unknown size) to /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/1.0.0...
+Generating splits...:   0%|          | 0/3 [00:00<?, ? splits/s]
+Generating train examples...: 0 examples [00:00, ? examples/s][A
+Generating train examples...: 44 examples [00:01, 43.31 examples/s][A
+Generating train examples...: 90 examples [00:02, 44.78 examples/s][A
+Generating train examples...: 135 examples [00:03, 43.94 examples/s][A
+Generating train examples...: 179 examples [00:04, 33.94 examples/s][A
+Generating train examples...: 223 examples [00:05, 36.76 examples/s][A
+Generating train examples...: 269 examples [00:06, 39.26 examples/s][A
+Generating train examples...: 312 examples [00:07, 40.30 examples/s][A
+Generating train examples...: 359 examples [00:08, 42.14 examples/s][A
+Generating train examples...: 406 examples [00:09, 43.43 examples/s][A
+Generating train examples...: 455 examples [00:10, 45.07 examples/s][A
+Generating train examples...: 504 examples [00:11, 45.99 examples/s][A
+Generating train examples...: 554 examples [00:12, 46.97 examples/s][A
+Generating train examples...: 602 examples [00:14, 46.27 examples/s][A
+Generating train examples...: 654 examples [00:15, 47.72 examples/s][A
+Generating train examples...: 702 examples [00:16, 37.90 examples/s][A
+Generating train examples...: 744 examples [00:18, 37.06 examples/s][A
+Generating train examples...: 788 examples [00:19, 38.70 examples/s][A
+Generating train examples...: 834 examples [00:20, 40.33 examples/s][A
+Generating train examples...: 876 examples [00:21, 40.11 examples/s][A
+Generating train examples...: 918 examples [00:22, 37.56 examples/s][A
+Generating train examples...: 960 examples [00:23, 38.70 examples/s][A
+Generating train examples...: 1000 examples [00:24, 38.89 examples/s][A
+Generating train examples...: 1045 examples [00:25, 40.35 examples/s][A
+Generating train examples...: 1086 examples [00:26, 40.37 examples/s][A
+Generating train examples...: 1127 examples [00:28, 30.78 examples/s][A
+Generating train examples...: 1164 examples [00:29, 32.24 examples/s][A
+Generating train examples...: 1204 examples [00:30, 34.15 examples/s][A
+Generating train examples...: 1246 examples [00:31, 35.99 examples/s][A
+Generating train examples...: 1291 examples [00:32, 38.26 examples/s][A
+Generating train examples...: 1333 examples [00:33, 39.25 examples/s][A
+Generating train examples...: 1379 examples [00:34, 40.95 examples/s][A
+                                                                     [A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:   0%|          | 0/1417 [00:00<?, ? examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:   7%|▋         | 98/1417 [00:01<00:13, 95.94 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  14%|█▎        | 194/1417 [00:02<00:13, 91.64 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  20%|██        | 286/1417 [00:03<00:16, 68.57 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  25%|██▌       | 360/1417 [00:05<00:16, 63.30 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  31%|███▏      | 445/1417 [00:06<00:13, 69.53 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  37%|███▋      | 518/1417 [00:07<00:13, 65.64 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  42%|████▏     | 598/1417 [00:08<00:11, 69.34 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  47%|████▋     | 670/1417 [00:10<00:13, 56.50 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  53%|█████▎    | 745/1417 [00:11<00:11, 60.99 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  59%|█████▉    | 836/1417 [00:12<00:08, 68.64 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  65%|██████▌   | 928/1417 [00:13<00:06, 74.90 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  71%|███████   | 1007/1417 [00:14<00:05, 75.05 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  77%|███████▋  | 1085/1417 [00:15<00:04, 67.89 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  82%|████████▏ | 1157/1417 [00:16<00:03, 68.80 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  87%|████████▋ | 1228/1417 [00:17<00:02, 66.28 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  91%|█████████▏| 1296/1417 [00:19<00:01, 62.46 examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-train.tfrecord*...:  96%|█████████▌| 1360/1417 [00:20<00:00, 61.06 examples/s][A
+                                                                                                                                                                                                                            [AGenerating splits...:  33%|███▎      | 1/3 [00:57<01:54, 57.07s/ splits]
+Generating validation examples...: 0 examples [00:00, ? examples/s][A
+Generating validation examples...: 5 examples [00:01,  4.95 examples/s][A
+                                                                       [A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-validation.tfrecord*...:   0%|          | 0/15 [00:00<?, ? examples/s][A
+                                                                                                                                                                                                                    [AGenerating splits...:  67%|██████▋   | 2/3 [00:59<00:24, 24.71s/ splits]
+Generating test examples...: 0 examples [00:00, ? examples/s][A
+Generating test examples...: 53 examples [00:01, 52.66 examples/s][A
+Generating test examples...: 106 examples [00:02, 49.65 examples/s][A
+                                                                   [A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-test.tfrecord*...:   0%|          | 0/150 [00:00<?, ? examples/s][A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/incomplete.Q0KRSQ_1.0.0/mycobot_pick_place-test.tfrecord*...:  61%|██████    | 91/150 [00:01<00:00, 90.16 examples/s][A
+                                                                                                                                                                                                                        [AGenerating splits...: 100%|██████████| 3/3 [01:04<00:00, 15.87s/ splits]                                                                        Dataset mycobot_pick_place downloaded and prepared to /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/1.0.0. Subsequent calls will reuse this data.
+{
+  "tfds_dir": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/mycobot_pick_place/1.0.0",
+  "counts": {
+    "train": 1417,
+    "validation": 15,
+    "test": 150
+  },
+  "camera": {
+    "version": "workbench-front-yellow-180-v1",
+    "prim": "/World/ObservationCamera",
+    "resolution_wh": [
+      1280,
+      960
+    ],
+    "usd_camera_to_world": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.5108265911944526,
+        0.0,
+        0.8596837754248103,
+        0.0
+      ],
+      [
+        0.8596837754248103,
+        0.0,
+        0.5108265911944526,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        0.28,
+        1.0
+      ]
+    ],
+    "focal_length": 24.0,
+    "horizontal_aperture": 24.0,
+    "vertical_aperture": 18.0
+  },
+  "action_convention": {
+    "frame": "robot_base",
+    "translation": "delta metres",
+    "rotation": "extrinsic xyz delta radians, left-compose in robot base",
+    "gripper": "absolute target: 0 closed, 1 open",
+    "recording": "observation before command; last observation has no action"
+  },
+  "dataset_id": "mycobot_pick_place",
+  "action_statistics": {
+    "q01": [
+      -0.018691827505662666,
+      -0.01975380070568247,
+      -0.015342935139861269,
+      -0.07583460376974312,
+      -0.07180850799569717,
+      -0.14961026464708713,
+      0.0
+    ],
+    "q99": [
+      0.01902661068574651,
+      0.019623394617467163,
+      0.019869971267767784,
+      0.06408884800321697,
+      0.05151493087113807,
+      0.14965616396087109,
+      1.0
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "constant_mask": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "constant_values": [
+      4.730745716796658e-05,
+      -0.0011454556972393204,
+      -0.0021427952334262673,
+      0.015427706650337637,
+      -0.03187538372528098,
+      -0.07524506849834345,
+      1.0
+    ],
+    "training_actions": 71159
+  }
+}

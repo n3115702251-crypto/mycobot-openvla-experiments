@@ -1,0 +1,18 @@
+ISAAC_SIGNAL_READY
+LOOPBACK_CLIENT_CLICK True
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+CLIENT_NO_DECODED_FRAMES
+
+RETRY_CONTAINER_PRIVATE_IP
+ISAAC_SIGNAL_READY
+PRIVATE_CLIENT_CLICK 172.17.0.6 True
+VIDEO_STATUS {'text': '', 'videos': [{'w': 0, 'h': 0, 'time': 0, 'frames': 0, 'ready': 0}]}
+ISAAC_LIVE_VIDEO_OK {'text': '', 'videos': [{'w': 800, 'h': 572, 'time': 1.044002, 'frames': 64, 'ready': 4}]}

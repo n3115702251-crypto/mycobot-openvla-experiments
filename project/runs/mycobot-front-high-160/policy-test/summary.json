@@ -1,0 +1,302 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/checkpoints/step-00001653",
+  "horizon_seconds": 16,
+  "counts": {
+    "cube": {
+      "success": 0,
+      "completed": 3,
+      "planned": 3
+    },
+    "box": {
+      "success": 0,
+      "completed": 3,
+      "planned": 3
+    },
+    "cylinder": {
+      "success": 0,
+      "completed": 3,
+      "planned": 3
+    }
+  },
+  "results": [
+    {
+      "shape": "cube",
+      "seed": 2000000,
+      "appearance": "everyday",
+      "wall_seconds": 118.56,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/cube-2000000-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.15672072768211365,
+        -0.06429517269134521,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.1648641746545699,
+        0.07030217702659758,
+        0.01099995244294405
+      ],
+      "max_lift_m": 0.0001575276255607605,
+      "final_object_m": [
+        0.1589861959218979,
+        -0.06458640098571777,
+        0.010965298861265182
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-cube-2000000-998fcc88/episode.json"
+    },
+    {
+      "shape": "cube",
+      "seed": 2010000,
+      "appearance": "nominal",
+      "wall_seconds": 116.89,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/cube-2010000-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.18683256208896637,
+        -0.06953338533639908,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.16341214639484328,
+        0.06773314252242478,
+        0.01099995244294405
+      ],
+      "max_lift_m": 0.00030031614005565643,
+      "final_object_m": [
+        0.18815472722053528,
+        -0.06742542237043381,
+        0.011305050924420357
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-cube-2010000-1d209925/episode.json"
+    },
+    {
+      "shape": "cube",
+      "seed": 2010100,
+      "appearance": "everyday",
+      "wall_seconds": 118.6,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/cube-2010100-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.15783336758613586,
+        -0.07057551294565201,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.1791309644458169,
+        0.05704241262395675,
+        0.01099995244294405
+      ],
+      "max_lift_m": 0.04836982116103172,
+      "final_object_m": [
+        0.15353001654148102,
+        -0.0745263546705246,
+        0.05061456188559532
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-cube-2010100-d591b585/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 2001000,
+      "appearance": "everyday",
+      "wall_seconds": 119.25,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/box-2001000-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.15729117393493652,
+        -0.0678786113858223,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.16533096922244295,
+        0.06054628928705146,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.00033571477979421616,
+      "final_object_m": [
+        0.15986014902591705,
+        -0.06153693050146103,
+        0.009336399845778942
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-box-2001000-1d0563ab/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 2020000,
+      "appearance": "nominal",
+      "wall_seconds": 117.69,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/box-2020000-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.17517578601837158,
+        -0.04824820160865784,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.1710172582322526,
+        0.06578381613483555,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.0023536765947937965,
+      "final_object_m": [
+        0.1783977597951889,
+        -0.05397714301943779,
+        0.011306488886475563
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-box-2020000-ac1db025/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 2020100,
+      "appearance": "everyday",
+      "wall_seconds": 118.65,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/box-2020100-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.17091888189315796,
+        -0.05942775681614876,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.18424575393225495,
+        0.05351142111942073,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.04647773504257202,
+      "final_object_m": [
+        0.16895204782485962,
+        -0.06590210646390915,
+        0.04907665774226189
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-box-2020100-d6d73f2b/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2002000,
+      "appearance": "everyday",
+      "wall_seconds": 118.2,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/cylinder-2002000-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.16828864812850952,
+        -0.05255769193172455,
+        0.012000015936791897
+      ],
+      "goal_m": [
+        0.18162946110434666,
+        0.06266144522164489,
+        0.012000015936791897
+      ],
+      "max_lift_m": 0.014148755930364132,
+      "final_object_m": [
+        0.17149634659290314,
+        0.0010840791510418057,
+        0.026392094790935516
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-cylinder-2002000-c76276cc/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2030000,
+      "appearance": "nominal",
+      "wall_seconds": 116.84,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/cylinder-2030000-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.160194993019104,
+        -0.05759495496749878,
+        0.012000017799437046
+      ],
+      "goal_m": [
+        0.1862273166119716,
+        0.06751075917072769,
+        0.012000017799437046
+      ],
+      "max_lift_m": 0.050763241946697235,
+      "final_object_m": [
+        0.1439949870109558,
+        -0.08986818790435791,
+        0.04836418107151985
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-cylinder-2030000-6eb4b2b6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2030100,
+      "appearance": "everyday",
+      "wall_seconds": 118.3,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/logs/cylinder-2030100-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1564217209815979,
+        -0.06260985136032104,
+        0.011999998241662979
+      ],
+      "goal_m": [
+        0.17325059635372828,
+        0.06522869229046595,
+        0.011999998241662979
+      ],
+      "max_lift_m": 0.0003011273220181465,
+      "final_object_m": [
+        0.15832236409187317,
+        -0.06088433414697647,
+        0.012286965735256672
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/policy-test/episodes/test-cylinder-2030100-a826bb73/episode.json"
+    }
+  ]
+}

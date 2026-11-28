@@ -1,0 +1,302 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+  "horizon_seconds": 16,
+  "counts": {
+    "cube": {
+      "success": 3,
+      "completed": 3,
+      "planned": 3
+    },
+    "box": {
+      "success": 1,
+      "completed": 3,
+      "planned": 3
+    },
+    "cylinder": {
+      "success": 1,
+      "completed": 3,
+      "planned": 3
+    }
+  },
+  "results": [
+    {
+      "shape": "cube",
+      "seed": 1000000,
+      "appearance": "everyday",
+      "wall_seconds": 61.81,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/cube-1000000-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.16224879026412964,
+        -0.06699518114328384,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.16780670631391928,
+        0.0645033933332202,
+        0.01099995244294405
+      ],
+      "max_lift_m": 0.04874918609857559,
+      "final_object_m": [
+        0.16756419837474823,
+        0.07427631318569183,
+        0.010999953374266624
+      ],
+      "actions": 36,
+      "sim_seconds": 7.199999999999999,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-cube-1000000-74975c99/episode.json"
+    },
+    {
+      "shape": "cube",
+      "seed": 1010000,
+      "appearance": "nominal",
+      "wall_seconds": 96.81,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/cube-1010000-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.15496408939361572,
+        -0.058413609862327576,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.1733002866572132,
+        0.05822082735768915,
+        0.010999954305589199
+      ],
+      "max_lift_m": 0.05124591290950775,
+      "final_object_m": [
+        0.1791173815727234,
+        0.06031658500432968,
+        0.01099995244294405
+      ],
+      "actions": 77,
+      "sim_seconds": 15.399999999999999,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-cube-1010000-47bab96d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "seed": 1010100,
+      "appearance": "everyday",
+      "wall_seconds": 67.46,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/cube-1010100-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.17107656598091125,
+        -0.06407511979341507,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.15834091247299753,
+        0.051426212331824914,
+        0.01099995244294405
+      ],
+      "max_lift_m": 0.05067720636725426,
+      "final_object_m": [
+        0.1592201143503189,
+        0.052462778985500336,
+        0.010999949648976326
+      ],
+      "actions": 68,
+      "sim_seconds": 13.6,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-cube-1010100-2e6ac7a0/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 1001000,
+      "appearance": "everyday",
+      "wall_seconds": 55.35,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/box-1001000-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "policy_target_outside_workspace",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1832764595746994,
+        -0.055866822600364685,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.1532937201703179,
+        0.058229625983562947,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.04300050809979439,
+      "final_object_m": [
+        0.15179991722106934,
+        0.061268504709005356,
+        0.0097301434725523
+      ],
+      "actions": 28,
+      "sim_seconds": 5.6,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-box-1001000-230957b0/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 1020000,
+      "appearance": "nominal",
+      "wall_seconds": 66.62,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/box-1020000-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.17171768844127655,
+        -0.051367707550525665,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.15665630985160484,
+        0.05031369816758719,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.04601314663887024,
+      "final_object_m": [
+        0.15372209250926971,
+        0.0516628734767437,
+        0.008999951183795929
+      ],
+      "actions": 48,
+      "sim_seconds": 9.6,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-box-1020000-37ebac51/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 1020100,
+      "appearance": "everyday",
+      "wall_seconds": 31.21,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/box-1020100-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "policy_target_outside_workspace",
+      "policy_ik_error": null,
+      "start_m": [
+        0.14753320813179016,
+        -0.051213521510362625,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.1819770877338761,
+        0.048489472006397985,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.0,
+      "final_object_m": [
+        0.14753323793411255,
+        -0.051213402301073074,
+        0.008999952115118504
+      ],
+      "actions": 7,
+      "sim_seconds": 1.4,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-box-1020100-f149ded2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 1002000,
+      "appearance": "everyday",
+      "wall_seconds": 73.32,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/cylinder-1002000-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1556616723537445,
+        -0.06145239621400833,
+        0.011999998241662979
+      ],
+      "goal_m": [
+        0.15271777550852478,
+        0.050275498057654,
+        0.011999998241662979
+      ],
+      "max_lift_m": 0.052125174552202225,
+      "final_object_m": [
+        0.1539604365825653,
+        0.05697588622570038,
+        0.012000011280179024
+      ],
+      "actions": 51,
+      "sim_seconds": 10.2,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-cylinder-1002000-5dbe8187/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 1030000,
+      "appearance": "nominal",
+      "wall_seconds": 30.31,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/cylinder-1030000-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "policy_target_outside_workspace",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1452127993106842,
+        -0.06112246587872505,
+        0.0120000084862113
+      ],
+      "goal_m": [
+        0.1675513274477397,
+        0.06569889721743821,
+        0.0120000084862113
+      ],
+      "max_lift_m": 0.0,
+      "final_object_m": [
+        0.14521262049674988,
+        -0.06112262234091759,
+        0.011999999172985554
+      ],
+      "actions": 7,
+      "sim_seconds": 1.4,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-cylinder-1030000-1a15f4dd/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 1030100,
+      "appearance": "everyday",
+      "wall_seconds": 89.75,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/logs/cylinder-1030100-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1684262454509735,
+        -0.05927328020334244,
+        0.012000013142824173
+      ],
+      "goal_m": [
+        0.15190306992712566,
+        0.07062497241286037,
+        0.012000013142824173
+      ],
+      "max_lift_m": 0.04725903272628784,
+      "final_object_m": [
+        0.15353640913963318,
+        0.07335375249385834,
+        0.058630943298339844
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-validation/episodes/validation-cylinder-1030100-b9798205/episode.json"
+    }
+  ]
+}

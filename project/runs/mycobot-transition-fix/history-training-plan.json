@@ -1,0 +1,24 @@
+{
+  "initial_checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-front-high-160/checkpoints/step-00000551",
+  "dataset": "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json",
+  "profiles": [
+    {
+      "batch": 28,
+      "peak_reserved_gib": 85.921875,
+      "samples_per_second": 17.094680452126646
+    },
+    {
+      "batch": 30,
+      "peak_reserved_gib": 91.220703125,
+      "samples_per_second": 16.864309972152224
+    }
+  ],
+  "chosen": {
+    "batch": 30,
+    "peak_reserved_gib": 91.220703125,
+    "samples_per_second": 16.864309972152224
+  },
+  "optimizer_steps_max": 480,
+  "save_every": 160,
+  "learning_rate": 0.0001
+}

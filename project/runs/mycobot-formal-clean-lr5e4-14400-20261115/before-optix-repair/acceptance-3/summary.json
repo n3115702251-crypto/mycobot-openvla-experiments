@@ -1,0 +1,198 @@
+{
+  "by_shape": {
+    "cube": {
+      "n": 1,
+      "success": 1,
+      "stages": {
+        "close": 1,
+        "lift": 1,
+        "above_goal": 1,
+        "descend": 1,
+        "open_after_lift": 1,
+        "released_in_goal": 1,
+        "resting_in_goal": 1,
+        "settled_success": 1
+      },
+      "failures": {},
+      "reasons": {}
+    },
+    "box": {
+      "n": 1,
+      "success": 1,
+      "stages": {
+        "close": 1,
+        "lift": 1,
+        "above_goal": 1,
+        "descend": 1,
+        "open_after_lift": 1,
+        "released_in_goal": 1,
+        "resting_in_goal": 1,
+        "settled_success": 1
+      },
+      "failures": {},
+      "reasons": {}
+    },
+    "cylinder": {
+      "n": 0,
+      "success": 0,
+      "stages": {},
+      "failures": {},
+      "reasons": {}
+    },
+    "cylinder-side": {
+      "n": 1,
+      "success": 0,
+      "stages": {
+        "close": 1,
+        "lift": 1
+      },
+      "failures": {
+        "did_not_reach_goal_above": 1
+      },
+      "reasons": {
+        "time_limit": 1
+      }
+    },
+    "sphere": {
+      "n": 0,
+      "success": 0,
+      "stages": {},
+      "failures": {},
+      "reasons": {}
+    }
+  },
+  "rows": [
+    {
+      "seed": 1800000,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.007293323520570993,
+        -0.1820702999830246,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.07764530677548447,
+        -0.17716741318950835,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.7803725353758028e-06,
+        2.2789910411481826e-06,
+        6.265963410761873e-08,
+        0.9999999999935358
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.2,
+        "lift": 4.6,
+        "above_goal": 5.6,
+        "descend": 5.8,
+        "open_after_lift": 6.8,
+        "released_in_goal": 6.8,
+        "resting_in_goal": 7.0,
+        "settled_success": 7.6
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-14400-20261115/before-optix-repair/acceptance-3/episodes/validation-cube-1800000-089abd84/episode.json"
+    },
+    {
+      "seed": 1801002,
+      "shape": "box",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.1685001701116562,
+        0.13126365840435028,
+        0.008999962359666824
+      ],
+      "goal_m": [
+        0.09058965550619447,
+        0.13117667565998772,
+        0.008999962359666824
+      ],
+      "start_object_quat_xyzw": [
+        -5.660866585619309e-06,
+        -6.070934677060648e-07,
+        -0.1616231684955742,
+        0.9868525479386662
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 3.6,
+        "above_goal": 4.8,
+        "descend": 5.0,
+        "open_after_lift": 6.2,
+        "released_in_goal": 6.2,
+        "resting_in_goal": 6.4,
+        "settled_success": 7.0
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-14400-20261115/before-optix-repair/acceptance-3/episodes/validation-box-1801002-9dce8997/episode.json"
+    },
+    {
+      "seed": 1803000,
+      "shape": "cylinder-side",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.014398712664842606,
+        0.15460075438022614,
+        0.009999985806643963
+      ],
+      "goal_m": [
+        0.028688341952748782,
+        -0.18281668332959453,
+        0.009999985806643963
+      ],
+      "start_object_quat_xyzw": [
+        0.002119870600386817,
+        -0.0013905887237404002,
+        -0.5487255996723519,
+        0.8359986774366672
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 5.0,
+        "lift": 6.4
+      },
+      "failure_stage": "did_not_reach_goal_above",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-14400-20261115/before-optix-repair/acceptance-3/episodes/validation-cylinder-side-1803000-12b43001/episode.json"
+    }
+  ]
+}

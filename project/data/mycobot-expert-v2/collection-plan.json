@@ -1,0 +1,128 @@
+[
+  {
+    "shape": "cube",
+    "split": "train",
+    "profile": "nominal",
+    "seed": 10000,
+    "count": 10
+  },
+  {
+    "shape": "cube",
+    "split": "train",
+    "profile": "everyday",
+    "seed": 10100,
+    "count": 11
+  },
+  {
+    "shape": "cube",
+    "split": "validation",
+    "profile": "nominal",
+    "seed": 1010000,
+    "count": 1
+  },
+  {
+    "shape": "cube",
+    "split": "validation",
+    "profile": "everyday",
+    "seed": 1010100,
+    "count": 1
+  },
+  {
+    "shape": "cube",
+    "split": "test",
+    "profile": "nominal",
+    "seed": 2010000,
+    "count": 1
+  },
+  {
+    "shape": "cube",
+    "split": "test",
+    "profile": "everyday",
+    "seed": 2010100,
+    "count": 1
+  },
+  {
+    "shape": "box",
+    "split": "train",
+    "profile": "nominal",
+    "seed": 20000,
+    "count": 10
+  },
+  {
+    "shape": "box",
+    "split": "train",
+    "profile": "everyday",
+    "seed": 20100,
+    "count": 11
+  },
+  {
+    "shape": "box",
+    "split": "validation",
+    "profile": "nominal",
+    "seed": 1020000,
+    "count": 1
+  },
+  {
+    "shape": "box",
+    "split": "validation",
+    "profile": "everyday",
+    "seed": 1020100,
+    "count": 1
+  },
+  {
+    "shape": "box",
+    "split": "test",
+    "profile": "nominal",
+    "seed": 2020000,
+    "count": 1
+  },
+  {
+    "shape": "box",
+    "split": "test",
+    "profile": "everyday",
+    "seed": 2020100,
+    "count": 1
+  },
+  {
+    "shape": "cylinder",
+    "split": "train",
+    "profile": "nominal",
+    "seed": 30000,
+    "count": 10
+  },
+  {
+    "shape": "cylinder",
+    "split": "train",
+    "profile": "everyday",
+    "seed": 30100,
+    "count": 11
+  },
+  {
+    "shape": "cylinder",
+    "split": "validation",
+    "profile": "nominal",
+    "seed": 1030000,
+    "count": 1
+  },
+  {
+    "shape": "cylinder",
+    "split": "validation",
+    "profile": "everyday",
+    "seed": 1030100,
+    "count": 1
+  },
+  {
+    "shape": "cylinder",
+    "split": "test",
+    "profile": "nominal",
+    "seed": 2030000,
+    "count": 1
+  },
+  {
+    "shape": "cylinder",
+    "split": "test",
+    "profile": "everyday",
+    "seed": 2030100,
+    "count": 1
+  }
+]

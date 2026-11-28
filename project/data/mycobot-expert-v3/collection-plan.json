@@ -1,0 +1,506 @@
+{
+  "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2",
+  "target_splits": {
+    "train": 900,
+    "validation": 9,
+    "test": 9
+  },
+  "shapes": [
+    "cube",
+    "box",
+    "cylinder"
+  ],
+  "target_profiles_per_shape": {
+    "nominal": 120,
+    "everyday": 180
+  },
+  "reused_episodes": 90,
+  "new_train_episodes": 828,
+  "batches": [
+    {
+      "id": "cube-nominal-01",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 100000,
+      "seed_end": 100999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-01",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 200000,
+      "seed_end": 200999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-01",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 300000,
+      "seed_end": 300999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-01",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 400000,
+      "seed_end": 400999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-01",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 500000,
+      "seed_end": 500999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-01",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 600000,
+      "seed_end": 600999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-02",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 101000,
+      "seed_end": 101999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-02",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 201000,
+      "seed_end": 201999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-02",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 301000,
+      "seed_end": 301999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-02",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 401000,
+      "seed_end": 401999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-02",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 501000,
+      "seed_end": 501999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-02",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 601000,
+      "seed_end": 601999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-03",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 102000,
+      "seed_end": 102999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-03",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 202000,
+      "seed_end": 202999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-03",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 302000,
+      "seed_end": 302999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-03",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 402000,
+      "seed_end": 402999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-03",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 502000,
+      "seed_end": 502999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-03",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 602000,
+      "seed_end": 602999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-04",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 103000,
+      "seed_end": 103999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-04",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 203000,
+      "seed_end": 203999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-04",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 303000,
+      "seed_end": 303999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-04",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 403000,
+      "seed_end": 403999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-04",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 503000,
+      "seed_end": 503999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-04",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 603000,
+      "seed_end": 603999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-05",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 104000,
+      "seed_end": 104999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-05",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 204000,
+      "seed_end": 204999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-05",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 304000,
+      "seed_end": 304999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-05",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 404000,
+      "seed_end": 404999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-05",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 504000,
+      "seed_end": 504999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-05",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 604000,
+      "seed_end": 604999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-06",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 105000,
+      "seed_end": 105999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-06",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 205000,
+      "seed_end": 205999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-06",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 305000,
+      "seed_end": 305999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-06",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 405000,
+      "seed_end": 405999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-06",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 505000,
+      "seed_end": 505999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-06",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 605000,
+      "seed_end": 605999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-07",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 106000,
+      "seed_end": 106999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-07",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 206000,
+      "seed_end": 206999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-07",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 306000,
+      "seed_end": 306999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-07",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 406000,
+      "seed_end": 406999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-07",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 506000,
+      "seed_end": 506999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-07",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 606000,
+      "seed_end": 606999,
+      "count": 15
+    },
+    {
+      "id": "cube-nominal-08",
+      "shape": "cube",
+      "appearance": "nominal",
+      "seed_start": 107000,
+      "seed_end": 107999,
+      "count": 3
+    },
+    {
+      "id": "cube-everyday-08",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 207000,
+      "seed_end": 207999,
+      "count": 15
+    },
+    {
+      "id": "box-nominal-08",
+      "shape": "box",
+      "appearance": "nominal",
+      "seed_start": 307000,
+      "seed_end": 307999,
+      "count": 4
+    },
+    {
+      "id": "box-everyday-08",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 407000,
+      "seed_end": 407999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-nominal-08",
+      "shape": "cylinder",
+      "appearance": "nominal",
+      "seed_start": 507000,
+      "seed_end": 507999,
+      "count": 4
+    },
+    {
+      "id": "cylinder-everyday-08",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 607000,
+      "seed_end": 607999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-09",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 208000,
+      "seed_end": 208999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-09",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 408000,
+      "seed_end": 408999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-09",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 608000,
+      "seed_end": 608999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-10",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 209000,
+      "seed_end": 209999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-10",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 409000,
+      "seed_end": 409999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-10",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 609000,
+      "seed_end": 609999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-11",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 210000,
+      "seed_end": 210999,
+      "count": 15
+    },
+    {
+      "id": "box-everyday-11",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 410000,
+      "seed_end": 410999,
+      "count": 15
+    },
+    {
+      "id": "cylinder-everyday-11",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 610000,
+      "seed_end": 610999,
+      "count": 15
+    },
+    {
+      "id": "cube-everyday-12",
+      "shape": "cube",
+      "appearance": "everyday",
+      "seed_start": 211000,
+      "seed_end": 211999,
+      "count": 3
+    },
+    {
+      "id": "box-everyday-12",
+      "shape": "box",
+      "appearance": "everyday",
+      "seed_start": 411000,
+      "seed_end": 411999,
+      "count": 2
+    },
+    {
+      "id": "cylinder-everyday-12",
+      "shape": "cylinder",
+      "appearance": "everyday",
+      "seed_start": 611000,
+      "seed_end": 611999,
+      "count": 2
+    }
+  ],
+  "workers": 5,
+  "previous_workers": [
+    6,
+    3
+  ]
+}

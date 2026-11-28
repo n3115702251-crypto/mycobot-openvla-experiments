@@ -1,0 +1,109 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-14400-20261115/checkpoints/step-00014400",
+  "cases": [
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801001,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": 1
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": 2
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 7,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 6,
+        "yaw": 0
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 2,
+        "yaw": 4
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 5,
+        "yaw": null
+      }
+    }
+  ],
+  "workers": 1,
+  "horizon_s": 20,
+  "table_protection": "physx_collision_and_joint_drive_limits",
+  "renderer": "PathTracing-64spp-OptiX-full-spatial-1subframe-no-background-props"
+}

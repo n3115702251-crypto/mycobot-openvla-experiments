@@ -1,0 +1,312 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+  "adapter_sha256": "c7e422dff37c1542613dd5998a42fb4e326329780753c7f636994ba7ea173cab",
+  "count": 60,
+  "split": "test",
+  "horizon_s": 16,
+  "floor_margin_m": 0.002,
+  "control_hz": 5,
+  "cases": [
+    {
+      "shape": "box",
+      "seed": 2530200,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530100,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530300,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530201,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530101,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530301,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530202,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530102,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530302,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530203,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530103,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530303,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530204,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530104,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530304,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530205,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530105,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530305,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530206,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530106,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530306,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530207,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530107,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530307,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530208,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530108,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530308,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530209,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530109,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530309,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530210,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530110,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530310,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530211,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530111,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530311,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530212,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530112,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530312,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530213,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530113,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530313,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530214,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cube",
+      "seed": 2530114,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530314,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530215,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530216,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530217,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530218,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530219,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530220,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530221,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530222,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530223,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530224,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530225,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530226,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530227,
+      "appearance": "everyday"
+    },
+    {
+      "shape": "box",
+      "seed": 2530228,
+      "appearance": "nominal"
+    },
+    {
+      "shape": "box",
+      "seed": 2530229,
+      "appearance": "everyday"
+    }
+  ],
+  "design": "extra box coverage, identical protocol, new scenes"
+}

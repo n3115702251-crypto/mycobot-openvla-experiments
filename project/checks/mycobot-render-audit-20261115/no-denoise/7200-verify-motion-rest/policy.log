@@ -1,0 +1,215 @@
+2026-11-15 00:38:01.370682: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-15 00:38:01.398768: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.49it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  6.32it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  6.74it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  6.51it/s]
+POLICY_READY 34863 /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/checkpoints/step-00007200
+127.0.0.1 - - [15/Nov/2026 00:38:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:37] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:37] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:42] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:43] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:49] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:49] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:55] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:38:56] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:02] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:03] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:09] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:10] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:16] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:16] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:22] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:23] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:29] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:30] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:35] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:36] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:42] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:43] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:48] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:50] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:55] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:39:57] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:01] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:04] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:08] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:10] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:14] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:17] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:21] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:24] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:28] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:30] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:34] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:37] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:41] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:44] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:48] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:51] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:55] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:40:58] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:02] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:05] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:08] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:12] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:15] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:19] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:22] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:26] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:29] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:33] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:36] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:40] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:43] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:47] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:50] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:54] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:41:57] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:00] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:04] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:07] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:11] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:14] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:18] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:21] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:24] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:28] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:31] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:35] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:38] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:41] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:42] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:45] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:46] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:50] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:51] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:55] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:42:57] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:01] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:03] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:07] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:14] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:20] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:31] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:36] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:42] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:48] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:49] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:53] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:43:56] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:00] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:02] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:06] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:09] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:13] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:16] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:19] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:23] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:26] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:30] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:33] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:36] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:39] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:43] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:46] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:51] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:53] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:58] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:44:59] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:07] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:09] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:18] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:20] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:29] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:31] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:31] "POST /action HTTP/1.1" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 47334)
+Traceback (most recent call last):
+  File "/root/autodl-tmp/vla-project/checks/mycobot-render-audit-20261115/no-denoise/policy.py", line 92, in do_POST
+    self.reply(200, {"action": action.tolist()})
+  File "/root/autodl-tmp/vla-project/checks/mycobot-render-audit-20261115/no-denoise/policy.py", line 53, in reply
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.12/socketserver.py", line 318, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "/root/miniconda3/lib/python3.12/socketserver.py", line 349, in process_request
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/root/miniconda3/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.12/http/server.py", line 424, in handle_one_request
+    method()
+  File "/root/autodl-tmp/vla-project/checks/mycobot-render-audit-20261115/no-denoise/policy.py", line 94, in do_POST
+    self.reply(400, {"error": str(exc)})
+  File "/root/autodl-tmp/vla-project/checks/mycobot-render-audit-20261115/no-denoise/policy.py", line 52, in reply
+    self.end_headers()
+  File "/root/miniconda3/lib/python3.12/http/server.py", line 538, in end_headers
+    self.flush_headers()
+  File "/root/miniconda3/lib/python3.12/http/server.py", line 542, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "/root/miniconda3/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [15/Nov/2026 00:45:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:45:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:06] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:07] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:14] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:16] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:25] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:27] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:36] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:38] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:48] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:49] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:46:59] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:00] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:10] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:11] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:21] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:23] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:33] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:34] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:44] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:45] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:56] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:47:57] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:07] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:08] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:19] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:20] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:30] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:31] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:41] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:42] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:50] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:48:51] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:01] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:02] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:10] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:11] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:20] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:20] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:30] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:31] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:42] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:43] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:53] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:49:54] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:50:05] "POST /action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 00:50:06] "POST /action HTTP/1.1" 200 -

@@ -1,0 +1,13 @@
+GPU_BF16_OK 2.8.0+cu128 12.8 NVIDIA RTX PRO 6000 Blackwell Server Edition (256, 256)
+
+WARNING: autodl-container-56e9nt826x-781c7839:10 is taken because of /tmp/.X10-lock
+Remove this file if there is no X server autodl-container-56e9nt826x-781c7839:10
+A VNC server is already running as :10
+
+Desktop 'TurboVNC: autodl-container-56e9nt826x-781c7839:10 (isaac-viewer)' started on display autodl-container-56e9nt826x-781c7839:10
+
+Starting applications specified in /home/isaac-viewer/.vnc/isaac-xstartup
+Log file is /home/isaac-viewer/.vnc/autodl-container-56e9nt826x-781c7839:10.log
+
+  dimensions:    1600x900 pixels (423x238 millimeters)
+DESKTOP_LOOPBACK_OK RFB 003.008

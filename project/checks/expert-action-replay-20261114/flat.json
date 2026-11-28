@@ -1,0 +1,77 @@
+[
+  {
+    "seed": 650049,
+    "split": "train",
+    "shape": "box",
+    "sampling": {
+      "direction": 4,
+      "yaw": 1
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/episodes/train-box-650049-56d289be/episode.json",
+    "low_tick": 31,
+    "reference_phase": "place",
+    "band": "clear",
+    "min_target_z_m": 0.005193447760556885
+  },
+  {
+    "seed": 650050,
+    "split": "train",
+    "shape": "box",
+    "sampling": {
+      "direction": 5,
+      "yaw": 2
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/episodes/train-box-650050-aaa8d2e0/episode.json",
+    "low_tick": 10,
+    "reference_phase": "descend",
+    "band": "middle",
+    "min_target_z_m": 0.0029384824719490416
+  },
+  {
+    "seed": 650053,
+    "split": "train",
+    "shape": "box",
+    "sampling": {
+      "direction": 0,
+      "yaw": 4
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/episodes/train-box-650053-0db19ae0/episode.json",
+    "low_tick": 18,
+    "reference_phase": "descend",
+    "band": "low",
+    "min_target_z_m": 0.0012586995471029067
+  },
+  {
+    "seed": 680002,
+    "split": "train",
+    "shape": "sphere",
+    "sampling": {
+      "direction": 2,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/episodes/train-sphere-680002-fd3a6686/episode.json",
+    "low_tick": 25,
+    "reference_phase": "place",
+    "band": "clear",
+    "min_target_z_m": 0.010999999940395314
+  },
+  {
+    "seed": 680093,
+    "split": "train",
+    "shape": "sphere",
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "reference": "/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/episodes/train-sphere-680093-b3243383/episode.json",
+    "low_tick": 14,
+    "reference_phase": "descend",
+    "band": "low",
+    "min_target_z_m": 0.0010206351168569883
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "seed": 680039,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680039-2d6caae3",
+    "start_m": [
+      0.04761889576911926,
+      0.13166163861751556,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.06745707905227348,
+      -0.15153268048298618,
+      0.010999999940395355
+    ],
+    "original_success": false,
+    "original_reason": "object_outside_yellow_workspace"
+  },
+  {
+    "seed": 680041,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680041-52f942c7",
+    "start_m": [
+      0.15610966086387634,
+      -0.01052764616906643,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.14683451724273375,
+      -0.12401632681429718,
+      0.010999999940395355
+    ],
+    "original_success": false,
+    "original_reason": "stalled_retreat"
+  },
+  {
+    "seed": 680050,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680050-9240b85c",
+    "start_m": [
+      0.1559673398733139,
+      0.11600750684738159,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.15296528351496916,
+      0.006171700573741862,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  },
+  {
+    "seed": 680164,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680164-24cc212c",
+    "start_m": [
+      0.00829654186964035,
+      -0.1714518815279007,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.16689892421257263,
+      0.07223449542846425,
+      0.010999999940395355
+    ],
+    "original_success": false,
+    "original_reason": "object_did_not_lift"
+  },
+  {
+    "seed": 680168,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680168-0b73ca52",
+    "start_m": [
+      0.0744011402130127,
+      -0.11855679005384445,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.1583734737562098,
+      -0.0314200489742566,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  },
+  {
+    "seed": 680169,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 2,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680169-4c19ecd1",
+    "start_m": [
+      0.13128960132598877,
+      0.01424979418516159,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.09351594445465997,
+      0.14735731061930155,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  },
+  {
+    "seed": 680173,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680173-dc3da9c0",
+    "start_m": [
+      0.11703293025493622,
+      0.16494320333003998,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.019614524168188437,
+      0.17198829400668433,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  },
+  {
+    "seed": 680177,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680177-dd92e3b7",
+    "start_m": [
+      0.12425108999013901,
+      0.15959396958351135,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.046855447064580266,
+      -0.16652965677435488,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  },
+  {
+    "seed": 680184,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680184-a04e9125",
+    "start_m": [
+      0.0767732709646225,
+      0.13575005531311035,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.13830562378937725,
+      0.1144206231504016,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  },
+  {
+    "seed": 680190,
+    "shape": "sphere",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 2,
+      "yaw": null
+    },
+    "physics_only": true,
+    "episode": "train-sphere-680190-d4af4f23",
+    "start_m": [
+      0.16580957174301147,
+      -0.010390599258244038,
+      0.010999999940395355
+    ],
+    "goal_m": [
+      0.11818923854553605,
+      0.10904266268153037,
+      0.010999999940395355
+    ],
+    "original_success": true,
+    "original_reason": "placed_and_stable"
+  }
+]

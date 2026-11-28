@@ -1,0 +1,6 @@
+2026-11-14T21:01:17+08:00 TRAIN_SEGMENT 7201 9600
+2026-11-14T22:05:32+08:00 EVAL_START validation-9600-repeat-1 30 2 53167
+2026-11-14T22:15:06+08:00 EVAL_COMPLETE validation-9600-repeat-1 {'cube': (4, 6), 'box': (2, 6), 'cylinder': (3, 6), 'cylinder-side': (0, 6), 'sphere': (0, 6)}
+2026-11-14T22:15:06+08:00 EVAL_START validation-9600-repeat-2 30 2 41405
+2026-11-14T22:25:32+08:00 EVAL_COMPLETE validation-9600-repeat-2 {'cube': (3, 6), 'box': (0, 6), 'cylinder': (2, 6), 'cylinder-side': (0, 6), 'sphere': (1, 6)}
+2026-11-14T22:25:32+08:00 PAIRED_EVALUATION_COMPLETE {'pass_to_fail': 5, 'pass_to_pass': 4, 'fail_to_pass': 2, 'fail_to_fail': 19} {'cube': {'n_per_repeat': 6, 'success': [4, 3], 'lifts': [6, 5]}, 'box': {'n_per_repeat': 6, 'success': [2, 0], 'lifts': [3, 4]}, 'cylinder': {'n_per_repeat': 6, 'success': [3, 2], 'lifts': [4, 2]}, 'cylinder-side': {'n_per_repeat': 6, 'success': [0, 0], 'lifts': [2, 1]}, 'sphere': {'n_per_repeat': 6, 'success': [0, 1], 'lifts': [1, 4]}}

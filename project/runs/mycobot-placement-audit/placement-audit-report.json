@@ -1,0 +1,685 @@
+{
+  "comparison_settings": {
+    "control_hz": 5,
+    "horizon_seconds": 16,
+    "floor_projection_margin_mm": 2,
+    "scoring": "inclusive terminal observation, measured gripper opening within tolerance, object in target and stable for 0.5 s"
+  },
+  "fresh_counts": {
+    "previous": {
+      "cube": {
+        "success": 2,
+        "completed": 3,
+        "planned": 3
+      },
+      "box": {
+        "success": 2,
+        "completed": 3,
+        "planned": 3
+      },
+      "cylinder": {
+        "success": 2,
+        "completed": 3,
+        "planned": 3
+      }
+    },
+    "optimized": {
+      "cube": {
+        "success": 3,
+        "completed": 3,
+        "planned": 3
+      },
+      "box": {
+        "success": 2,
+        "completed": 3,
+        "planned": 3
+      },
+      "cylinder": {
+        "success": 2,
+        "completed": 3,
+        "planned": 3
+      }
+    }
+  },
+  "paired_cases": [
+    {
+      "seed": 2500100,
+      "shape": "cube",
+      "profile": "nominal",
+      "old": {
+        "success": false,
+        "reason": "time_limit",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 1.6,
+          "lift": 3.0,
+          "carry": 3.6,
+          "above_goal": 4.2
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 1.8,
+          "lift": 3.2,
+          "carry": 4.0,
+          "above_goal": 4.6,
+          "descend_command": 4.6,
+          "open_command": 5.4,
+          "gripper_open": 5.6,
+          "resting_in_goal": 5.8,
+          "success": 6.4
+        }
+      }
+    },
+    {
+      "seed": 2500101,
+      "shape": "cube",
+      "profile": "everyday",
+      "old": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 1.8,
+          "lift": 2.4,
+          "carry": 3.8,
+          "above_goal": 4.6,
+          "descend_command": 5.6,
+          "open_command": 6.4,
+          "resting_in_goal": 6.6,
+          "gripper_open": 6.6,
+          "success": 7.2
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 1.8,
+          "lift": 2.4,
+          "carry": 3.8,
+          "above_goal": 4.6,
+          "descend_command": 4.6,
+          "open_command": 5.4,
+          "resting_in_goal": 5.6,
+          "gripper_open": 5.6,
+          "success": 6.2
+        }
+      }
+    },
+    {
+      "seed": 2500102,
+      "shape": "cube",
+      "profile": "everyday",
+      "old": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.8,
+          "lift": 3.2,
+          "carry": 4.2,
+          "above_goal": 5.0,
+          "descend_command": 7.4,
+          "open_command": 8.0,
+          "gripper_open": 8.2,
+          "resting_in_goal": 8.4,
+          "retreat_clearance": 8.6,
+          "success": 9.0
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 2.0,
+          "lift": 3.4,
+          "carry": 4.4,
+          "above_goal": 5.2,
+          "descend_command": 5.2,
+          "open_command": 6.0,
+          "gripper_open": 6.2,
+          "resting_in_goal": 6.4,
+          "retreat_clearance": 7.0,
+          "success": 7.0
+        }
+      }
+    },
+    {
+      "seed": 2500200,
+      "shape": "box",
+      "profile": "nominal",
+      "old": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 2.0,
+          "lift": 3.4,
+          "carry": 4.4,
+          "above_goal": 5.0,
+          "descend_command": 5.0,
+          "open_command": 6.0,
+          "gripper_open": 6.2,
+          "resting_in_goal": 6.4,
+          "retreat_clearance": 6.6,
+          "success": 7.0
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 2.0,
+          "lift": 3.4,
+          "carry": 4.4,
+          "above_goal": 5.0,
+          "descend_command": 5.2,
+          "open_command": 6.4,
+          "gripper_open": 6.6,
+          "resting_in_goal": 6.8,
+          "retreat_clearance": 7.0,
+          "success": 7.4
+        }
+      }
+    },
+    {
+      "seed": 2500201,
+      "shape": "box",
+      "profile": "everyday",
+      "old": {
+        "success": false,
+        "reason": "time_limit",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.6
+        }
+      },
+      "new": {
+        "success": false,
+        "reason": "time_limit",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.6
+        }
+      }
+    },
+    {
+      "seed": 2500202,
+      "shape": "box",
+      "profile": "everyday",
+      "old": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.8,
+          "lift": 3.2,
+          "carry": 4.2,
+          "above_goal": 4.8,
+          "descend_command": 5.6,
+          "open_command": 6.4,
+          "gripper_open": 6.6,
+          "resting_in_goal": 6.8,
+          "retreat_clearance": 7.4,
+          "success": 7.4
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.8,
+          "lift": 3.2,
+          "carry": 4.4,
+          "above_goal": 5.0,
+          "descend_command": 5.2,
+          "open_command": 6.0,
+          "gripper_open": 6.2,
+          "resting_in_goal": 6.4,
+          "retreat_clearance": 6.8,
+          "success": 7.0
+        }
+      }
+    },
+    {
+      "seed": 2500300,
+      "shape": "cylinder",
+      "profile": "nominal",
+      "old": {
+        "success": false,
+        "reason": "time_limit",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 1.8,
+          "lift": 3.2,
+          "carry": 4.0,
+          "above_goal": 4.6
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.6,
+          "close_command": 1.8,
+          "lift": 3.2,
+          "carry": 4.2,
+          "above_goal": 4.8,
+          "descend_command": 6.0,
+          "open_command": 7.0,
+          "gripper_open": 7.2,
+          "resting_in_goal": 7.4,
+          "success": 8.0
+        }
+      }
+    },
+    {
+      "seed": 2500301,
+      "shape": "cylinder",
+      "profile": "everyday",
+      "old": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.6,
+          "lift": 2.4,
+          "carry": 3.0,
+          "above_goal": 3.8,
+          "descend_command": 13.2,
+          "open_command": 14.0,
+          "resting_in_goal": 14.2,
+          "gripper_open": 14.2,
+          "success": 14.8
+        }
+      },
+      "new": {
+        "success": false,
+        "reason": "time_limit",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.6,
+          "lift": 13.6,
+          "carry": 13.6
+        }
+      }
+    },
+    {
+      "seed": 2500302,
+      "shape": "cylinder",
+      "profile": "everyday",
+      "old": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.6,
+          "lift": 3.0,
+          "carry": 3.6,
+          "above_goal": 4.2,
+          "descend_command": 10.4,
+          "open_command": 11.4,
+          "gripper_open": 11.6,
+          "resting_in_goal": 11.8,
+          "success": 12.4
+        }
+      },
+      "new": {
+        "success": true,
+        "reason": "placed_and_stable",
+        "stages": {
+          "approach": 0.8,
+          "close_command": 1.6,
+          "lift": 3.0,
+          "carry": 3.6,
+          "above_goal": 4.2,
+          "descend_command": 4.4,
+          "open_command": 5.4,
+          "gripper_open": 5.6,
+          "resting_in_goal": 5.8,
+          "retreat_clearance": 6.2,
+          "success": 6.4
+        }
+      }
+    }
+  ],
+  "common_success_count": 5,
+  "common_success_median_duration_change_s": -1.0,
+  "checks": {
+    "expert_replay": {
+      "replays": [
+        {
+          "shape": "cube",
+          "seed": 1000000,
+          "floor_margin_m": 0,
+          "recorded_actions": 37,
+          "issued_calls": 36,
+          "success": true,
+          "reason": "placed_and_stable",
+          "returncode": 0,
+          "max_tcp_position_difference_mm": 0.001,
+          "projected_steps": 0,
+          "workspace_stop": null,
+          "max_lift_cm": 4.743,
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/replay-cube-1000000-strict/episodes/validation-cube-1000000-0f9c5eab/episode.json"
+        },
+        {
+          "shape": "box",
+          "seed": 1020000,
+          "floor_margin_m": 0,
+          "recorded_actions": 37,
+          "issued_calls": 36,
+          "success": true,
+          "reason": "placed_and_stable",
+          "returncode": 0,
+          "max_tcp_position_difference_mm": 0.112,
+          "projected_steps": 0,
+          "workspace_stop": null,
+          "max_lift_cm": 4.716,
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/replay-box-1020000-strict/episodes/validation-box-1020000-d32f1201/episode.json"
+        },
+        {
+          "shape": "cylinder",
+          "seed": 1002000,
+          "floor_margin_m": 0,
+          "recorded_actions": 37,
+          "issued_calls": 36,
+          "success": true,
+          "reason": "placed_and_stable",
+          "returncode": 0,
+          "max_tcp_position_difference_mm": 0.046,
+          "projected_steps": 0,
+          "workspace_stop": null,
+          "max_lift_cm": 4.998,
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/replay-cylinder-1002000-strict/episodes/validation-cylinder-1002000-03390f96/episode.json"
+        },
+        {
+          "shape": "box",
+          "seed": 1020100,
+          "floor_margin_m": 0,
+          "recorded_actions": 38,
+          "issued_calls": 8,
+          "success": false,
+          "reason": "policy_target_outside_workspace",
+          "returncode": 0,
+          "max_tcp_position_difference_mm": 0.0,
+          "projected_steps": 0,
+          "workspace_stop": {
+            "tick": 7,
+            "target_m": [
+              0.12082041177323685,
+              -0.053315179698139196,
+              0.003968421160261984
+            ],
+            "observed_tcp_m": [
+              0.11852165210570281,
+              -0.05361827334176731,
+              0.01144083218083386
+            ],
+            "requested_action": [
+              0.0022987596675340394,
+              0.0003030936436281134,
+              -0.007472411020571876,
+              0.003926661975738411,
+              -0.040029673531456256,
+              -0.0006958406972013352,
+              1.0
+            ]
+          },
+          "max_lift_cm": 0.0,
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/replay-box-1020100-strict/episodes/validation-box-1020100-41a18fa3/episode.json"
+        },
+        {
+          "shape": "box",
+          "seed": 1020100,
+          "floor_margin_m": 0.002,
+          "recorded_actions": 38,
+          "issued_calls": 37,
+          "success": true,
+          "reason": "placed_and_stable",
+          "returncode": 0,
+          "max_tcp_position_difference_mm": 0.182,
+          "projected_steps": 1,
+          "workspace_stop": null,
+          "max_lift_cm": 5.302,
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/replay-box-1020100-projected/episodes/validation-box-1020100-044bdafb/episode.json"
+        }
+      ]
+    },
+    "floor_counterfactual": {
+      "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+      "horizon_seconds": 16,
+      "floor_margin_m": 0.002,
+      "counts": {
+        "cube": {
+          "success": 1,
+          "completed": 1,
+          "planned": 1
+        }
+      },
+      "results": [
+        {
+          "shape": "cube",
+          "seed": 2000000,
+          "appearance": "everyday",
+          "wall_seconds": 51.79,
+          "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/floor-cube/logs/cube-2000000-everyday.log",
+          "returncode": 0,
+          "status": "complete",
+          "success": true,
+          "reason": "placed_and_stable",
+          "policy_ik_error": null,
+          "start_m": [
+            0.15672072768211365,
+            -0.06429517269134521,
+            0.01099995244294405
+          ],
+          "goal_m": [
+            0.1648641746545699,
+            0.07030217702659758,
+            0.01099995244294405
+          ],
+          "max_lift_m": 0.049980610609054565,
+          "final_object_m": [
+            0.16429412364959717,
+            0.07027199119329453,
+            0.01099995244294405
+          ],
+          "actions": 33,
+          "sim_seconds": 6.6,
+          "workspace_stop": null,
+          "projected_steps": 0,
+          "stages": {
+            "approach": 0.8,
+            "close_command": 1.8,
+            "lift": 3.2,
+            "carry": 4.0,
+            "above_goal": 4.8,
+            "descend_command": 4.8,
+            "open_command": 5.6,
+            "gripper_open": 5.8,
+            "resting_in_goal": 6.0,
+            "success": 6.6
+          },
+          "terminal_state": {
+            "object_m": [
+              0.16429412364959717,
+              0.07027199119329453,
+              0.01099995244294405
+            ],
+            "gripper_rad": 0.13957315683364868,
+            "inside_goal": true,
+            "resting": true,
+            "gripper_open": true,
+            "last_open_command": true,
+            "stable_since_s": 6.0
+          },
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/floor-cube/episodes/test-cube-2000000-6f76136e/episode.json"
+        }
+      ]
+    },
+    "time_counterfactual": {
+      "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+      "horizon_seconds": 20,
+      "floor_margin_m": 0.0,
+      "counts": {
+        "box": {
+          "success": 1,
+          "completed": 1,
+          "planned": 1
+        }
+      },
+      "results": [
+        {
+          "shape": "box",
+          "seed": 2020100,
+          "appearance": "everyday",
+          "wall_seconds": 58.7,
+          "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/settle-box/logs/box-2020100-everyday.log",
+          "returncode": 0,
+          "status": "complete",
+          "success": true,
+          "reason": "placed_and_stable",
+          "policy_ik_error": null,
+          "start_m": [
+            0.17091888189315796,
+            -0.05942775681614876,
+            0.008999952115118504
+          ],
+          "goal_m": [
+            0.18424575393225495,
+            0.05351142111942073,
+            0.008999952115118504
+          ],
+          "max_lift_m": 0.04695490375161171,
+          "final_object_m": [
+            0.1863008737564087,
+            0.05338666960597038,
+            0.008999952115118504
+          ],
+          "actions": 43,
+          "sim_seconds": 8.6,
+          "workspace_stop": null,
+          "projected_steps": 0,
+          "stages": {
+            "approach": 0.8,
+            "close_command": 1.8,
+            "lift": 3.2,
+            "carry": 4.2,
+            "above_goal": 4.8,
+            "descend_command": 6.8,
+            "open_command": 7.6,
+            "gripper_open": 7.8,
+            "resting_in_goal": 8.0,
+            "retreat_clearance": 8.2,
+            "success": 8.6
+          },
+          "terminal_state": {
+            "object_m": [
+              0.1863008737564087,
+              0.05338666960597038,
+              0.008999952115118504
+            ],
+            "gripper_rad": 0.1395731270313263,
+            "inside_goal": true,
+            "resting": true,
+            "gripper_open": true,
+            "last_open_command": true,
+            "stable_since_s": 8.0
+          },
+          "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/settle-box/episodes/test-box-2020100-f32e05a2/episode.json"
+        }
+      ]
+    }
+  },
+  "candidate_selection": {
+    "best": {
+      "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+      "step": 160,
+      "selection_scores": [
+        6,
+        6,
+        8,
+        -160
+      ],
+      "expert_frame_hits": {
+        "preclose": 7,
+        "close": 9,
+        "lift": 8,
+        "settle": 9,
+        "transfer": 9,
+        "mid": 9,
+        "release": 9,
+        "approach": 9,
+        "grasp_descent": 9,
+        "before_place": 9,
+        "place": 8,
+        "place_lower": 9,
+        "retreat": 3
+      },
+      "summary": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/validation-160/summary.json"
+    },
+    "candidates": [
+      {
+        "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+        "step": 160,
+        "selection_scores": [
+          6,
+          6,
+          8,
+          -160
+        ],
+        "expert_frame_hits": {
+          "preclose": 7,
+          "close": 9,
+          "lift": 8,
+          "settle": 9,
+          "transfer": 9,
+          "mid": 9,
+          "release": 9,
+          "approach": 9,
+          "grasp_descent": 9,
+          "before_place": 9,
+          "place": 8,
+          "place_lower": 9,
+          "retreat": 3
+        },
+        "summary": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/validation-160/summary.json"
+      },
+      {
+        "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000480",
+        "step": 480,
+        "selection_scores": [
+          5,
+          5,
+          6,
+          -480
+        ],
+        "expert_frame_hits": {
+          "preclose": 7,
+          "close": 9,
+          "lift": 8,
+          "settle": 9,
+          "transfer": 8,
+          "mid": 9,
+          "release": 9,
+          "approach": 9,
+          "grasp_descent": 9,
+          "before_place": 9,
+          "place": 8,
+          "place_lower": 9,
+          "retreat": 3
+        },
+        "summary": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/validation-480/summary.json"
+      }
+    ]
+  }
+}

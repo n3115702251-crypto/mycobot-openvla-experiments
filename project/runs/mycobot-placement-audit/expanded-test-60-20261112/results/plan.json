@@ -1,0 +1,427 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+  "horizon_seconds": 16,
+  "floor_margin_m": 0.002,
+  "cases": [
+    {
+      "shape": "box",
+      "seed": 2530200,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530100,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530300,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530201,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530101,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530301,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530202,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530102,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530302,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530203,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530103,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530303,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530204,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530104,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530304,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530205,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530105,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530305,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530206,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530106,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530306,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530207,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530107,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530307,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530208,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530108,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530308,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530209,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530109,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530309,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530210,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530110,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530310,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530211,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530111,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530311,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530212,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530112,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530312,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530213,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530113,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530313,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530214,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2530114,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2530314,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530215,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530216,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530217,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530218,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530219,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530220,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530221,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530222,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530223,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530224,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530225,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530226,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530227,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530228,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2530229,
+      "appearance": {
+        "profile": "everyday"
+      }
+    }
+  ]
+}

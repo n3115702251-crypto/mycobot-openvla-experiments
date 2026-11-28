@@ -1,0 +1,39 @@
+{
+  "fileFormat": "tfrecord",
+  "moduleName": "__main__",
+  "name": "mycobot_pick_place",
+  "splits": [
+    {
+      "filepathTemplate": "{DATASET}-{SPLIT}.{FILEFORMAT}-{SHARD_X_OF_Y}",
+      "name": "train",
+      "numBytes": "740495789",
+      "shardLengths": [
+        "60",
+        "60",
+        "60",
+        "60",
+        "60",
+        "60",
+        "60",
+        "60"
+      ]
+    },
+    {
+      "filepathTemplate": "{DATASET}-{SPLIT}.{FILEFORMAT}-{SHARD_X_OF_Y}",
+      "name": "validation",
+      "numBytes": "14062918",
+      "shardLengths": [
+        "9"
+      ]
+    },
+    {
+      "filepathTemplate": "{DATASET}-{SPLIT}.{FILEFORMAT}-{SHARD_X_OF_Y}",
+      "name": "test",
+      "numBytes": "14143270",
+      "shardLengths": [
+        "9"
+      ]
+    }
+  ],
+  "version": "1.0.0"
+}

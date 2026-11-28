@@ -1,0 +1,101 @@
+{
+  "tfds_dir": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/rlds/mycobot_pick_place/1.0.0",
+  "counts": {
+    "train": 72,
+    "validation": 9,
+    "test": 9
+  },
+  "camera": {
+    "version": "workbench-front-high-v1",
+    "prim": "/World/ObservationCamera",
+    "resolution_wh": [
+      640,
+      480
+    ],
+    "usd_camera_to_world": [
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        -0.7384854939281261,
+        0.0,
+        0.6742693640213325,
+        0.0
+      ],
+      [
+        0.6742693640213324,
+        0.0,
+        0.738485493928126,
+        0.0
+      ],
+      [
+        0.4700000000000001,
+        0.0,
+        0.42000000000000004,
+        1.0
+      ]
+    ],
+    "focal_length": 24.0,
+    "horizontal_aperture": 24.0,
+    "vertical_aperture": 18.0
+  },
+  "action_convention": {
+    "frame": "robot_base",
+    "translation": "delta metres",
+    "rotation": "extrinsic xyz delta radians, left-compose in robot base",
+    "gripper": "absolute target: 0 closed, 1 open",
+    "recording": "observation before command; last observation has no action"
+  },
+  "dataset_id": "mycobot_pick_place",
+  "action_statistics": {
+    "q01": [
+      -0.009404030554115697,
+      -0.016959636704239504,
+      -0.014613557735214272,
+      -0.04067167661677821,
+      -0.08728766958901339,
+      -0.0007444794381416712,
+      0.0
+    ],
+    "q99": [
+      0.01559442298496323,
+      0.01998722850053868,
+      0.0179380528565896,
+      0.03273929290005558,
+      0.05905774209230325,
+      0.03944142880836241,
+      1.0
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "constant_mask": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "constant_values": [
+      -0.0009981629175450923,
+      -0.016559807046814295,
+      -0.011170338462299312,
+      0.003977666701240274,
+      -0.00830051513504726,
+      -0.0003070105224187549,
+      1.0
+    ],
+    "training_actions": 2654
+  }
+}

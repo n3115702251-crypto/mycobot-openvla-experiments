@@ -1,0 +1,5 @@
+2026-11-15T11:19:12+08:00 EVAL_START 9600-matched-10-clean 10 1 50667
+
+RESTART WITH ISOLATED KIT CACHE, ORIGINAL SYNCHRONOUS CAPTURE
+2026-11-15T11:31:02+08:00 EVAL_START 9600-matched-10-clean 10 1 48967
+2026-11-15T11:49:40+08:00 EVAL_COMPLETE 9600-matched-10-clean {'cube': (1, 2), 'box': (1, 2), 'cylinder': (2, 2), 'cylinder-side': (2, 2), 'sphere': (1, 2)}

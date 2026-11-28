@@ -1,0 +1,89 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/checkpoints/step-00007200",
+  "cases": [
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": 2
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 7,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 6,
+        "yaw": 0
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 5,
+        "yaw": null
+      }
+    }
+  ],
+  "workers": 2,
+  "horizon_s": 20,
+  "table_protection": "physx_collision_and_joint_drive_limits",
+  "renderer": "PathTracing-64spp-no-OptiX-1subframe"
+}

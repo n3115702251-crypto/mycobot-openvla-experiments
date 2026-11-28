@@ -1,0 +1,11 @@
+REPLACED 1650000 box 49
+REPLACED 1650001 box 48
+REPLACED 1650002 box 40
+REPLACED 1640000 cube 46
+REPLACED 1640001 cube 59
+REPLACED 1640002 cube 38
+REPLACED 1660001 cylinder 42
+VALIDATION_V2_READY {'test': 150, 'train': 1417, 'validation': 15} /root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/rlds/dataset-manifest.json
+prepare-validation-v2.py 0
+VALIDATION_EXAMPLES_READY (1332, 2808) 10
+make-validation-examples.py 0

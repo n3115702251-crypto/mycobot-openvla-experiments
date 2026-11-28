@@ -1,0 +1,12 @@
+2026-11-14T18:10:50+08:00 ADOPT_TRAINING 26308 3600
+2026-11-14T18:32:01+08:00 EVAL_START review-3600 15 2 48883
+2026-11-14T18:36:16+08:00 EVAL_COMPLETE review-3600 {'cube': (0, 3), 'box': (0, 3), 'cylinder': (1, 3), 'cylinder-side': (0, 3), 'sphere': (0, 3)}
+2026-11-14T18:36:16+08:00 TRAIN_SEGMENT 3601 4800
+2026-11-14T19:08:30+08:00 EVAL_START review-4800 15 2 58303
+2026-11-14T19:13:23+08:00 EVAL_COMPLETE review-4800 {'cube': (2, 3), 'box': (0, 3), 'cylinder': (2, 3), 'cylinder-side': (1, 3), 'sphere': (1, 3)}
+2026-11-14T19:13:23+08:00 EVAL_START validation-2400 30 2 56285
+2026-11-14T19:25:01+08:00 EVAL_COMPLETE validation-2400 {'cube': (4, 6), 'box': (1, 6), 'cylinder': (2, 6), 'cylinder-side': (0, 6), 'sphere': (0, 6)}
+2026-11-14T19:25:01+08:00 EVAL_START validation-4800 30 2 49097
+2026-11-14T19:35:24+08:00 EVAL_COMPLETE validation-4800 {'cube': (5, 6), 'box': (1, 6), 'cylinder': (3, 6), 'cylinder-side': (1, 6), 'sphere': (2, 6)}
+2026-11-14T19:35:24+08:00 CONTINUATION_DECISION {"step": 4800, "comparison_step": 2400, "same_15_delta": {"cube": 0, "box": 0, "cylinder": 1, "cylinder-side": 0, "sphere": 0}, "extend": true, "reason": "check_on_30_scenes", "same_30_delta": {"cube": 1, "box": 0, "cylinder": 1, "cylinder-side": 1, "sphere": 2}, "additional_15_delta": 5, "free_disk_gb": 33.26}
+2026-11-14T19:35:24+08:00 TRAIN_SEGMENT 4801 6000

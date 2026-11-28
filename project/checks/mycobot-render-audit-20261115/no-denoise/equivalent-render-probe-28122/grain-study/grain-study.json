@@ -1,0 +1,650 @@
+[
+  {
+    "name": "original",
+    "file": "original-1.png",
+    "seconds": 0.03859082609415054,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.0,
+    "actual_optix": false,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "original",
+    "file": "original-2.png",
+    "seconds": 0.0303899385035038,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.0,
+    "actual_optix": false,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "original",
+    "file": "original-3.png",
+    "seconds": 0.03151915222406387,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.0,
+    "actual_optix": false,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "optix-0.35",
+    "file": "optix-0.35-1.png",
+    "seconds": 0.03160131350159645,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.35,
+    "actual_optix": true,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "optix-0.35",
+    "file": "optix-0.35-2.png",
+    "seconds": 0.03070121631026268,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.35,
+    "actual_optix": true,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "optix-0.35",
+    "file": "optix-0.35-3.png",
+    "seconds": 0.031088385730981827,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.35,
+    "actual_optix": true,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "optix-0.00",
+    "file": "optix-0.00-1.png",
+    "seconds": 0.026456929743289948,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.0,
+    "actual_optix": true,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "optix-0.00",
+    "file": "optix-0.00-2.png",
+    "seconds": 0.027670081704854965,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.0,
+    "actual_optix": true,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "optix-0.00",
+    "file": "optix-0.00-3.png",
+    "seconds": 0.028096381574869156,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 0.0,
+    "actual_optix": true,
+    "configured_spp": 64,
+    "subframes": 1
+  },
+  {
+    "name": "samples-x4",
+    "file": "samples-x4-1.png",
+    "seconds": 0.038244061172008514,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 1.0,
+    "actual_optix": false,
+    "configured_spp": 64,
+    "subframes": 4
+  },
+  {
+    "name": "samples-x4",
+    "file": "samples-x4-2.png",
+    "seconds": 0.041041065007448196,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 1.0,
+    "actual_optix": false,
+    "configured_spp": 64,
+    "subframes": 4
+  },
+  {
+    "name": "samples-x4",
+    "file": "samples-x4-3.png",
+    "seconds": 0.0417775958776474,
+    "camera": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    },
+    "joint": [
+      0.38817042112350464,
+      0.13088203966617584,
+      -1.624609351158142,
+      -0.0938481017947197,
+      0.0025555132888257504,
+      0.387871116399765
+    ],
+    "actual_blend": 1.0,
+    "actual_optix": false,
+    "configured_spp": 64,
+    "subframes": 4
+  }
+]

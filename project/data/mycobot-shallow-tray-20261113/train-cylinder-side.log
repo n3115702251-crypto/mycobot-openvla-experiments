@@ -1,0 +1,467 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1794561612.026743   25787 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1794561612.026794   25787 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+2026-11-13T09:20:11Z [Info] [carb] Logging to file: /root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/logs/Kit/Isaac-Sim Python/6.0/kit_20261113_172011.log
+[0.112s] [ext: omni.assets.plugins-0.0.0] startup
+[0.113s] [ext: omni.blobkey-1.1.2] startup
+[0.113s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.710s] [ext: omni.client.lib-1.1.1] startup
+[0.726s] [ext: omni.client-1.3.0] startup
+[0.731s] [ext: omni.protobuf.lib-1.0.0] startup
+[0.732s] [ext: omni.grpc.lib-1.0.0] startup
+[0.738s] [ext: omni.metrics.core-0.0.3] startup
+[0.738s] [ext: omni.datastore-0.0.0] startup
+[0.739s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.743s] [ext: omni.hsscclient-1.1.4] startup
+[0.743s] [ext: omni.stats-1.0.1] startup
+[0.744s] [ext: omni.ujitso.default-1.0.0] startup
+[0.748s] [ext: omni.gpu_foundation-0.0.0] startup
+[1.040s] [ext: carb.windowing.plugins-1.0.1] startup
+[1.041s] [ext: omni.kit.renderer.init-1.0.1] startup
+2026-11-13T09:20:12Z [1,118ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.71.05     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32853   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | b8ca446a.. |
+|     |                                  |        |     |            | 49        |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 5.15.0-171-generic
+| Processor: Intel(R) Xeon(R) Platinum 8470Q
+| Bare Metal Cores: 104 | Bare Metal Logical Cores: 208
+| Core Usage Quota: 25
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94208 | Free Memory: 74116
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+[2.201s] [ext: omni.kit.pipapi-0.0.0] startup
+[2.204s] [ext: omni.kit.pip_archive-0.0.0] startup
+[2.204s] [ext: isaacsim.pip.newton-0.6.0] startup
+[2.205s] [ext: omni.pip.compute-1.9.0] startup
+[2.205s] [ext: omni.isaac.core_archive-5.3.0] startup
+[2.206s] [ext: omni.kit.telemetry-0.5.2] startup
+[2.256s] [ext: omni.kit.loop-isaac-1.6.0] startup
+[2.259s] [ext: omni.kit.test-2.0.7] startup
+[2.354s] [ext: omni.materialx.libs-1.0.9] startup
+[2.365s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[2.365s] [ext: omni.usd.config-1.0.7] startup
+[2.372s] [ext: omni.usd.libs-1.0.3] startup
+[2.485s] [ext: omni.iray.libs-0.0.1] startup
+[2.491s] [ext: omni.mdl-57.0.3] startup
+[2.590s] [ext: omni.mdl.neuraylib-0.2.20] startup
+[2.592s] [ext: omni.kit.usd.mdl-1.1.9] startup
+[2.743s] [ext: omni.appwindow-1.2.2] startup
+[2.747s] [ext: omni.kit.renderer.core-1.2.2] startup
+2026-11-13T09:20:14Z [2,744ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-13T09:20:14Z [2,744ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[2.786s] [ext: omni.kit.renderer.capture-2.0.1] startup
+[2.788s] [ext: omni.kit.renderer.imgui-2.0.6] startup
+2026-11-13T09:20:14Z [2,772ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-13T09:20:14Z [2,772ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-11-13T09:20:14Z [2,774ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-13T09:20:14Z [2,774ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[2.962s] [ext: omni.ui-3.1.3] startup
+[2.978s] [ext: omni.kit.mainwindow-1.0.3] startup
+[2.979s] [ext: carb.audio-0.1.0] startup
+[2.986s] [ext: omni.uiaudio-1.0.0] startup
+[2.987s] [ext: omni.kit.uiapp-0.0.0] startup
+[2.987s] [ext: omni.usd.schema.metrics.assembler-110.1.0] startup
+[2.991s] [ext: omni.usd.schema.audio-0.0.1] startup
+[2.995s] [ext: omni.usd_resolver-1.0.0] startup
+[3.000s] [ext: omni.usd.core-1.8.3] startup
+[3.005s] [ext: omni.metropolis.schema-0.0.3] startup
+[3.006s] [ext: isaacsim.anim.robot.schema-0.1.1] startup
+[3.007s] [ext: omni.usd.schema.anim-0.0.1] startup
+[3.032s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[3.035s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[3.042s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[3.045s] [ext: omni.activity.core-1.0.3] startup
+[3.046s] [ext: omni.cubric-0.1.0] startup
+[3.047s] [ext: omni.graph.exec-0.9.6] startup
+[3.047s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[3.051s] [ext: usdrt.scenegraph-7.6.3] startup
+[3.089s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[3.097s] [ext: omni.inspect-1.0.2] startup
+[3.099s] [ext: omni.kit.actions.core-1.0.0] startup
+[3.101s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[3.103s] [ext: omni.kit.commands-1.5.0] startup
+[3.107s] [ext: omni.kit.exec.core-0.13.5] startup
+[3.109s] [ext: omni.kit.usd_undo-0.1.8] startup
+[3.110s] [ext: omni.kit.window.popup_dialog-2.0.25] startup
+[3.115s] [ext: omni.kit.widget.nucleus_connector-2.3.1] startup
+[3.119s] [ext: omni.timeline-1.1.0] startup
+[3.121s] [ext: omni.usd-1.15.2] startup
+[3.172s] [ext: omni.graph.core-3.1.2] startup
+[3.176s] [ext: omni.kit.notification_manager-1.0.11] startup
+[3.178s] [ext: isaacsim.core.deprecation_manager-0.4.2] startup
+[3.179s] [ext: isaacsim.replicator.agent.schema-0.1.1] startup
+[3.180s] [ext: isaacsim.robot.schema-6.3.6] startup
+[3.187s] [ext: isaacsim.robot_motion.schema-0.2.0] startup
+[3.188s] [ext: omni.anim.behavior.schema-110.1.0] startup
+[3.193s] [ext: omni.anim.graph.schema-110.1.1] startup
+[3.200s] [ext: omni.anim.navigation.schema-110.1.0] startup
+[3.204s] [ext: omni.behavior.tree.schema-110.1.0] startup
+[3.205s] [ext: omni.isaac.ml_archive-3.3.0] startup
+[3.205s] [ext: omni.kit.asset_converter-5.1.4] startup
+[3.220s] [ext: omni.pip.cloud-1.5.3] startup
+[3.224s] [ext: omni.usd.schema.flow-110.0.0] startup
+[3.225s] [ext: omni.usd.schema.mujoco-1.1.0] startup
+[3.225s] [ext: omni.usd.schema.newton-1.2.0] startup
+[3.226s] [ext: omni.usd.schema.omni_lens_distortion-1.0.0] startup
+[3.226s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[3.227s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[3.237s] [ext: omni.usd.schema.omniscripting-1.0.1] startup
+[3.242s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[3.246s] [ext: omni.usd.schema.physx-110.1.11] startup
+[3.289s] [ext: omni.usd.schema.render_settings.rtx-1.0.2] startup
+[3.294s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[3.295s] [ext: isaacsim.core.version-2.1.0] startup
+[3.295s] [ext: omni.kit.menu.core-1.2.0] startup
+[3.296s] [ext: omni.kit.menu.utils-2.2.3] startup
+[3.306s] [ext: isaacsim.app.about-2.3.0] startup
+[3.313s] [ext: isaacsim.asset.transformer-1.2.3] startup
+[3.318s] [ext: omni.scene.optimizer.core-110.1.0] startup
+[3.384s] [ext: isaacsim.asset.importer.utils-1.8.0] startup
+[3.387s] [ext: omni.convexdecomposition-110.1.11] startup
+[3.390s] [ext: omni.physics-110.1.11] startup
+[3.394s] [ext: omni.physx.gpu-110.1.11] startup
+[3.394s] [ext: omni.physx.foundation-110.1.11] startup
+[3.396s] [ext: omni.usdphysics-110.1.11] startup
+[3.399s] [ext: omni.physx.cooking-110.1.11] startup
+[3.402s] [ext: omni.physx-110.1.11] startup
+[3.415s] [ext: omni.physics.physx-110.1.11] startup
+[3.418s] [ext: isaacsim.asset.exporter.urdf-2.0.3] startup
+[3.430s] [ext: omni.kit.clipboard-1.1.1] startup
+[3.431s] [ext: omni.kit.usd.layers-2.6.1] startup
+[3.441s] [ext: omni.kit.widget.context_menu-1.4.0] startup
+[3.443s] [ext: omni.kit.context_menu-1.9.0] startup
+[3.445s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[3.447s] [ext: omni.kit.widget.nucleus_info-2.0.2] startup
+[3.448s] [ext: omni.kit.search_core-1.0.8] startup
+[3.449s] [ext: omni.kit.widget.path_field-2.0.13] startup
+[3.450s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[3.451s] [ext: omni.kit.widget.filebrowser-2.13.4] startup
+[3.457s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[3.461s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[3.462s] [ext: omni.kit.widget.search_delegate-1.0.9] startup
+[3.463s] [ext: omni.ui.scene-2.0.1] startup
+[3.470s] [ext: omni.kit.window.filepicker-2.15.5] startup
+[3.490s] [ext: omni.kit.window.file_importer-1.1.21] startup
+[3.493s] [ext: omni.kit.material.library-3.1.2] startup
+[3.500s] [ext: isaacsim.asset.transformer.rules-1.7.8] startup
+[3.515s] [ext: omni.usdex.libs-2.2.2] startup
+[3.526s] [ext: isaacsim.asset.importer.mjcf-3.10.0] startup
+[3.529s] [ext: isaacsim.asset.importer.urdf-3.11.0] startup
+[3.535s] [ext: omni.kit.primitive.mesh-1.1.0] startup
+[3.538s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[3.539s] [ext: omni.kit.stage_templates-2.0.2] startup
+[3.541s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[3.545s] [ext: omni.warp.core-1.13.0] startup
+[3.896s] [ext: isaacsim.core.experimental.utils-0.17.1] startup
+[3.898s] [ext: omni.physics.stageupdate-110.1.11] startup
+[3.902s] [ext: omni.physics.tensors-110.1.11] startup
+[3.908s] [ext: omni.physx.tensors-110.1.11] startup
+[3.913s] [ext: isaacsim.core.simulation_manager-1.15.4] startup
+2026-11-13T09:20:15Z [3,913ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-11-13T09:20:15Z [3,913ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+[3.933s] [ext: isaacsim.storage.native-1.9.2] startup
+[3.936s] [ext: omni.usd.metrics.assembler.physics-110.1.11] startup
+[3.938s] [ext: isaacsim.core.utils-4.1.6] startup
+[3.941s] [ext: isaacsim.core.prims-0.11.6] startup
+[5.657s] [ext: isaacsim.core.api-5.2.12] startup
+[5.669s] [ext: isaacsim.core.cloner-1.7.2] startup
+[5.670s] [ext: isaacsim.test.docstring-1.3.1] startup
+[5.676s] [ext: isaacsim.core.experimental.prims-1.8.8] startup
+[5.713s] [ext: isaacsim.core.experimental.primdata-0.3.2] startup
+[5.716s] [ext: omni.graph.tools-1.81.0] startup
+[5.751s] [ext: omni.graph-1.142.5] startup
+[5.811s] [ext: isaacsim.core.experimental.actuators-0.1.0] startup
+[9.492s] [ext: isaacsim.core.experimental.materials-0.7.0] startup
+[9.498s] [ext: isaacsim.core.experimental.objects-0.8.0] startup
+[9.606s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[9.610s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[9.612s] [ext: omni.index.libs-387500.3473.0] startup
+[9.612s] [ext: omni.index-1.0.1] startup
+[9.613s] [ext: omni.ujitso.client-0.0.0] startup
+[9.614s] [ext: omni.usd.schema.playback-1.0.0] startup
+[9.619s] [ext: omni.volume-0.5.2] startup
+[9.626s] [ext: omni.hydra.rtx-1.0.3] startup
+2026-11-13T09:20:20Z [9,626ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[9.666s] [ext: omni.kit.hydra_texture-1.6.0] startup
+[9.672s] [ext: omni.kit.raycast.query-1.2.0] startup
+[9.678s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[9.681s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[9.683s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[9.688s] [ext: omni.kit.widget.viewport-109.2.0] startup
+[9.695s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[9.696s] [ext: omni.kit.viewport.window-109.0.2] startup
+[9.724s] [ext: omni.kit.viewport.utility-2.0.1] startup
+[9.725s] [ext: isaacsim.core.rendering_manager-0.4.2] startup
+[9.761s] [ext: omni.graph.action_core-1.1.9] startup
+[9.764s] [ext: omni.graph.action_nodes_core-2.10.2] startup
+[9.768s] [ext: omni.graph.action_nodes-2.10.3] startup
+[9.819s] [ext: omni.graph.action-2.10.2] startup
+[9.821s] [ext: omni.graph.image.core-0.6.1] startup
+[9.822s] [ext: omni.graph.image.nodes-1.3.1] startup
+[9.824s] [ext: omni.graph.nodes_core-2.10.3] startup
+[9.831s] [ext: omni.graph.nodes-2.11.1] startup
+[9.839s] [ext: omni.kit.hotkeys.core-1.3.12] startup
+[9.842s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[9.846s] [ext: omni.kit.property.adapter.usd-1.0.5] startup
+[9.848s] [ext: omni.kit.widget.filter-1.1.5] startup
+[9.850s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[9.851s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[9.853s] [ext: omni.kit.window.file_exporter-1.0.36] startup
+[9.856s] [ext: omni.kit.widget.stage-4.3.0] startup
+[9.870s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[9.872s] [ext: omni.kit.window.file-2.0.10] startup
+[9.877s] [ext: omni.kit.window.content_browser-3.1.8] startup
+[9.895s] [ext: omni.kit.window.property-1.15.1] startup
+[9.912s] [ext: omni.kit.property.usd-4.8.1] startup
+[9.930s] [ext: omni.graph.scriptnode-2.10.2] startup
+[9.946s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[9.948s] [ext: omni.kit.widget.settings-2.0.0] startup
+[9.951s] [ext: omni.kit.window.preferences-1.8.3] startup
+[9.960s] [ext: omni.kit.viewport.menubar.core-107.2.2] startup
+[9.978s] [ext: omni.syntheticdata-0.6.15] startup
+[10.033s] [ext: omni.replicator.nv-1.1.1] startup
+[10.044s] [ext: omni.videoencoding-0.2.1] startup
+[10.047s] [ext: omni.replicator.core-1.13.25] startup
+2026-11-13T09:20:21Z [10,042ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-11-13T09:20:21Z [10,176ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[10.467s] [ext: isaacsim.core.nodes-5.10.4] startup
+[10.528s] [ext: isaacsim.core.throttling-2.3.3] startup
+[10.530s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[10.532s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[10.557s] [ext: omni.kit.window.extensions-1.5.7] startup
+[10.566s] [ext: isaacsim.gui.components-1.8.4] startup
+[10.573s] [ext: isaacsim.robot.surface_gripper-3.6.1] startup
+[10.592s] [ext: isaacsim.robot.manipulators-3.4.4] startup
+[10.611s] [ext: isaacsim.robot_motion.lula-4.1.2] startup
+[10.621s] [ext: isaacsim.robot_motion.motion_generation-8.2.8] startup
+[10.635s] [ext: isaacsim.cortex.framework-1.0.17] startup
+[10.638s] [ext: isaacsim.cortex.behaviors-2.0.16] startup
+[10.641s] [ext: isaacsim.examples.base-1.3.1] startup
+[10.644s] [ext: omni.kit.widget.zoombar-1.0.7] startup
+[10.646s] [ext: omni.kit.browser.core-2.3.18] startup
+[10.651s] [ext: omni.kit.browser.folder.core-2.0.2] startup
+[10.658s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[10.659s] [ext: omni.kit.window.stage-2.6.1] startup
+[10.665s] [ext: omni.kit.menu.stage-1.2.7] startup
+[10.667s] [ext: omni.kit.usd.collect-3.0.5] startup
+[10.671s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[10.672s] [ext: omni.kit.tool.collect-2.2.19] startup
+[10.675s] [ext: isaacsim.examples.browser-0.3.1] startup
+[10.679s] [ext: omni.kit.search.files-1.0.4] startup
+[10.680s] [ext: omni.kit.widget.calendar-1.0.9] startup
+[10.682s] [ext: omni.kit.widget.extended_searchfield-1.0.31] startup
+[10.695s] [ext: omni.simready.content.browser-0.3.7] startup
+[10.857s] [ext: isaacsim.gui.content_browser-0.4.2] startup
+[10.861s] [ext: omni.kit.selection-0.1.6] startup
+[10.863s] [ext: isaacsim.gui.menu-2.10.5] startup
+[10.877s] [ext: isaacsim.gui.property-1.6.2] startup
+[10.888s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[10.895s] [ext: omni.kit.viewport.menubar.display-107.1.3] startup
+[10.898s] [ext: isaacsim.gui.sensors.icon-2.2.0] startup
+[10.902s] [ext: omni.behavior.scripting.core-110.1.0] startup
+[10.907s] [ext: isaacsim.replicator.behavior-1.5.3] startup
+[10.908s] [ext: isaacsim.replicator.experimental.domain_randomization-1.2.4] startup
+[10.938s] [ext: isaacsim.replicator.domain_randomization-1.2.1] startup
+[11.070s] [ext: isaacsim.replicator.writers-1.5.3] startup
+[11.114s] [ext: isaacsim.robot.experimental.wheeled_robots-0.2.9] startup
+[11.150s] [ext: isaacsim.robot.policy.examples-5.2.11] startup
+[11.184s] [ext: isaacsim.robot.wheeled_robots-5.2.3] startup
+[11.190s] [ext: isaacsim.robot.wheeled_robots.nodes-0.1.2] startup
+[11.227s] [ext: isaacsim.robot_motion.experimental.motion_generation-6.1.2] startup
+[11.246s] [ext: isaacsim.robot_motion.cumotion-1.3.0] startup
+[11.271s] [ext: omni.kit.numpy.common-0.1.3] startup
+[11.273s] [ext: isaacsim.sensors.camera-1.7.8] startup
+[11.325s] [ext: isaacsim.sensors.experimental.physics-3.0.1] startup
+[11.337s] [ext: omni.sensors.net-1.0.1] startup
+[11.343s] [ext: omni.sensors.nv.common-3.0.0] startup
+[11.360s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[11.364s] [ext: omni.sensors.nv.acoustic-3.0.0] startup
+[11.369s] [ext: omni.sensors.nv.ids-2.0.1] startup
+[11.371s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[11.377s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[11.381s] [ext: isaacsim.sensors.experimental.rtx-1.4.3] startup
+[11.816s] [ext: isaacsim.sensors.physics.nodes-1.5.2] startup
+[11.826s] [ext: isaacsim.util.debug_draw-3.2.2] startup
+[11.835s] [ext: isaacsim.sensors.physx-2.5.4] startup
+[11.847s] [ext: isaacsim.sensors.rtx-15.17.0] startup
+[11.864s] [ext: isaacsim.simulation_app-2.18.3] startup
+[11.865s] [ext: omni.anim.curve.core-1.6.0] startup
+[11.923s] [ext: omni.graph.ui_nodes-2.10.5] startup
+[11.989s] [ext: omni.hydra.scene_api-0.1.3] startup
+[12.001s] [ext: omni.kit.manipulator.camera-110.0.0] startup
+[12.015s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[12.020s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[12.035s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[12.052s] [ext: omni.kit.manipulator.tool.snap-1.5.14] startup
+[12.062s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[12.067s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[12.080s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[12.085s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[12.085s] [ext: omni.kit.manipulator.selection-109.0.1] startup
+[12.087s] [ext: omni.kit.menu.create-2.0.2] startup
+[12.090s] [ext: omni.kit.property.audio-1.0.16] startup
+[12.095s] [ext: omni.kit.property.camera-1.0.14] startup
+[12.097s] [ext: omni.kit.property.geometry-2.1.2] startup
+[12.103s] [ext: omni.kit.property.light-1.0.14] startup
+2026-11-13T09:20:23Z [12,125ms] [Warning] [omni.usd] Encountered USD Warnings but USD Diagnostics are currently muted. To view USD Warnings, please set the '/persistent/app/usd/muteUsdDiagnostics' setting to false in Preferences page.
+[12.167s] [ext: omni.kit.property.material-1.14.2] startup
+[12.176s] [ext: omni.kit.property.render-1.2.2] startup
+[12.178s] [ext: omni.kit.property.transform-1.6.9] startup
+[12.183s] [ext: omni.kit.property.bundle-1.5.1] startup
+[12.185s] [ext: omni.kit.usdz_export-1.1.0] startup
+[12.190s] [ext: omni.kit.tool.asset_importer-5.2.0] startup
+[12.198s] [ext: omni.kit.ui.actions-1.0.5] startup
+[12.200s] [ext: omni.kit.viewport.menubar.camera-107.0.10] startup
+[12.208s] [ext: omni.kit.viewport.menubar.lighting-107.3.2] startup
+[12.212s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[12.216s] [ext: omni.kit.viewport.menubar.settings-110.0.1] startup
+[12.221s] [ext: omni.kit.window.console-1.1.8] startup
+[12.227s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[12.231s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[12.234s] [ext: omni.ocio-0.1.1] startup
+[12.236s] [ext: omni.physx.commands-110.1.11] startup
+[12.241s] [ext: omni.replicator.replicator_yaml-2.0.12] startup
+[12.260s] [ext: omni.rtx.window.settings-0.8.0] startup
+[12.267s] [ext: omni.rtx.settings.core-0.7.0] startup
+[12.279s] [ext: omni.usd.metrics.assembler.ui-110.1.1] startup
+[12.289s] [ext: semantics.schema.editor-2.0.2] startup
+[12.293s] [ext: semantics.schema.property-2.0.1] startup
+[12.296s] [ext: omni.kit.menu.common-2.0.2] startup
+[12.298s] [ext: isaacsim.exp.base-6.0.0] startup
+[12.298s] [ext: isaacsim.exp.base.python-6.0.0] startup
+[12.302s] Simulation App Starting
+2026-11-13T09:20:23Z [12,406ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+2026-11-13T09:20:23Z [12,406ms] [Warning] [carb.audio.output] failed to retrieve the capabilities for device 0 {result = eDeviceLost (2)}
+2026-11-13T09:20:23Z [12,406ms] [Warning] [carb.audio.context] failed to set the requested output during context creation.  Using a null streamer instead {result = eDeviceLost (2)}
+[14.906s] Simulation App Startup Complete
+[14.917s] app ready
+Starting kit application with the following args:  ['/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=4', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=4', '--portable', '--no-window', '--/app/window/hideUi=1', '--allow-root']
+Passing the following args to the base kit application:  ['--config', '/root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/config.json', '--shape', 'cylinder-side', '--split', 'train', '--appearance', 'everyday', '--seed', '720000', '--output', '/root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes', '--count', '100', '--max-attempts', '520', '--physics-only', '--min-free-gb', '7', '--balance-sampling']
+Warp 1.13.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.13.0
+EPISODE_START train cylinder-side 720000
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 0.0, 'final_object_m': [0.02063090167939663, 0.1421383023262024, 0.009999790228903294], 'min_object_workspace_clearance_m': 0.012820206473232496}
+EPISODE_TIMING 720000 1 {'physics': 0.755, 'capture': 0.34, 'write': 0.001} total 5.054
+EPISODE_RESULT expert_ik_preflight /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720000-c18e2e0b
+EPISODE_START train cylinder-side 720001
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.4 [0.0034427610225975513, -0.1690911054611206, 0.009999094530940056]
+PHASE descend 3.4 [0.0008104730513878167, -0.1698388308286667, 0.009998798370361328]
+PHASE close 4.2 [0.0040087164379656315, -0.16960150003433228, 0.009973607957363129]
+PHASE lift 5.4 [0.0037203978281468153, -0.16910316050052643, 0.05418041720986366]
+PHASE transfer 6.4 [0.08066849410533905, -0.17037278413772583, 0.05402660369873047]
+PHASE place 7.8 [0.08119792491197586, -0.17026183009147644, 0.009961139410734177]
+PHASE release 8.6 [0.06928092986345291, -0.17331141233444214, 0.009999863803386688]
+OBJECT_VALIDATION {'max_lift_m': 0.04982654005289078, 'final_object_m': [0.06773902475833893, -0.17372673749923706, 0.009999390691518784], 'min_object_workspace_clearance_m': 0.020676066997474363}
+EPISODE_TIMING 720001 47 {'physics': 15.855, 'capture': 6.644, 'write': 0.434} total 26.82
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720001-ae218ee4
+EPISODE_START train cylinder-side 720002
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.4 [0.045094702392816544, -0.20336562395095825, 0.009999723173677921]
+PHASE descend 3.2 [0.044768571853637695, -0.20380470156669617, 0.009999747388064861]
+PHASE close 4.0 [0.04595459997653961, -0.20334148406982422, 0.009973619133234024]
+PHASE lift 4.8 [0.04567877948284149, -0.20288747549057007, 0.05402139574289322]
+PHASE transfer 7.6 [0.19606173038482666, 0.018052978441119194, 0.05445452407002449]
+PHASE place 9.0 [0.19626837968826294, 0.018163977190852165, 0.010116079822182655]
+PHASE release 9.8 [0.20194627344608307, 0.02578098326921463, 0.009999093599617481]
+OBJECT_VALIDATION {'max_lift_m': 0.04446462169289589, 'final_object_m': [0.20295864343643188, 0.027110276743769646, 0.00999973714351654], 'min_object_workspace_clearance_m': 0.009766996360181565}
+EPISODE_TIMING 720002 54 {'physics': 18.505, 'capture': 7.379, 'write': 0.509} total 30.394
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720002-43758bbc
+EPISODE_START train cylinder-side 720003
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 0.6 [0.18259301781654358, -0.03739538416266441, 0.00999996904283762]
+PHASE descend 1.6 [0.18251508474349976, -0.03778475150465965, 0.009999962523579597]
+PHASE close 2.4 [0.18331500887870789, -0.037030186504125595, 0.01000707596540451]
+PHASE lift 3.4 [0.18263433873653412, -0.03727898746728897, 0.054172880947589874]
+PHASE transfer 4.8 [0.1549748033285141, 0.08993132412433624, 0.05434213951230049]
+PHASE place 6.4 [0.1546378880739212, 0.08984658867120743, 0.010460414923727512]
+PHASE release 7.2 [0.15712140500545502, 0.10049813985824585, 0.010007442906498909]
+OBJECT_VALIDATION {'max_lift_m': 0.046187158674001694, 'final_object_m': [0.1579860895872116, 0.10426978766918182, 0.00999997928738594], 'min_object_workspace_clearance_m': 0.030463135600831998}
+EPISODE_TIMING 720003 42 {'physics': 15.031, 'capture': 5.993, 'write': 0.401} total 24.88
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720003-0d3c329d
+EPISODE_START train cylinder-side 720004
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.10370685905218124, 0.09332368522882462, 0.009999429807066917]
+PHASE descend 2.8 [0.08746946603059769, 0.17733575403690338, 0.01038660854101181]
+PHASE close 3.6 [0.08557329326868057, 0.18628790974617004, 0.010617407970130444]
+PHASE lift 5.4 [0.08557329326868057, 0.18628790974617004, 0.010617407970130444]
+OBJECT_VALIDATION {'max_lift_m': 0.0006179781630635262, 'final_object_m': [0.08557329326868057, 0.18628790974617004, 0.010617407970130444], 'min_object_workspace_clearance_m': 0.0028586290454339774}
+EPISODE_TIMING 720004 28 {'physics': 7.883, 'capture': 4.006, 'write': 0.227} total 15.636
+EPISODE_RESULT object_did_not_lift /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720004-1e654fab
+EPISODE_START train cylinder-side 720005
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.11725449562072754, 0.10004603862762451, 0.009999529458582401]
+PHASE descend 2.4 [0.14323773980140686, 0.0766107514500618, 0.009995635598897934]
+PHASE close 3.2 [0.14232493937015533, 0.08329734206199646, 0.009996684268116951]
+PHASE lift 4.4 [0.14952783286571503, 0.08995545655488968, 0.009999999776482582]
+OBJECT_VALIDATION {'max_lift_m': 7.831491529941559e-06, 'final_object_m': [0.14952783286571503, 0.08995545655488968, 0.009999999776482582], 'min_object_workspace_clearance_m': 0.00996901724110727}
+EPISODE_TIMING 720005 23 {'physics': 8.153, 'capture': 3.251, 'write': 0.198} total 14.633
+EPISODE_RESULT object_did_not_lift /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720005-b171793d
+EPISODE_START train cylinder-side 720006
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.17094331979751587, 0.1038738340139389, 0.009999558329582214]
+PHASE descend 2.0 [0.17078141868114471, 0.10445026308298111, 0.009999625384807587]
+PHASE close 2.8 [0.17125050723552704, 0.1040920540690422, 0.009976441971957684]
+PHASE lift 3.8 [0.17093458771705627, 0.10356409102678299, 0.05416044592857361]
+PHASE transfer 5.2 [0.06303562968969345, 0.16484974324703217, 0.0545172318816185]
+PHASE place 6.8 [0.06290263682603836, 0.16463206708431244, 0.010872703976929188]
+PHASE release 7.6 [0.06011701747775078, 0.17531561851501465, 0.010003838688135147]
+OBJECT_VALIDATION {'max_lift_m': 0.044522639364004135, 'final_object_m': [0.0585939846932888, 0.18115991353988647, 0.009998952969908714], 'min_object_workspace_clearance_m': 0.01879869297526962}
+EPISODE_TIMING 720006 44 {'physics': 14.806, 'capture': 6.341, 'write': 0.407} total 25.367
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720006-6f3c0d22
+EPISODE_START train cylinder-side 720007
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.1823032796382904, 0.1053144708275795, 0.009999990463256836]
+PHASE descend 2.0 [0.18235303461551666, 0.10523196309804916, 0.009999990463256836]
+PHASE close 2.8 [0.18258120119571686, 0.10606498271226883, 0.010006277821958065]
+PHASE lift 3.6 [0.1822444200515747, 0.10545750707387924, 0.05407080799341202]
+PHASE transfer 5.0 [0.060104988515377045, 0.15524797141551971, 0.054770905524492264]
+PHASE place 6.6 [0.05986433103680611, 0.15496020019054413, 0.011572137475013733]
+PHASE release 7.4 [0.05478455871343613, 0.16466297209262848, 0.009999868459999561]
+OBJECT_VALIDATION {'max_lift_m': 0.04477091506123543, 'final_object_m': [0.05253784358501434, 0.168584942817688, 0.009998862631618977], 'min_object_workspace_clearance_m': 0.006215689975262062}
+EPISODE_TIMING 720007 43 {'physics': 14.422, 'capture': 6.41, 'write': 0.398} total 25.093
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720007-0cb3a256
+EPISODE_START train cylinder-side 720008
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.6 [0.1754271686077118, -0.012078584171831608, 0.009999706409871578]
+PHASE descend 2.6 [0.16796371340751648, -0.006474870722740889, 0.009998632594943047]
+PHASE close 3.4 [0.17582641541957855, -0.010129798203706741, 0.009962313808500767]
+PHASE lift 4.4 [0.175473153591156, -0.010189569555222988, 0.0541347898542881]
+PHASE transfer_via 4.6 [0.17462877929210663, -0.010135389864444733, 0.05414370819926262]
+PHASE transfer_via 5.0 [0.16688627004623413, -0.048944514244794846, 0.05392291024327278]
+PHASE transfer_via 5.4 [0.1504080444574356, -0.08557888120412827, 0.05377248302102089]
+PHASE transfer_via 6.0 [0.12347336858510971, -0.12182305008172989, 0.05411699786782265]
+PHASE transfer_via 6.4 [0.0907825455069542, -0.14707227051258087, 0.0540887825191021]
+PHASE transfer_via 6.8 [0.05261456221342087, -0.16415806114673615, 0.054133325815200806]
+PHASE transfer 7.2 [0.04789888486266136, -0.15027444064617157, 0.05428924039006233]
+PHASE place 9.4 [0.04834023118019104, -0.1494508534669876, 0.010207775048911572]
+PHASE release 10.2 [0.0576615147292614, -0.15489156544208527, 0.009998401626944542]
+OBJECT_VALIDATION {'max_lift_m': 0.04692772775888443, 'final_object_m': [0.06188599765300751, -0.15736889839172363, 0.00999995693564415], 'min_object_workspace_clearance_m': -0.004694456077596179}
+EPISODE_TIMING 720008 98 {'physics': 29.638, 'capture': 11.96, 'write': 0.932} total 47.802
+EPISODE_RESULT stalled_retreat /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720008-025bc623
+EPISODE_START train cylinder-side 720009
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 0.0, 'final_object_m': [0.2097669094800949, -0.07152363657951355, 0.009999972768127918], 'min_object_workspace_clearance_m': -0.001409056812108428}
+EPISODE_TIMING 720009 1 {'physics': 0.655, 'capture': 0.131, 'write': 0.001} total 3.16
+EPISODE_RESULT invalid_settled_placement /root/autodl-tmp/vla-project/data/mycobot-shallow-tray-20261113/episodes/train-cylinder-side-720009-43f3aaab
+EPISODE_START train cylinder-side 720010
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.1919163316488266, -0.07416690140962601, 0.010000032372772694]
+PHASE descend 2.8 [0.19192953407764435, -0.07417147606611252, 0.01000000350177288]
+PHASE close 3.6 [0.19123297929763794, -0.07378806918859482, 0.009985748678445816]

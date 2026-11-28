@@ -1,0 +1,166 @@
+[
+  {
+    "path": "runs/mycobot-expert-filter-v2-16800/checkpoints/step-00015600",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-16800/checkpoints/step-00016800",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00018000",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00019200",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00020400",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00021600",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00022492",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00022800",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00024000",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00025200",
+    "resume": true
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00026400",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00026944",
+    "resume": true
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00001200",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00002400",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00003600",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00004800",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00006000",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00007200",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00008400",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-180-rim-20261114/checkpoints/step-00009600",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-clean-13200-20261115/checkpoints/step-00010800",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-clean-13200-20261115/checkpoints/step-00012000",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-clean-lr5e4-12000-20261115/checkpoints/step-00010800",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-clean-lr5e4-12000-20261115/checkpoints/step-00012000",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-clean-lr5e4-14400-20261115/checkpoints/step-00013200",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-formal-clean-lr5e4-14400-20261115/checkpoints/step-00014400",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-front-high-160/checkpoints/step-00000551",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-front-high-160/checkpoints/step-00001102",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-front-high-160/checkpoints/step-00001653",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-front-high-v2/checkpoints/step-00000111",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-front-high-v2/checkpoints/step-00000222",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-front-high-v2/checkpoints/step-00000333",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-mixed-180-rim-20261114/checkpoints/step-00000160",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-mixed-180-rim-20261114/checkpoints/step-00000320",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-placement-audit/placement-checkpoints/step-00000320",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-placement-audit/placement-checkpoints/step-00000480",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-retreat-training-25200/checkpoints/step-00026400",
+    "resume": true
+  },
+  {
+    "path": "runs/mycobot-transition-fix/history-checkpoints/step-00000160",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-transition-fix/history-checkpoints/step-00000320",
+    "resume": false
+  },
+  {
+    "path": "runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+    "resume": false
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "tfds_dir": "checks/westb-rlds-smoke/rlds/mycobot_pick_place/1.0.0",
+  "counts": {
+    "train": 1,
+    "validation": 1,
+    "test": 1
+  },
+  "camera": {
+    "version": "synthetic-smoke",
+    "resolution_wh": [
+      32,
+      24
+    ]
+  },
+  "action_convention": {
+    "frame": "robot_base",
+    "translation": "delta metres",
+    "rotation": "extrinsic xyz delta radians, left-compose in robot base",
+    "gripper": "absolute target: 0 closed, 1 open",
+    "recording": "observation before command; last observation has no action"
+  },
+  "dataset_id": "mycobot_pick_place",
+  "action_statistics": {
+    "q01": [
+      0.00102,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "q99": [
+      0.00298,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "mask": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "constant_mask": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "constant_values": [
+      0.001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "training_actions": 3
+  }
+}

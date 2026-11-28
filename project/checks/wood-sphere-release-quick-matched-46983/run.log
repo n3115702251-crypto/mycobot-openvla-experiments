@@ -1,0 +1,3 @@
+START sphere 1794557847.9632165
+EXIT sphere timeout [[680164, 'stalled_retreat'], [680168, 'stalled_retreat'], [680169, 'stalled_retreat'], [680173, 'stalled_retreat'], [680177, 'placed_and_stable'], [680184, 'stalled_retreat'], [680190, 'stalled_retreat']]
+DONE

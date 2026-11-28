@@ -1,0 +1,6 @@
+2026-11-15T23:21:37+08:00 WAITING_FOR_16800
+2026-11-15T23:29:25+08:00 SEGMENT_START 16800 18000
+2026-11-16T00:01:47+08:00 SEGMENT_COMPLETE 18000 /root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00018000
+2026-11-16T00:01:47+08:00 SEGMENT_START 18000 19200
+2026-11-16T00:34:03+08:00 SEGMENT_COMPLETE 19200 /root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00019200
+2026-11-16T00:34:03+08:00 STOPPED 19200 /root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-continuous/checkpoints/step-00019200

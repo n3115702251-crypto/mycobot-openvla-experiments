@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 670161,
+    "shape": "cylinder-side",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 4,
+      "yaw": 3
+    },
+    "physics_only": true,
+    "episode": "train-cylinder-side-670161-c7f1cb98",
+    "start_m": [
+      0.09424514323472977,
+      0.151570126414299,
+      0.009999167174100876
+    ],
+    "goal_m": [
+      0.023687030967857032,
+      0.15525966854453835,
+      0.009999167174100876
+    ]
+  },
+  {
+    "seed": 670216,
+    "shape": "cylinder-side",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 4,
+      "yaw": 2
+    },
+    "physics_only": true,
+    "episode": "train-cylinder-side-670216-366a8c54",
+    "start_m": [
+      0.06552790105342865,
+      -0.19924606382846832,
+      0.009999939240515232
+    ],
+    "goal_m": [
+      0.0007753051605467575,
+      -0.18359125322343242,
+      0.009999939240515232
+    ]
+  },
+  {
+    "seed": 670227,
+    "shape": "cylinder-side",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 6,
+      "yaw": 5
+    },
+    "physics_only": true,
+    "episode": "train-cylinder-side-670227-64e00c67",
+    "start_m": [
+      0.10750988125801086,
+      0.1640607863664627,
+      0.00999923050403595
+    ],
+    "goal_m": [
+      0.1512253321546061,
+      0.0025882473252422933,
+      0.00999923050403595
+    ]
+  },
+  {
+    "seed": 670236,
+    "shape": "cylinder-side",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 2,
+      "yaw": 2
+    },
+    "physics_only": true,
+    "episode": "train-cylinder-side-670236-6ddc4a64",
+    "start_m": [
+      0.005391518119722605,
+      -0.21048292517662048,
+      0.009999929927289486
+    ],
+    "goal_m": [
+      0.05973181823327047,
+      0.1444710014644425,
+      0.009999929927289486
+    ]
+  },
+  {
+    "seed": 670169,
+    "shape": "cylinder-side",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 3,
+      "yaw": 3
+    },
+    "physics_only": true,
+    "episode": "train-cylinder-side-670169-d31d62a4",
+    "start_m": [
+      0.10654330253601074,
+      0.11703174561262131,
+      0.009999345988035202
+    ],
+    "goal_m": [
+      0.04252346967530549,
+      0.15879007035301443,
+      0.009999345988035202
+    ]
+  },
+  {
+    "seed": 670155,
+    "shape": "cylinder-side",
+    "split": "train",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 6,
+      "yaw": 4
+    },
+    "physics_only": true,
+    "episode": "train-cylinder-side-670155-58f45a15",
+    "start_m": [
+      0.059306032955646515,
+      0.19848042726516724,
+      0.009998797439038754
+    ],
+    "goal_m": [
+      0.023013030915031037,
+      -0.1719637372364674,
+      0.009998797439038754
+    ]
+  }
+]

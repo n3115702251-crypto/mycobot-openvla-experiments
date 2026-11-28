@@ -1,0 +1,3 @@
+2026-11-15T20:10:13+08:00 EVAL_START step-00012000-acceptance-10 10 1 55123
+2026-11-15T20:34:26+08:00 EVAL_COMPLETE step-00012000-acceptance-10 {'cube': (1, 2), 'box': (0, 2), 'cylinder': (1, 2), 'cylinder-side': (1, 2), 'sphere': (2, 2)}
+VIDEO_FRAMES_READY /root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-12000-20261115/step-00012000-acceptance-10/representative-video-frames.zip

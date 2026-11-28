@@ -1,0 +1,44 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+  "horizon_seconds": 16,
+  "floor_margin_m": 0.002,
+  "cases": [
+    {
+      "shape": "cube",
+      "seed": 2000000,
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.2318583184636793,
+        "temperature_k": 4635.1407685990525,
+        "table_color": [
+          0.383124821389643,
+          0.3143488183637652,
+          0.34004764231081247
+        ],
+        "roughness": 0.7943611976103315,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.15458370620831569,
+            0.017
+          ],
+          [
+            0.0,
+            0.19032111864589443,
+            0.017
+          ]
+        ]
+      },
+      "start_m": [
+        0.15672072768211365,
+        -0.06429517269134521,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.1648641746545699,
+        0.07030217702659758,
+        0.01099995244294405
+      ]
+    }
+  ]
+}

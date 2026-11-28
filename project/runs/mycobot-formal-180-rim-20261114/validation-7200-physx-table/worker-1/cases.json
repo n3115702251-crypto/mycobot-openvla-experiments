@@ -1,0 +1,102 @@
+[
+  {
+    "split": "validation",
+    "shape": "cube",
+    "seed": 1800001,
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "cube",
+    "seed": 1800004,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "box",
+    "seed": 1801001,
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 3,
+      "yaw": 1
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "box",
+    "seed": 1801004,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 6,
+      "yaw": 4
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "cylinder",
+    "seed": 1802001,
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 5,
+      "yaw": null
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "cylinder",
+    "seed": 1802004,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "cylinder-side",
+    "seed": 1803001,
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 7,
+      "yaw": 1
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "cylinder-side",
+    "seed": 1803004,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 2,
+      "yaw": 4
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "sphere",
+    "seed": 1804001,
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    }
+  },
+  {
+    "split": "validation",
+    "shape": "sphere",
+    "seed": 1804004,
+    "appearance": "nominal",
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    }
+  }
+]

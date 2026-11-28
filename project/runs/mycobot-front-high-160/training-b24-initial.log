@@ -1,0 +1,80 @@
+2026-11-09 16:45:01.206427: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-09 16:45:01.239003: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  2.47it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  2.94it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  3.94it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  3.52it/s]
+TRAIN_START NVIDIA RTX PRO 6000 Blackwell Server Edition 24 1
+{"step": 1, "loss": 12.426722526550293, "samples_per_second": 7.847539193681846, "peak_allocated_gib": 67.78742456436157, "peak_reserved_gib": 72.1640625}
+{"step": 2, "loss": 10.95958423614502, "samples_per_second": 17.77910966607589, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 3, "loss": 10.669258117675781, "samples_per_second": 17.873620861051712, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 4, "loss": 9.187352180480957, "samples_per_second": 18.083211912096463, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 5, "loss": 7.121042251586914, "samples_per_second": 18.082940947367902, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 6, "loss": 4.982583999633789, "samples_per_second": 18.153551550039595, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 7, "loss": 4.3360371589660645, "samples_per_second": 17.968754127719915, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 8, "loss": 4.2006306648254395, "samples_per_second": 17.749344232500906, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 9, "loss": 3.4707422256469727, "samples_per_second": 18.145968558473943, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 10, "loss": 2.8378374576568604, "samples_per_second": 18.11469601761452, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 11, "loss": 3.184582471847534, "samples_per_second": 18.139908277646406, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 12, "loss": 2.8228952884674072, "samples_per_second": 17.820226723471354, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 13, "loss": 3.1930129528045654, "samples_per_second": 17.724618726688828, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 14, "loss": 2.779359817504883, "samples_per_second": 18.11415192749709, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 15, "loss": 2.7416210174560547, "samples_per_second": 18.18434975202095, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 16, "loss": 2.5082273483276367, "samples_per_second": 18.119741886846644, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 17, "loss": 2.8897616863250732, "samples_per_second": 18.1060581285813, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 18, "loss": 2.501768112182617, "samples_per_second": 18.12986219045605, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 19, "loss": 2.5540266036987305, "samples_per_second": 18.162435283198164, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 20, "loss": 2.8993165493011475, "samples_per_second": 18.144754870134705, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 21, "loss": 2.5839102268218994, "samples_per_second": 18.055541749613198, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 22, "loss": 2.449579954147339, "samples_per_second": 18.117760671600482, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 23, "loss": 2.5784342288970947, "samples_per_second": 18.107972935141152, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 24, "loss": 2.123887300491333, "samples_per_second": 18.07914065807201, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 25, "loss": 2.4586665630340576, "samples_per_second": 18.001969342422548, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 26, "loss": 2.37373948097229, "samples_per_second": 18.116562165200463, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 27, "loss": 2.351611852645874, "samples_per_second": 18.103758025955127, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 28, "loss": 2.045386791229248, "samples_per_second": 18.11727789247915, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 29, "loss": 2.167475700378418, "samples_per_second": 18.086655041137895, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 30, "loss": 2.277646780014038, "samples_per_second": 18.10931046866381, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 31, "loss": 2.1321423053741455, "samples_per_second": 18.089001106971065, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 32, "loss": 1.9217315912246704, "samples_per_second": 18.016803114495133, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 33, "loss": 2.2755470275878906, "samples_per_second": 17.718547861853065, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 34, "loss": 2.309703826904297, "samples_per_second": 18.079944583937507, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 35, "loss": 2.3328158855438232, "samples_per_second": 18.124722571473352, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 36, "loss": 2.218210220336914, "samples_per_second": 18.169778997003753, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 37, "loss": 2.212440252304077, "samples_per_second": 18.09061931893541, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 38, "loss": 2.248769998550415, "samples_per_second": 18.116125068763417, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 39, "loss": 2.2125957012176514, "samples_per_second": 18.123218901782717, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 40, "loss": 2.235602378845215, "samples_per_second": 18.08111498324493, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 41, "loss": 1.8084443807601929, "samples_per_second": 18.12387588370902, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 42, "loss": 2.0341339111328125, "samples_per_second": 18.120871648662366, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 43, "loss": 1.7643479108810425, "samples_per_second": 18.068008628527707, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 44, "loss": 1.8325204849243164, "samples_per_second": 18.13678899980127, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 45, "loss": 2.078850746154785, "samples_per_second": 18.145687072372187, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 46, "loss": 1.7066611051559448, "samples_per_second": 18.133685111582853, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 47, "loss": 1.8560625314712524, "samples_per_second": 18.148275105713875, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 48, "loss": 1.9253400564193726, "samples_per_second": 18.079559152305947, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 49, "loss": 2.0459041595458984, "samples_per_second": 17.98306127599284, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 50, "loss": 1.9227463006973267, "samples_per_second": 18.019646430979204, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 51, "loss": 1.6285091638565063, "samples_per_second": 18.14120787838517, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 52, "loss": 1.689539909362793, "samples_per_second": 18.112664804259136, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 53, "loss": 2.1556947231292725, "samples_per_second": 17.99138256061721, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 54, "loss": 1.9901424646377563, "samples_per_second": 18.082012338717483, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 55, "loss": 1.637907862663269, "samples_per_second": 18.160894402656403, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 56, "loss": 2.006596088409424, "samples_per_second": 17.919977740506166, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 57, "loss": 1.9982367753982544, "samples_per_second": 18.064159808206036, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 58, "loss": 1.9880620241165161, "samples_per_second": 17.922430786734786, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 59, "loss": 2.163296937942505, "samples_per_second": 18.000410580128175, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 60, "loss": 2.029341459274292, "samples_per_second": 18.05236291867463, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 61, "loss": 1.8445520401000977, "samples_per_second": 18.075634814500006, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 62, "loss": 2.0263876914978027, "samples_per_second": 18.012308803897287, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 63, "loss": 1.8116837739944458, "samples_per_second": 17.95808344856699, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 64, "loss": 1.8224667310714722, "samples_per_second": 17.91902223301986, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 65, "loss": 1.9244213104248047, "samples_per_second": 17.993207631795087, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 66, "loss": 2.120403289794922, "samples_per_second": 18.017690671097416, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 67, "loss": 1.7792867422103882, "samples_per_second": 17.755302462337184, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 68, "loss": 1.7819734811782837, "samples_per_second": 17.929047061415787, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 69, "loss": 1.6559457778930664, "samples_per_second": 18.131888536678357, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 70, "loss": 1.5905089378356934, "samples_per_second": 17.94008484818338, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 71, "loss": 1.822562336921692, "samples_per_second": 17.543481940260428, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 72, "loss": 2.0317938327789307, "samples_per_second": 17.950765702672374, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 73, "loss": 2.0408174991607666, "samples_per_second": 18.109684646934756, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 74, "loss": 1.5547447204589844, "samples_per_second": 17.99255956125067, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}
+{"step": 75, "loss": 1.6756268739700317, "samples_per_second": 18.106535780846535, "peak_allocated_gib": 68.19078493118286, "peak_reserved_gib": 72.185546875}

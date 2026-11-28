@@ -1,0 +1,39 @@
+{
+  "resolution": [
+    1280,
+    960
+  ],
+  "look_at": [
+    0.155,
+    0,
+    0.075
+  ],
+  "scene_seed": 2520208,
+  "shape": "box",
+  "candidates": [
+    {
+      "id": "near10-down140",
+      "position": [
+        0.46,
+        0,
+        0.28
+      ]
+    },
+    {
+      "id": "near10-down160",
+      "position": [
+        0.46,
+        0,
+        0.26
+      ]
+    },
+    {
+      "id": "near10-down180",
+      "position": [
+        0.46,
+        0,
+        0.24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "shape": "box",
+    "seed": 2520201,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520207,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2520208,
+    "appearance": "nominal"
+  }
+]

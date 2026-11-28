@@ -1,0 +1,8 @@
+START check-data
+END check-data 0
+START profile-b28
+END profile-b28 0
+PROFILE {'batch': 28, 'samples_per_second': 13.418428065112941, 'peak_reserved_gib': 87.640625}
+START training
+END training 0
+TRAINING_COMPLETE

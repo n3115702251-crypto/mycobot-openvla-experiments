@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 1650000,
+    "shape": "box",
+    "split": "validation",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 0,
+      "yaw": 0
+    },
+    "physics_only": true,
+    "start_m": [
+      0.12129390239715576,
+      -0.07225275784730911,
+      0.008999996818602085
+    ],
+    "goal_m": [
+      0.17986297241266092,
+      -0.04890356637341642,
+      0.008999996818602085
+    ],
+    "episode": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650000-58a2c345/episode.json"
+  },
+  {
+    "seed": 1650001,
+    "shape": "box",
+    "split": "validation",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 1,
+      "yaw": 1
+    },
+    "physics_only": true,
+    "start_m": [
+      0.05338197574019432,
+      -0.17533016204833984,
+      0.008999968878924847
+    ],
+    "goal_m": [
+      0.1595163025760404,
+      -0.04579808890364356,
+      0.008999968878924847
+    ],
+    "episode": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650001-985fb9b9/episode.json"
+  },
+  {
+    "seed": 1650002,
+    "shape": "box",
+    "split": "validation",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 2,
+      "yaw": 2
+    },
+    "physics_only": true,
+    "start_m": [
+      0.16133186221122742,
+      -0.03847108036279678,
+      0.008999967947602272
+    ],
+    "goal_m": [
+      0.13681936069839687,
+      0.09045124845046618,
+      0.008999967947602272
+    ],
+    "episode": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650002-fcbe3de8/episode.json"
+  }
+]

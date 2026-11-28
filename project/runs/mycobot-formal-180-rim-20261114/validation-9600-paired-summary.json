@@ -1,0 +1,316 @@
+{
+  "step": 9600,
+  "complete_trials": 60,
+  "by_shape": {
+    "cube": {
+      "n_per_repeat": 6,
+      "success": [
+        4,
+        3
+      ],
+      "lifts": [
+        6,
+        5
+      ]
+    },
+    "box": {
+      "n_per_repeat": 6,
+      "success": [
+        2,
+        0
+      ],
+      "lifts": [
+        3,
+        4
+      ]
+    },
+    "cylinder": {
+      "n_per_repeat": 6,
+      "success": [
+        3,
+        2
+      ],
+      "lifts": [
+        4,
+        2
+      ]
+    },
+    "cylinder-side": {
+      "n_per_repeat": 6,
+      "success": [
+        0,
+        0
+      ],
+      "lifts": [
+        2,
+        1
+      ]
+    },
+    "sphere": {
+      "n_per_repeat": 6,
+      "success": [
+        0,
+        1
+      ],
+      "lifts": [
+        1,
+        4
+      ]
+    }
+  },
+  "paired_outcomes": {
+    "pass_to_fail": 5,
+    "pass_to_pass": 4,
+    "fail_to_pass": 2,
+    "fail_to_fail": 19
+  },
+  "cases": [
+    {
+      "seed": 1800000,
+      "shape": "cube",
+      "repeat_1": true,
+      "repeat_2": false,
+      "reason_1": "placed_and_stable",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1800001,
+      "shape": "cube",
+      "repeat_1": true,
+      "repeat_2": true,
+      "reason_1": "placed_and_stable",
+      "reason_2": "placed_and_stable"
+    },
+    {
+      "seed": 1800002,
+      "shape": "cube",
+      "repeat_1": true,
+      "repeat_2": true,
+      "reason_1": "placed_and_stable",
+      "reason_2": "placed_and_stable"
+    },
+    {
+      "seed": 1800003,
+      "shape": "cube",
+      "repeat_1": false,
+      "repeat_2": true,
+      "reason_1": "time_limit",
+      "reason_2": "placed_and_stable"
+    },
+    {
+      "seed": 1800004,
+      "shape": "cube",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "time_limit",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1800005,
+      "shape": "cube",
+      "repeat_1": true,
+      "repeat_2": false,
+      "reason_1": "placed_and_stable",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1801000,
+      "shape": "box",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "time_limit",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1801001,
+      "shape": "box",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1801002,
+      "shape": "box",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1801003,
+      "shape": "box",
+      "repeat_1": true,
+      "repeat_2": false,
+      "reason_1": "placed_and_stable",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1801004,
+      "shape": "box",
+      "repeat_1": true,
+      "repeat_2": false,
+      "reason_1": "placed_and_stable",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1801005,
+      "shape": "box",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1802000,
+      "shape": "cylinder",
+      "repeat_1": true,
+      "repeat_2": true,
+      "reason_1": "placed_and_stable",
+      "reason_2": "placed_and_stable"
+    },
+    {
+      "seed": 1802001,
+      "shape": "cylinder",
+      "repeat_1": true,
+      "repeat_2": true,
+      "reason_1": "placed_and_stable",
+      "reason_2": "placed_and_stable"
+    },
+    {
+      "seed": 1802002,
+      "shape": "cylinder",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "time_limit",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1802003,
+      "shape": "cylinder",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1802004,
+      "shape": "cylinder",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1802005,
+      "shape": "cylinder",
+      "repeat_1": true,
+      "repeat_2": false,
+      "reason_1": "placed_and_stable",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1803000,
+      "shape": "cylinder-side",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1803001,
+      "shape": "cylinder-side",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1803002,
+      "shape": "cylinder-side",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_ik_failed",
+      "reason_2": "policy_ik_failed"
+    },
+    {
+      "seed": 1803003,
+      "shape": "cylinder-side",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1803004,
+      "shape": "cylinder-side",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "time_limit",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1803005,
+      "shape": "cylinder-side",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1804000,
+      "shape": "sphere",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1804001,
+      "shape": "sphere",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "time_limit"
+    },
+    {
+      "seed": 1804002,
+      "shape": "sphere",
+      "repeat_1": false,
+      "repeat_2": true,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "placed_and_stable"
+    },
+    {
+      "seed": 1804003,
+      "shape": "sphere",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1804004,
+      "shape": "sphere",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    },
+    {
+      "seed": 1804005,
+      "shape": "sphere",
+      "repeat_1": false,
+      "repeat_2": false,
+      "reason_1": "policy_target_outside_workspace",
+      "reason_2": "policy_target_outside_workspace"
+    }
+  ],
+  "change_vs_7200": {
+    "cube": 0,
+    "box": -1,
+    "cylinder": -1,
+    "cylinder-side": -1,
+    "sphere": -3
+  }
+}

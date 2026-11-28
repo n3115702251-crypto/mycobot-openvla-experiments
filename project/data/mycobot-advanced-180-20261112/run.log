@@ -1,0 +1,55 @@
+START train cube 150 150
+CONTINUE train cube PID 29263
+START train box 300 300 PID 30388
+START train cylinder 150 150 PID 31190
+CONTINUE train cube PID 29263
+CONTINUE train box PID 30388
+CONTINUE train cube PID 29263
+START train box 272 300 PID 36138 physics-only
+START train cylinder 150 150 PID 36940 physics-only
+EXIT train cube None 150/150
+START train cylinder-side 200 200 PID 39389 physics-only
+EXIT train cylinder 0 150/150
+START train sphere 150 150 PID 41134 physics-only
+RULE yellow workspace applies to initial placement
+START train box 77 300 PID 43271 physics-only
+START train cylinder-side 114 200 PID 43686 physics-only
+START train sphere 125 150 PID 44502 physics-only
+REPLAY separate slot; sphere resumes when next regular slot opens
+CONTINUE train box PID 43271
+CONTINUE train cylinder-side PID 43686
+EXIT train box None 300/300
+START train sphere 120 150 PID 54042 physics-only
+RESUME AutoDL 32842
+START train cylinder-side 1 200 PID 3970 physics-only
+START train sphere 94 150 PID 4609 physics-only
+EXIT train cylinder-side 0 200/200
+START validation cube 3 3 PID 6173 physics-only
+EXIT validation cube 0 3/3
+START validation box 3 3 PID 7845 physics-only
+EXIT validation box 0 3/3
+START validation cylinder 3 3 PID 8646 physics-only
+RESUME parallel expert comparison 46983
+START train sphere 91 150 PID 1882 physics-only
+EXIT train sphere 0 150/150
+START validation cylinder 2 3 PID 12623 physics-only
+EXIT validation cylinder 0 3/3
+START validation cylinder-side 3 3 PID 13391 physics-only
+EXIT validation cylinder-side 0 3/3
+START validation sphere 3 3 PID 14165 physics-only
+EXIT validation sphere 0 3/3
+START test cube 30 30 PID 14982 physics-only
+EXIT test cube 0 30/30
+START test box 30 30 PID 17669 physics-only
+EXIT test box 0 30/30
+START test cylinder 30 30 PID 18854 physics-only
+START test cylinder-side 30 30 PID 19594 physics-only
+START test sphere 30 30 PID 20087 physics-only
+RESUME two flat-table test slots while verifying shallow rim
+CONTINUE test cylinder PID 18854
+CONTINUE test cylinder-side PID 19594
+EXIT test cylinder None 30/30
+START test sphere 26 30 PID 24540 physics-only
+EXIT test cylinder-side None 30/30
+EXIT test sphere 0 30/30
+COMPLETE

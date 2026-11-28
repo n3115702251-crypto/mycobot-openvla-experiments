@@ -1,0 +1,24 @@
+[
+  {
+    "seed": 1660001,
+    "shape": "cylinder",
+    "split": "validation",
+    "appearance": "everyday",
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "physics_only": true,
+    "start_m": [
+      0.07045117020606995,
+      -0.13053080439567566,
+      0.012000009417533875
+    ],
+    "goal_m": [
+      0.1381983607514226,
+      -0.1260303470762241,
+      0.012000009417533875
+    ],
+    "episode": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cylinder-1660001-4bb72f89/episode.json"
+  }
+]

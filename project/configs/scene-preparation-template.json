@@ -1,0 +1,27 @@
+{
+  "robot": "myCobot 280 Pi",
+  "gripper": "official adaptive gripper",
+  "robot_urdf": "materials/source/mycobot_ros2/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi_adaptive_gripper.urdf",
+  "camera": {
+    "mount": "eye_to_hand",
+    "resolution": [
+      640,
+      480
+    ],
+    "pose": "configure and validate during scene setup"
+  },
+  "scene": {
+    "units": "metres",
+    "objects": [
+      "primitive table",
+      "primitive block",
+      "placement region"
+    ],
+    "status": "configuration template only; not a running scene"
+  },
+  "control": {
+    "arm_dof": 6,
+    "gripper_command_dof": 1,
+    "mimic_joints": "preserve official URDF mimic relationships; validate after Isaac import"
+  }
+}

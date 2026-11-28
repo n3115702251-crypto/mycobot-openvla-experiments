@@ -1,0 +1,1 @@
+[{"seed": 709000, "shape": "sphere", "split": "train", "appearance": "everyday", "sampling": {}, "physics_only": true, "episode": "train-sphere-709000-ecf04d8b", "start_m": [0.013359989039599895, 0.20873874425888062, 0.010999999940395355], "goal_m": [0.14658250781851023, -0.10212293137928996, 0.010999999940395355]}]

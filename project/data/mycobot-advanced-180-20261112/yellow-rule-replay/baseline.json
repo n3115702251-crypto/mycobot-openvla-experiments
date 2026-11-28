@@ -1,0 +1,36 @@
+{
+  "cube": {
+    "object_outside_yellow_workspace": 37,
+    "placed_and_stable": 150,
+    "stalled_retreat": 2,
+    "object_did_not_lift": 6
+  },
+  "box": {
+    "expert_ik_preflight": 5,
+    "object_outside_yellow_workspace": 56,
+    "placed_and_stable": 223,
+    "object_did_not_lift": 4,
+    "stalled_retreat": 11
+  },
+  "cylinder": {
+    "placed_and_stable": 150,
+    "object_outside_yellow_workspace": 21,
+    "object_did_not_lift": 3
+  },
+  "cylinder-side": {
+    "placed_and_stable": 86,
+    "object_outside_yellow_workspace": 47,
+    "stalled_retreat": 12,
+    "stalled_place": 4,
+    "invalid_settled_placement": 3,
+    "expert_ik_preflight": 1,
+    "object_did_not_lift": 2
+  },
+  "sphere": {
+    "placed_and_stable": 25,
+    "stalled_retreat": 21,
+    "object_outside_yellow_workspace": 28,
+    "object_did_not_lift": 6,
+    "stalled_place": 2
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-14T17:14:32+08:00 EVAL_START review-1200 15 2 49137
+2026-11-14T17:20:59+08:00 EVAL_COMPLETE review-1200 {'cube': (0, 3), 'box': (0, 3), 'cylinder': (0, 3), 'cylinder-side': (0, 3), 'sphere': (0, 3)}
+2026-11-14T17:20:59+08:00 TRAIN_SEGMENT 1201 2400
+2026-11-14T17:53:11+08:00 EVAL_START review-2400 15 2 36835
+2026-11-14T17:54:28+08:00 WORKER_RETRY review-2400 1 1
+2026-11-14T17:59:49+08:00 EVAL_COMPLETE review-2400 {'cube': (2, 3), 'box': (0, 3), 'cylinder': (1, 3), 'cylinder-side': (1, 3), 'sphere': (1, 3)}
+2026-11-14T17:59:49+08:00 TRAIN_SEGMENT 2401 3600

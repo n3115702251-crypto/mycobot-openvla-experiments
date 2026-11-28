@@ -1,0 +1,65 @@
+[
+  {
+    "seed": 2520201,
+    "same": {
+      "start_m": true,
+      "goal_m": true,
+      "camera": true,
+      "appearance": true,
+      "shape": true,
+      "instruction": true
+    },
+    "expert_success": true,
+    "expert_duration": 7.199999999999999,
+    "expert_max_lift_mm": 46.68,
+    "expert_close_s": 1.7999999999999998,
+    "expert_first_up_ge8_s": 2.6,
+    "expert_first_up_mm": 10.67,
+    "expert_first_y_ge8_s": 3.6,
+    "expert_first_y_mm": 19.61,
+    "expert_min_requested_z_preclose_mm": 6.629,
+    "expert_file": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/expanded-test-60-20261112/expert-diagnostics/episodes/test-box-2520201-5b4b6fba/episode.json"
+  },
+  {
+    "seed": 2520207,
+    "same": {
+      "start_m": true,
+      "goal_m": true,
+      "camera": true,
+      "appearance": true,
+      "shape": true,
+      "instruction": true
+    },
+    "expert_success": true,
+    "expert_duration": 7.799999999999999,
+    "expert_max_lift_mm": 47.17,
+    "expert_close_s": 1.7999999999999998,
+    "expert_first_up_ge8_s": 2.6,
+    "expert_first_up_mm": 10.81,
+    "expert_first_y_ge8_s": 3.8000000000000003,
+    "expert_first_y_mm": 19.88,
+    "expert_min_requested_z_preclose_mm": 5.595,
+    "expert_file": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/expanded-test-60-20261112/expert-diagnostics/episodes/test-box-2520207-b12c8ef9/episode.json"
+  },
+  {
+    "seed": 2520208,
+    "same": {
+      "start_m": true,
+      "goal_m": true,
+      "camera": true,
+      "appearance": true,
+      "shape": true,
+      "instruction": true
+    },
+    "expert_success": true,
+    "expert_duration": 7.0,
+    "expert_max_lift_mm": 44.49,
+    "expert_close_s": 1.7999999999999998,
+    "expert_first_up_ge8_s": 2.6,
+    "expert_first_up_mm": 9.94,
+    "expert_first_y_ge8_s": 3.4,
+    "expert_first_y_mm": 19.96,
+    "expert_min_requested_z_preclose_mm": 9.0,
+    "expert_file": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/expanded-test-60-20261112/expert-diagnostics/episodes/test-box-2520208-6b3e78d9/episode.json"
+  }
+]

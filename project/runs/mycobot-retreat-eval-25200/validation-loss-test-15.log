@@ -1,0 +1,47 @@
+2026-11-16 15:33:36.010730: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-16 15:33:36.041144: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-16T15:33:37+08:00 WAITING_FOR_EXISTING_VALIDATION 26372
+2026-11-16T15:33:37+08:00 AWAITING_NEW_26400 23854
+2026-11-16T15:33:38+08:00 SAMPLED_EXPERT_TEST_SEEDS [2650024, 2650030, 2650015, 2640021, 2640020, 2640026, 2660011, 2660008, 2660001, 2670036, 2670037, 2670006, 2680103, 2680006, 2680049]
+2026-11-16T15:33:53+08:00 VALIDATION_INPUT 15 818 {'pregrasp': 143, 'descend': 80, 'close': 60, 'lift': 90, 'transfer': 70, 'place': 87, 'release': 60, 'retreat': 53, 'transfer_via': 175}
+2026-11-16T15:33:53+08:00 VALID_LOSS_START 19200
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  3.72it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  4.71it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.19it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  4.91it/s]
+2026-11-16T15:34:17+08:00 VALID_LOSS_DONE 19200 1.7668628495887906 1.5562665867355634
+2026-11-16T15:34:17+08:00 VALID_LOSS_START 21600
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.20it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  4.68it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.00it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  4.85it/s]
+2026-11-16T15:34:40+08:00 VALID_LOSS_DONE 21600 1.9562241462740164 1.6160217006251496
+2026-11-16T15:34:41+08:00 VALID_LOSS_START 25200
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.54it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.07it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.38it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.23it/s]
+2026-11-16T15:35:03+08:00 VALID_LOSS_DONE 25200 2.1705336101845014 1.7537604210511692
+2026-11-16T15:35:04+08:00 VALID_LOSS_START 26400-old
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.80it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.16it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.52it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.37it/s]
+2026-11-16T15:35:27+08:00 VALID_LOSS_DONE 26400-old 2.333751798259017 1.9025550473411128
+2026-11-16T15:35:27+08:00 VALID_LOSS_START 26400-new
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.67it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.20it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.49it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.34it/s]
+2026-11-16T15:35:50+08:00 VALID_LOSS_DONE 26400-new 2.2911878582317846 2.0916827422267987
+2026-11-16T15:35:50+08:00 VALID_LOSS_START 15600
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.95it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.61it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.97it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.79it/s]
+2026-11-16T15:36:13+08:00 VALID_LOSS_DONE 15600 1.546462986827771 1.4107783605467599
+2026-11-16T15:36:13+08:00 VALID_LOSS_START 16800
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.01it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.72it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  6.14it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.93it/s]
+2026-11-16T15:36:36+08:00 VALID_LOSS_DONE 16800 1.6512026370008883 1.5305704125818216
+2026-11-16T15:36:37+08:00 VALID_LOSS_START 18000
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.43it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.37it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.85it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.58it/s]
+2026-11-16T15:36:59+08:00 VALID_LOSS_DONE 18000 1.6498889143426145 1.4768604175099787
+2026-11-16T15:37:00+08:00 VALID_LOSS_START 20400
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.91it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.54it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.87it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.70it/s]
+2026-11-16T15:37:22+08:00 VALID_LOSS_DONE 20400 1.9358328446782305 1.6828019169141661
+2026-11-16T15:37:23+08:00 VALID_LOSS_START 22492
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.12it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.82it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.90it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.80it/s]
+2026-11-16T15:37:46+08:00 VALID_LOSS_DONE 22492 2.1613871807865523 1.89646792186881
+2026-11-16T15:37:46+08:00 VALID_LOSS_START 22800
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.86it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.53it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.72it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.58it/s]
+2026-11-16T15:38:09+08:00 VALID_LOSS_DONE 22800 2.3376502062405815 1.9115798833235256
+2026-11-16T15:38:09+08:00 VALID_LOSS_START 24000
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.73it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  5.39it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  6.02it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.75it/s]
+2026-11-16T15:38:32+08:00 VALID_LOSS_DONE 24000 2.256959991561463 1.885741557715074
+2026-11-16T15:38:32+08:00 VALID_LOSS_START 26944
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  3.90it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  4.53it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  5.24it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  4.94it/s]
+2026-11-16T15:38:55+08:00 VALID_LOSS_DONE 26944 2.369650948382823 1.7947211085625414
+2026-11-16T15:38:56+08:00 VALID_LOSS_ALL_COMPLETE 13

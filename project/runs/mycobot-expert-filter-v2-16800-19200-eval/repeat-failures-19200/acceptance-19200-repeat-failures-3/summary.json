@@ -1,0 +1,200 @@
+{
+  "by_shape": {
+    "cube": {
+      "n": 0,
+      "success": 0,
+      "stages": {},
+      "failures": {},
+      "reasons": {}
+    },
+    "box": {
+      "n": 1,
+      "success": 0,
+      "stages": {
+        "close": 1,
+        "lift": 1,
+        "above_goal": 1,
+        "descend": 1,
+        "open_after_lift": 1
+      },
+      "failures": {
+        "did_not_open_in_goal": 1
+      },
+      "reasons": {
+        "time_limit": 1
+      }
+    },
+    "cylinder": {
+      "n": 1,
+      "success": 0,
+      "stages": {
+        "close": 1,
+        "lift": 1,
+        "open_after_lift": 1
+      },
+      "failures": {
+        "did_not_reach_goal_above": 1
+      },
+      "reasons": {
+        "time_limit": 1
+      }
+    },
+    "cylinder-side": {
+      "n": 0,
+      "success": 0,
+      "stages": {},
+      "failures": {},
+      "reasons": {}
+    },
+    "sphere": {
+      "n": 1,
+      "success": 0,
+      "stages": {
+        "close": 1,
+        "lift": 1,
+        "above_goal": 1,
+        "descend": 1,
+        "resting_in_goal": 1,
+        "open_after_lift": 1,
+        "released_in_goal": 1
+      },
+      "failures": {
+        "did_not_settle_in_goal": 1
+      },
+      "reasons": {
+        "time_limit": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 1801001,
+      "shape": "box",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.16801173985004425,
+        -0.010320395231246948,
+        0.008999967947602272
+      ],
+      "goal_m": [
+        0.043137169498870295,
+        0.17492379095368535,
+        0.008999967947602272
+      ],
+      "start_object_quat_xyzw": [
+        -3.371076579583709e-06,
+        -1.1026074145806288e-06,
+        -0.3180389232729091,
+        0.9480776567722861
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.9398211466346196,
+        "temperature_k": 4885.195849125094,
+        "table_color": [
+          0.33117641632069583,
+          0.3493681778318803,
+          0.38302612531992164
+        ],
+        "roughness": 0.4066137771438823,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 1.8,
+        "lift": 3.2,
+        "above_goal": 6.6,
+        "descend": 7.2,
+        "open_after_lift": 8.2
+      },
+      "failure_stage": "did_not_open_in_goal",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800-19200-eval/repeat-failures-19200/acceptance-19200-repeat-failures-3/episodes/validation-box-1801001-94e73c5d/episode.json"
+    },
+    {
+      "seed": 1802003,
+      "shape": "cylinder",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.02678489126265049,
+        0.22104410827159882,
+        0.011999998241662979
+      ],
+      "goal_m": [
+        0.17400753182143888,
+        0.07324928548118273,
+        0.011999998241662979
+      ],
+      "start_object_quat_xyzw": [
+        8.970051368329159e-08,
+        2.2029344108833256e-06,
+        -1.417401165323278e-07,
+        0.9999999999975595
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.8541298341957664,
+        "temperature_k": 5975.8825839301135,
+        "table_color": [
+          0.3275671755294552,
+          0.3375612729346063,
+          0.34635318191304293
+        ],
+        "roughness": 0.48237206557805656,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.4,
+        "lift": 4.6,
+        "open_after_lift": 11.0
+      },
+      "failure_stage": "did_not_reach_goal_above",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800-19200-eval/repeat-failures-19200/acceptance-19200-repeat-failures-3/episodes/validation-cylinder-1802003-96353423/episode.json"
+    },
+    {
+      "seed": 1804003,
+      "shape": "sphere",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.1457003951072693,
+        0.11132866144180298,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.039194977711750977,
+        0.16232458055594892,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.032214456827766,
+        "temperature_k": 4507.980104669108,
+        "table_color": [
+          0.4097979155851311,
+          0.3710981405681868,
+          0.45109076361254596
+        ],
+        "roughness": 0.4663717945947019,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 3.8,
+        "above_goal": 5.2,
+        "descend": 5.8,
+        "resting_in_goal": 7.0,
+        "open_after_lift": 7.6,
+        "released_in_goal": 7.6
+      },
+      "failure_stage": "did_not_settle_in_goal",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-expert-filter-v2-16800-19200-eval/repeat-failures-19200/acceptance-19200-repeat-failures-3/episodes/validation-sphere-1804003-b4e483ab/episode.json"
+    }
+  ]
+}

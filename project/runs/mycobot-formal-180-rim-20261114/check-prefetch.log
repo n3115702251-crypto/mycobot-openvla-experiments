@@ -1,0 +1,10 @@
+W1114 16:56:39.718000 20756 site-packages/torch/utils/cpp_extension.py:118] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+2026-11-14 16:56:39.927699: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-14 16:56:39.954448: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+HISTORY_DATA {'train': 1417, 'validation': 15} {'uniform': 70785, 'before_place': 1417, 'transfer': 14579, 'grasp_descent': 5010, 'place': 1417, 'release': 1416, 'close': 1417, 'place_lower': 3960, 'settle': 1417, 'retreat': 1417, 'preclose': 1417, 'approach': 4609, 'lift': 1417} validation_frames 195 guard_excluded_actions 374
+cpu only 0 workers 0.6 seconds/batch
+cpu only 4 workers 0.149 seconds/batch
+verified exactly equal 4
+cpu only 6 workers 0.111 seconds/batch
+verified exactly equal 6

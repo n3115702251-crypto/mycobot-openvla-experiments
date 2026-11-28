@@ -1,0 +1,1501 @@
+{
+  "by_shape": {
+    "cube": {
+      "n": 6,
+      "success": 6,
+      "stages": {
+        "close": 6,
+        "lift": 6,
+        "above_goal": 6,
+        "descend": 6,
+        "open_after_lift": 6,
+        "released_in_goal": 6,
+        "resting_in_goal": 6,
+        "settled_success": 6
+      },
+      "failures": {},
+      "reasons": {}
+    },
+    "box": {
+      "n": 6,
+      "success": 2,
+      "stages": {
+        "close": 5,
+        "lift": 5,
+        "above_goal": 5,
+        "descend": 4,
+        "open_after_lift": 5,
+        "released_in_goal": 2,
+        "resting_in_goal": 2,
+        "settled_success": 2
+      },
+      "failures": {
+        "did_not_close": 1,
+        "did_not_open_in_goal": 2,
+        "did_not_descend": 1
+      },
+      "reasons": {
+        "policy_ik_failed": 2,
+        "time_limit": 2
+      }
+    },
+    "cylinder": {
+      "n": 6,
+      "success": 4,
+      "stages": {
+        "close": 6,
+        "lift": 4,
+        "above_goal": 4,
+        "descend": 4,
+        "open_after_lift": 4,
+        "released_in_goal": 4,
+        "resting_in_goal": 4,
+        "settled_success": 4
+      },
+      "failures": {
+        "did_not_lift": 2
+      },
+      "reasons": {
+        "time_limit": 1,
+        "policy_target_outside_workspace": 1
+      }
+    },
+    "cylinder-side": {
+      "n": 6,
+      "success": 2,
+      "stages": {
+        "close": 5,
+        "lift": 4,
+        "above_goal": 2,
+        "descend": 2,
+        "resting_in_goal": 2,
+        "open_after_lift": 3,
+        "released_in_goal": 2,
+        "settled_success": 2
+      },
+      "failures": {
+        "did_not_reach_goal_above": 2,
+        "did_not_lift": 1,
+        "did_not_close": 1
+      },
+      "reasons": {
+        "time_limit": 3,
+        "policy_ik_failed": 1
+      }
+    },
+    "sphere": {
+      "n": 6,
+      "success": 2,
+      "stages": {
+        "close": 6,
+        "lift": 4,
+        "above_goal": 4,
+        "descend": 4,
+        "open_after_lift": 3,
+        "resting_in_goal": 3,
+        "released_in_goal": 2,
+        "settled_success": 2
+      },
+      "failures": {
+        "did_not_open_in_goal": 2,
+        "did_not_lift": 2
+      },
+      "reasons": {
+        "time_limit": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 1800000,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.007293323520570993,
+        -0.1820702999830246,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.07764530677548447,
+        -0.17716741318950835,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.7803725353758028e-06,
+        2.2789910411481826e-06,
+        6.265963410761873e-08,
+        0.9999999999935358
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.0,
+        "lift": 4.4,
+        "above_goal": 5.4,
+        "descend": 6.2,
+        "resting_in_goal": 7.8,
+        "open_after_lift": 8.0,
+        "released_in_goal": 8.0,
+        "settled_success": 8.799999999999999
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cube-1800000-48463b3d/episode.json"
+    },
+    {
+      "seed": 1800001,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.014813284389674664,
+        -0.17442186176776886,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.15118063730470357,
+        -0.09553203341792188,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.7558393690810483e-06,
+        2.2527859961181885e-06,
+        6.103802627400257e-08,
+        0.9999999999936633
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.9845677445494541,
+        "temperature_k": 5220.428015639009,
+        "table_color": [
+          0.4430744440500659,
+          0.3204652494889167,
+          0.29191140160762613
+        ],
+        "roughness": 0.5066521852383286,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.4,
+        "lift": 4.8,
+        "above_goal": 6.8,
+        "descend": 7.0,
+        "open_after_lift": 7.8,
+        "released_in_goal": 7.8,
+        "resting_in_goal": 8.0,
+        "settled_success": 8.6
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cube-1800001-54d1d523/episode.json"
+    },
+    {
+      "seed": 1800002,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.12933163344860077,
+        -0.1607808917760849,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.16090548185779835,
+        0.10654980970031566,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.8665076569981286e-06,
+        2.3456925646153724e-06,
+        -1.8418155889195157e-08,
+        0.9999999999931404
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.6,
+        "lift": 3.8,
+        "above_goal": 7.6,
+        "descend": 8.0,
+        "open_after_lift": 9.0,
+        "released_in_goal": 9.0,
+        "resting_in_goal": 9.0,
+        "settled_success": 9.6
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cube-1800002-90e09a1b/episode.json"
+    },
+    {
+      "seed": 1800003,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.21780753135681152,
+        -0.02566187083721161,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.019899052982385316,
+        0.15282665223218192,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.81895904661654e-06,
+        2.332962367275116e-06,
+        1.0650697390630319e-07,
+        0.9999999999932998
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.1775608440077412,
+        "temperature_k": 4981.911083616126,
+        "table_color": [
+          0.4650367753126471,
+          0.33191873708356723,
+          0.2954606987129988
+        ],
+        "roughness": 0.4393546629669944,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.16566197990685305,
+            0.017
+          ],
+          [
+            0.0,
+            0.19020624093010485,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 1.6,
+        "lift": 2.8,
+        "above_goal": 6.8,
+        "descend": 7.0,
+        "open_after_lift": 8.4,
+        "released_in_goal": 8.4,
+        "resting_in_goal": 8.6,
+        "settled_success": 9.2
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cube-1800003-6a94ba0c/episode.json"
+    },
+    {
+      "seed": 1800004,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.16821914911270142,
+        0.11714812368154526,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.09819793148084043,
+        0.12993808073561405,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.9036796149525332e-06,
+        2.514227844567001e-06,
+        -3.1767477537180036e-08,
+        0.9999999999926232
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 3.8,
+        "above_goal": 4.8,
+        "descend": 5.2,
+        "open_after_lift": 6.4,
+        "released_in_goal": 6.4,
+        "resting_in_goal": 6.6,
+        "settled_success": 7.199999999999999
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cube-1800004-381ed143/episode.json"
+    },
+    {
+      "seed": 1800005,
+      "shape": "cube",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.2022746503353119,
+        0.0237998366355896,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.09229024357625837,
+        -0.14959369095917768,
+        0.010999954305589199
+      ],
+      "start_object_quat_xyzw": [
+        -2.921186478465608e-06,
+        2.6552968392727424e-06,
+        8.515084459692857e-08,
+        0.9999999999922045
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.0460936714264428,
+        "temperature_k": 5849.658169824425,
+        "table_color": [
+          0.3336224605625249,
+          0.4295299425927796,
+          0.3730496200118727
+        ],
+        "roughness": 0.6747694249859477,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.19271123548921373,
+            0.017
+          ],
+          [
+            0.0,
+            0.16782956822915412,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 1.8,
+        "lift": 3.0,
+        "above_goal": 5.8,
+        "descend": 6.0,
+        "open_after_lift": 7.0,
+        "released_in_goal": 7.0,
+        "resting_in_goal": 7.2,
+        "settled_success": 7.799999999999999
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cube-1800005-6ea58324/episode.json"
+    },
+    {
+      "seed": 1801000,
+      "shape": "box",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.11121448129415512,
+        -0.07421475648880005,
+        0.008999940007925034
+      ],
+      "goal_m": [
+        0.15794264559136648,
+        0.0894962821580694,
+        0.008999940007925034
+      ],
+      "start_object_quat_xyzw": [
+        1.532554732347741e-06,
+        3.388798856126534e-06,
+        -0.6603555673127407,
+        0.7509530775655933
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.6,
+        "lift": 3.0,
+        "above_goal": 8.2,
+        "descend": 8.2,
+        "open_after_lift": 14.4
+      },
+      "failure_stage": "did_not_open_in_goal",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-box-1801000-6a71935f/episode.json"
+    },
+    {
+      "seed": 1801001,
+      "shape": "box",
+      "success": false,
+      "reason": "policy_ik_failed",
+      "start_m": [
+        0.16801173985004425,
+        -0.010320395231246948,
+        0.008999967947602272
+      ],
+      "goal_m": [
+        0.043137169498870295,
+        0.17492379095368535,
+        0.008999967947602272
+      ],
+      "start_object_quat_xyzw": [
+        -3.371076579583709e-06,
+        -1.1026074145806288e-06,
+        -0.3180389232729091,
+        0.9480776567722861
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.9398211466346196,
+        "temperature_k": 4885.195849125094,
+        "table_color": [
+          0.33117641632069583,
+          0.3493681778318803,
+          0.38302612531992164
+        ],
+        "roughness": 0.4066137771438823,
+        "clutter_positions_m": []
+      },
+      "stages": {},
+      "failure_stage": "did_not_close",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-box-1801001-f1e695e2/episode.json"
+    },
+    {
+      "seed": 1801002,
+      "shape": "box",
+      "success": false,
+      "reason": "policy_ik_failed",
+      "start_m": [
+        0.1685001701116562,
+        0.13126365840435028,
+        0.008999962359666824
+      ],
+      "goal_m": [
+        0.09058965550619447,
+        0.13117667565998772,
+        0.008999962359666824
+      ],
+      "start_object_quat_xyzw": [
+        -5.660866585619309e-06,
+        -6.070934677060648e-07,
+        -0.1616231684955742,
+        0.9868525479386662
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.0,
+        "lift": 4.2,
+        "above_goal": 5.6,
+        "open_after_lift": 6.8
+      },
+      "failure_stage": "did_not_descend",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-box-1801002-a43f307d/episode.json"
+    },
+    {
+      "seed": 1801003,
+      "shape": "box",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.1399019956588745,
+        0.03876838460564613,
+        0.008999982848763466
+      ],
+      "goal_m": [
+        0.017001143065513213,
+        -0.16073288314288917,
+        0.008999982848763466
+      ],
+      "start_object_quat_xyzw": [
+        3.485245268495011e-06,
+        -1.269852629034612e-06,
+        0.18938141806035458,
+        0.9819035993821846
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.9656264715014301,
+        "temperature_k": 4704.532144293032,
+        "table_color": [
+          0.43811119993056846,
+          0.3862427233565576,
+          0.4524423296059755
+        ],
+        "roughness": 0.6028603064211564,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.6,
+        "lift": 4.0,
+        "above_goal": 11.4,
+        "descend": 11.6,
+        "resting_in_goal": 12.8,
+        "open_after_lift": 13.0,
+        "released_in_goal": 13.0,
+        "settled_success": 13.6
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-box-1801003-790fc936/episode.json"
+    },
+    {
+      "seed": 1801004,
+      "shape": "box",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.07246004790067673,
+        0.17974625527858734,
+        0.00899997353553772
+      ],
+      "goal_m": [
+        0.1703178593546811,
+        -0.06857345445164018,
+        0.00899997353553772
+      ],
+      "start_object_quat_xyzw": [
+        -4.886194967036627e-07,
+        -2.287728672500984e-06,
+        0.35952297233421054,
+        0.9331362346187732
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.8,
+        "lift": 4.0,
+        "above_goal": 8.2,
+        "descend": 8.4,
+        "open_after_lift": 9.4,
+        "released_in_goal": 9.4,
+        "resting_in_goal": 9.6,
+        "settled_success": 10.2
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-box-1801004-0726fe0e/episode.json"
+    },
+    {
+      "seed": 1801005,
+      "shape": "box",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.09046280384063721,
+        0.1578921377658844,
+        0.008999950252473354
+      ],
+      "goal_m": [
+        0.16917661844816356,
+        0.06218867644358281,
+        0.008999950252473354
+      ],
+      "start_object_quat_xyzw": [
+        -2.518977026878599e-06,
+        -2.477004069504673e-06,
+        0.694873284306354,
+        0.7191321983785876
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.041601876082698,
+        "temperature_k": 5478.800417541013,
+        "table_color": [
+          0.4263150446311518,
+          0.39407431799515874,
+          0.4426649677519786
+        ],
+        "roughness": 0.5004159093797264,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.1846069608550123,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 3.0,
+        "lift": 4.4,
+        "above_goal": 6.2,
+        "descend": 6.6,
+        "open_after_lift": 7.8
+      },
+      "failure_stage": "did_not_open_in_goal",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-box-1801005-9c0b350d/episode.json"
+    },
+    {
+      "seed": 1802000,
+      "shape": "cylinder",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.11030212789773941,
+        -0.15026576817035675,
+        0.012000014074146748
+      ],
+      "goal_m": [
+        0.04374289335591984,
+        -0.16793520849466315,
+        0.012000014074146748
+      ],
+      "start_object_quat_xyzw": [
+        2.4639815924010855e-06,
+        -3.4002856958335737e-07,
+        2.7017297743907556e-07,
+        0.9999999999968701
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 5.6,
+        "above_goal": 6.8,
+        "descend": 7.0,
+        "open_after_lift": 8.0,
+        "released_in_goal": 8.0,
+        "resting_in_goal": 12.8,
+        "settled_success": 14.6
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-1802000-90bc0385/episode.json"
+    },
+    {
+      "seed": 1802001,
+      "shape": "cylinder",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.223784402012825,
+        0.017535682767629623,
+        0.01200000662356615
+      ],
+      "goal_m": [
+        0.12739620956097295,
+        -0.11019364036975231,
+        0.01200000662356615
+      ],
+      "start_object_quat_xyzw": [
+        -3.5658799788247937e-06,
+        -1.3216197203195734e-06,
+        -2.7801803525815353e-07,
+        0.9999999999927303
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.9629790621535539,
+        "temperature_k": 4448.260295091544,
+        "table_color": [
+          0.4673914874571321,
+          0.3343473925159673,
+          0.3874824845710456
+        ],
+        "roughness": 0.434738077404066,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.17669240851642193,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 1.2,
+        "lift": 2.4,
+        "above_goal": 4.6,
+        "descend": 5.0,
+        "open_after_lift": 6.0,
+        "released_in_goal": 6.0,
+        "resting_in_goal": 6.0,
+        "settled_success": 6.6
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-1802001-60c03516/episode.json"
+    },
+    {
+      "seed": 1802002,
+      "shape": "cylinder",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.15560106933116913,
+        0.1602286696434021,
+        0.012000012211501598
+      ],
+      "goal_m": [
+        0.15769220749475452,
+        -0.07753582037387391,
+        0.012000012211501598
+      ],
+      "start_object_quat_xyzw": [
+        2.4704251353729993e-06,
+        -7.182128884470903e-07,
+        2.440624345981447e-07,
+        0.9999999999966608
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.6,
+        "lift": 4.0,
+        "above_goal": 9.8,
+        "descend": 10.0,
+        "open_after_lift": 11.0,
+        "released_in_goal": 11.0,
+        "resting_in_goal": 11.2,
+        "settled_success": 11.799999999999999
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-1802002-a8b8d401/episode.json"
+    },
+    {
+      "seed": 1802003,
+      "shape": "cylinder",
+      "success": false,
+      "reason": "policy_target_outside_workspace",
+      "start_m": [
+        0.02678489126265049,
+        0.22104410827159882,
+        0.011999998241662979
+      ],
+      "goal_m": [
+        0.17400753182143888,
+        0.07324928548118273,
+        0.011999998241662979
+      ],
+      "start_object_quat_xyzw": [
+        8.970051368329159e-08,
+        2.2029344108833256e-06,
+        -1.417401165323278e-07,
+        0.9999999999975595
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.8541298341957664,
+        "temperature_k": 5975.8825839301135,
+        "table_color": [
+          0.3275671755294552,
+          0.3375612729346063,
+          0.34635318191304293
+        ],
+        "roughness": 0.48237206557805656,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.17251525934316972,
+            0.017
+          ],
+          [
+            0.0,
+            0.1575985876326631,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 3.8
+      },
+      "failure_stage": "did_not_lift",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-1802003-7b5b70d4/episode.json"
+    },
+    {
+      "seed": 1802004,
+      "shape": "cylinder",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.012027256190776825,
+        -0.14720559120178223,
+        0.012000015005469322
+      ],
+      "goal_m": [
+        0.1369822788384774,
+        -0.11673037740833091,
+        0.012000015005469322
+      ],
+      "start_object_quat_xyzw": [
+        -2.9974835342561913e-06,
+        -1.4074512364381426e-06,
+        -2.9927434752442525e-07,
+        0.9999999999944724
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.8
+      },
+      "failure_stage": "did_not_lift",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-1802004-1e0579a1/episode.json"
+    },
+    {
+      "seed": 1802005,
+      "shape": "cylinder",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.1024918407201767,
+        -0.09921771287918091,
+        0.012000013142824173
+      ],
+      "goal_m": [
+        0.1742325942842726,
+        -0.023543024602157653,
+        0.012000013142824173
+      ],
+      "start_object_quat_xyzw": [
+        2.4789032977343184e-06,
+        -5.37239031926295e-07,
+        2.388939890344296e-07,
+        0.9999999999967548
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.9690525137823854,
+        "temperature_k": 5568.772842585655,
+        "table_color": [
+          0.40654115653753753,
+          0.3687149271384126,
+          0.34810999182196317
+        ],
+        "roughness": 0.5825640554118798,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.18626306879461443,
+            0.017
+          ],
+          [
+            0.0,
+            0.17540174601867592,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 3.8,
+        "above_goal": 5.2,
+        "descend": 5.6,
+        "open_after_lift": 6.8,
+        "released_in_goal": 6.8,
+        "resting_in_goal": 6.8,
+        "settled_success": 7.4
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-1802005-2b1ea456/episode.json"
+    },
+    {
+      "seed": 1803000,
+      "shape": "cylinder-side",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.014398712664842606,
+        0.15460075438022614,
+        0.009999985806643963
+      ],
+      "goal_m": [
+        0.028688341952748782,
+        -0.18281668332959453,
+        0.009999985806643963
+      ],
+      "start_object_quat_xyzw": [
+        0.002119870600386817,
+        -0.0013905887237404002,
+        -0.5487255996723519,
+        0.8359986774366672
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.4
+      },
+      "failure_stage": "did_not_lift",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-side-1803000-c2744279/episode.json"
+    },
+    {
+      "seed": 1803001,
+      "shape": "cylinder-side",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.11274848133325577,
+        0.16505467891693115,
+        0.009999673813581467
+      ],
+      "goal_m": [
+        0.18590066527557705,
+        0.0554937568824834,
+        0.009999673813581467
+      ],
+      "start_object_quat_xyzw": [
+        -0.02930397269473634,
+        0.013947425894065245,
+        -0.4297081381160571,
+        0.9023844316764708
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.7526619984078649,
+        "temperature_k": 5272.703527633556,
+        "table_color": [
+          0.46531430092713005,
+          0.45674258212502294,
+          0.43034104016590335
+        ],
+        "roughness": 0.6665393705540466,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.17660255307454276,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 2.8,
+        "lift": 4.2,
+        "above_goal": 6.8,
+        "descend": 7.0,
+        "resting_in_goal": 8.2,
+        "open_after_lift": 8.8,
+        "released_in_goal": 8.8,
+        "settled_success": 9.4
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-side-1803001-3224c420/episode.json"
+    },
+    {
+      "seed": 1803002,
+      "shape": "cylinder-side",
+      "success": false,
+      "reason": "policy_ik_failed",
+      "start_m": [
+        0.010754577815532684,
+        0.13420185446739197,
+        0.00999987032264471
+      ],
+      "goal_m": [
+        0.14436446986969956,
+        0.08081721759374269,
+        0.00999987032264471
+      ],
+      "start_object_quat_xyzw": [
+        -0.011549084487769009,
+        0.001802607795017043,
+        -0.15389631742489093,
+        0.9880178605347623
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {},
+      "failure_stage": "did_not_close",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-side-1803002-c2ccd49d/episode.json"
+    },
+    {
+      "seed": 1803003,
+      "shape": "cylinder-side",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.02082495205104351,
+        -0.13646525144577026,
+        0.009999978356063366
+      ],
+      "goal_m": [
+        0.16673672151920604,
+        0.10136238522407229,
+        0.009999978356063366
+      ],
+      "start_object_quat_xyzw": [
+        -0.01326243982496324,
+        -0.0016920486646453668,
+        0.12692911616808894,
+        0.9918216796027366
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.0034021326563836,
+        "temperature_k": 5387.459996242659,
+        "table_color": [
+          0.403686039544012,
+          0.3959663005523281,
+          0.4485067494783537
+        ],
+        "roughness": 0.4554483771860232,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.18418545760656466,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 3.2,
+        "lift": 4.4,
+        "above_goal": 7.8,
+        "descend": 8.0,
+        "resting_in_goal": 9.2,
+        "open_after_lift": 9.8,
+        "released_in_goal": 9.8,
+        "settled_success": 10.4
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-side-1803003-4c008e64/episode.json"
+    },
+    {
+      "seed": 1803004,
+      "shape": "cylinder-side",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.07310701906681061,
+        -0.20346860587596893,
+        0.009999784640967846
+      ],
+      "goal_m": [
+        0.016759916066701568,
+        0.16518416528874544,
+        0.009999784640967846
+      ],
+      "start_object_quat_xyzw": [
+        -0.02079532493628779,
+        -0.006749886265623749,
+        0.30870309433552745,
+        0.9509071421773346
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.0,
+        "lift": 4.2,
+        "open_after_lift": 11.0
+      },
+      "failure_stage": "did_not_reach_goal_above",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-side-1803004-64ded1fd/episode.json"
+    },
+    {
+      "seed": 1803005,
+      "shape": "cylinder-side",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.2032562494277954,
+        0.03858919441699982,
+        0.009999977424740791
+      ],
+      "goal_m": [
+        0.09372866545178007,
+        0.1577641932843505,
+        0.009999977424740791
+      ],
+      "start_object_quat_xyzw": [
+        0.006249185636945633,
+        0.005493657594335416,
+        0.660393702967352,
+        0.7508734410579322
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.893631062601997,
+        "temperature_k": 5109.417688880836,
+        "table_color": [
+          0.5010922574594789,
+          0.44209591155432576,
+          0.33574142627439363
+        ],
+        "roughness": 0.7431567838103252,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 6.0,
+        "lift": 7.4
+      },
+      "failure_stage": "did_not_reach_goal_above",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-cylinder-side-1803005-f12f5884/episode.json"
+    },
+    {
+      "seed": 1804000,
+      "shape": "sphere",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.011824394576251507,
+        -0.1422504335641861,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.06984178193587322,
+        -0.147003789666012,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 3.4
+      },
+      "failure_stage": "did_not_lift",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-sphere-1804000-da7b1ca0/episode.json"
+    },
+    {
+      "seed": 1804001,
+      "shape": "sphere",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.028704769909381866,
+        -0.17992229759693146,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.15186213505432095,
+        -0.012468607259835923,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.2177508913980883,
+        "temperature_k": 5763.9105423009405,
+        "table_color": [
+          0.42378534528378037,
+          0.4286342074116588,
+          0.44436974856485706
+        ],
+        "roughness": 0.6058277444713536,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.15482889152624438,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 3.4,
+        "lift": 4.8,
+        "above_goal": 7.2,
+        "descend": 7.4,
+        "resting_in_goal": 8.6,
+        "open_after_lift": 9.2,
+        "released_in_goal": 9.2,
+        "settled_success": 9.799999999999999
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-sphere-1804001-c936daa5/episode.json"
+    },
+    {
+      "seed": 1804002,
+      "shape": "sphere",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.11985752731561661,
+        0.06053273752331734,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.09725605126398815,
+        0.14094116291993383,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 6.6
+      },
+      "failure_stage": "did_not_lift",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-sphere-1804002-df7c0886/episode.json"
+    },
+    {
+      "seed": 1804003,
+      "shape": "sphere",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.1457003951072693,
+        0.11132866144180298,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.039194977711750977,
+        0.16232458055594892,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 1.032214456827766,
+        "temperature_k": 4507.980104669108,
+        "table_color": [
+          0.4097979155851311,
+          0.3710981405681868,
+          0.45109076361254596
+        ],
+        "roughness": 0.4663717945947019,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.1955626653467628,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 2.0,
+        "lift": 3.4,
+        "above_goal": 5.4,
+        "descend": 6.2,
+        "open_after_lift": 10.8
+      },
+      "failure_stage": "did_not_open_in_goal",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-sphere-1804003-e50a2e44/episode.json"
+    },
+    {
+      "seed": 1804004,
+      "shape": "sphere",
+      "success": false,
+      "reason": "time_limit",
+      "start_m": [
+        0.14627417922019958,
+        0.1332891285419464,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.07877174573454018,
+        0.14774000435096693,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "nominal",
+        "light_multiplier": 1.0,
+        "temperature_k": 5200.0,
+        "table_color": [
+          0.42,
+          0.4,
+          0.36
+        ],
+        "roughness": 0.65,
+        "clutter_positions_m": []
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 3.8,
+        "above_goal": 4.6,
+        "descend": 5.2,
+        "resting_in_goal": 6.4
+      },
+      "failure_stage": "did_not_open_in_goal",
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-sphere-1804004-3d68a3ee/episode.json"
+    },
+    {
+      "seed": 1804005,
+      "shape": "sphere",
+      "success": true,
+      "reason": "placed_and_stable",
+      "start_m": [
+        0.13082996010780334,
+        -0.13088183104991913,
+        0.010999999940395355
+      ],
+      "goal_m": [
+        0.042175293849016526,
+        -0.19257402749524485,
+        0.010999999940395355
+      ],
+      "start_object_quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "appearance": {
+        "profile": "everyday",
+        "light_multiplier": 0.8817069823503554,
+        "temperature_k": 5286.202093118781,
+        "table_color": [
+          0.43791545099692886,
+          0.34724014884634263,
+          0.3282731888728739
+        ],
+        "roughness": 0.4442228323167127,
+        "clutter_positions_m": [
+          [
+            -0.05,
+            0.1897947025283676,
+            0.017
+          ],
+          [
+            0.0,
+            0.21860764959736342,
+            0.017
+          ]
+        ]
+      },
+      "stages": {
+        "close": 2.4,
+        "lift": 4.0,
+        "above_goal": 5.0,
+        "descend": 6.2,
+        "resting_in_goal": 7.4,
+        "open_after_lift": 8.2,
+        "released_in_goal": 8.2,
+        "settled_success": 9.799999999999999
+      },
+      "failure_stage": null,
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-physx-table/episodes/validation-sphere-1804005-7628837e/episode.json"
+    }
+  ]
+}

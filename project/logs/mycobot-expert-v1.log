@@ -1,0 +1,133 @@
+BEGIN box train 1110 2BEGIN
+ cylinder train 2110 2
+COLLECTION_OK box train 2
+BEGIN cube train 103 1
+COLLECTION_OK cylinder train 2
+BEGIN box validation 1001000 1
+COLLECTION_OK cube train 1
+BEGIN cylinder validation 1002000 1
+COLLECTION_OK box validation 1
+BEGIN box test 2001000 1
+COLLECTION_OK cylinder validation 1
+BEGIN cylinder test 2002000 1
+COLLECTION_OK box test 1
+COLLECTION_OK cylinder test 1
+ALL_SHAPES_VERIFIED {('cube', 'test'): 1, ('cube', 'train'): 3, ('cube', 'validation'): 1, ('box', 'train'): 3, ('cylinder', 'train'): 3, ('box', 'validation'): 1, ('cylinder', 'validation'): 1, ('box', 'test'): 1, ('cylinder', 'test'): 1} attempts 15
+Downloading and preparing dataset Unknown size (download: Unknown size, generated: Unknown size, total: Unknown size) to /root/autodl-tmp/vla-project/data/mycobot-expert-v1/rlds/mycobot_pick_place/1.0.0...
+Generating splits...:   0%|          | 0/3 [00:00<?, ? splits/s]
+Generating train examples...: 0 examples [00:00, ? examples/s][A
+                                                              [A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-expert-v1/rlds/mycobot_pick_place/incomplete.237C4D_1.0.0/mycobot_pick_place-train.tfrecord*...:   0%|          | 0/9 [00:00<?, ? examples/s][A
+                                                                                                                                                                                                 [A
+Generating validation examples...: 0 examples [00:00, ? examples/s][A
+                                                                   [A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-expert-v1/rlds/mycobot_pick_place/incomplete.237C4D_1.0.0/mycobot_pick_place-validation.tfrecord*...:   0%|          | 0/3 [00:00<?, ? examples/s][A
+                                                                                                                                                                                                      [AGenerating splits...:  67%|██████▋   | 2/3 [00:00<00:00, 18.55 splits/s]
+Generating test examples...: 0 examples [00:00, ? examples/s][A
+                                                             [A
+Shuffling /root/autodl-tmp/vla-project/data/mycobot-expert-v1/rlds/mycobot_pick_place/incomplete.237C4D_1.0.0/mycobot_pick_place-test.tfrecord*...:   0%|          | 0/3 [00:00<?, ? examples/s][A
+                                                                                                                                                                                                [A                                                                        Dataset mycobot_pick_place downloaded and prepared to /root/autodl-tmp/vla-project/data/mycobot-expert-v1/rlds/mycobot_pick_place/1.0.0. Subsequent calls will reuse this data.
+{
+  "tfds_dir": "/root/autodl-tmp/vla-project/data/mycobot-expert-v1/rlds/mycobot_pick_place/1.0.0",
+  "counts": {
+    "train": 9,
+    "validation": 3,
+    "test": 3
+  },
+  "camera": {
+    "version": "workbench-front-high-v1",
+    "prim": "/World/ObservationCamera",
+    "resolution_wh": [
+      640,
+      480
+    ],
+    "usd_camera_to_world": [
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        -0.7384854939281261,
+        0.0,
+        0.6742693640213325,
+        0.0
+      ],
+      [
+        0.6742693640213324,
+        0.0,
+        0.738485493928126,
+        0.0
+      ],
+      [
+        0.4700000000000001,
+        0.0,
+        0.42000000000000004,
+        1.0
+      ]
+    ],
+    "focal_length": 24.0,
+    "horizontal_aperture": 24.0,
+    "vertical_aperture": 18.0
+  },
+  "action_convention": {
+    "frame": "robot_base",
+    "translation": "delta metres",
+    "rotation": "extrinsic xyz delta radians, left-compose in robot base",
+    "gripper": "absolute target: 0 closed, 1 open",
+    "recording": "observation before command; last observation has no action"
+  },
+  "dataset_id": "mycobot_pick_place",
+  "action_statistics": {
+    "q01": [
+      -0.009273352978958605,
+      -0.01678959497295073,
+      -0.017513709702881367,
+      -0.03293942857283562,
+      -0.09964495427776986,
+      -0.0007415607132473883,
+      0.0
+    ],
+    "q99": [
+      0.01815338920746409,
+      0.019992104611664015,
+      0.01740922239789066,
+      0.031025423979994318,
+      0.05992701768986851,
+      0.04052430491957556,
+      1.0
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "constant_mask": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "constant_values": [
+      -0.0009981629175450923,
+      -0.016559807046814295,
+      -0.011170338462299312,
+      0.003977666701240274,
+      -0.00830051513504726,
+      -0.0003070105224187549,
+      1.0
+    ],
+    "training_actions": 327
+  }
+}
+W1109 14:25:29.512000 23877 site-packages/torch/utils/cpp_extension.py:118] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+OPENVLA_CPU_INPUT_OK (6, 224, 224) 35
+EXPERT_V1_RLDS_AND_INPUT_OK /root/autodl-tmp/vla-project/data/mycobot-expert-v1

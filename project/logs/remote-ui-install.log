@@ -1,0 +1,467 @@
+DESKTOP_PACKAGES_VERIFIED
+Get:1 https://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+Get:2 https://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:3 https://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:4 https://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+Get:5 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4469 kB]
+Get:6 https://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1328 kB]
+Get:7 https://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+Get:8 https://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1631 kB]
+Get:9 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4825 kB]
+Fetched 32.0 MB in 45s (707 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  dbus-x11 libfontenc1 libgbm1 libice6 libid3tag0 libimlib2 libnotify4
+  libobrender32v5 libobt2v5 libpangoxft-1.0-0 libpython3-stdlib libpython3.10
+  libpython3.10-minimal libpython3.10-stdlib libsecret-1-0 libsecret-common
+  libsm6 libstartup-notification0 libwayland-server0 libxaw7 libxcb-shape0
+  libxcb-util1 libxfont2 libxkbfile1 libxmu6 libxmuu1 libxt6 libxtst6 libxv1
+  libxxf86dga1 python3 python3-minimal python3.10 python3.10-minimal
+  x11-xkb-utils xbitmaps xdg-utils
+Suggested packages:
+  gnome-shell | notification-daemon fonts-dejavu libxml2-dev tint2
+  openbox-gnome-session openbox-kde-session python3-doc python3-tk
+  python3-venv python3.10-venv python3.10-doc binfmt-support mesa-utils
+  xfonts-cyrillic
+Recommended packages:
+  libappindicator3-1 obconf | obconf-qt scrot libfile-mimeinfo-perl
+  libnet-dbus-perl libx11-protocol-perl x11-xserver-utils
+The following NEW packages will be installed:
+  dbus-x11 isaacsim-webrtc-streaming-client libfontenc1 libgbm1 libice6
+  libid3tag0 libimlib2 libnotify4 libobrender32v5 libobt2v5 libpangoxft-1.0-0
+  libpython3-stdlib libsecret-1-0 libsecret-common libsm6
+  libstartup-notification0 libwayland-server0 libxaw7 libxcb-shape0
+  libxcb-util1 libxfont2 libxkbfile1 libxmu6 libxmuu1 libxt6 libxtst6 libxv1
+  libxxf86dga1 openbox python3 python3-minimal python3.10 python3.10-minimal
+  turbovnc x11-utils x11-xkb-utils xauth xbitmaps xdg-utils xterm
+The following packages will be upgraded:
+  libpython3.10 libpython3.10-minimal libpython3.10-stdlib
+3 upgraded, 40 newly installed, 0 to remove and 182 not upgraded.
+Inst libpython3.10 [3.10.12-1~22.04.9] (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) []
+Inst libpython3.10-stdlib [3.10.12-1~22.04.9] (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) []
+Inst libpython3.10-minimal [3.10.12-1~22.04.9] (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst python3.10-minimal (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpython3.10-minimal (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf python3.10-minimal (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst python3-minimal (3.10.6-1~22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Inst python3.10 (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libpython3-stdlib (3.10.6-1~22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Conf python3-minimal (3.10.6-1~22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Inst python3 (3.10.6-1~22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Inst libxmuu1 (2:1.1.3-3 Ubuntu:22.04/jammy [amd64])
+Inst xauth (1:1.1-1build2 Ubuntu:22.04/jammy [amd64])
+Inst dbus-x11 (1.12.20-2ubuntu4.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libnotify4 (0.7.9-3ubuntu5.22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Inst libxtst6 (2:1.2.3-1ubuntu0.22.04.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst xdg-utils (1.1.3-4.1ubuntu3~22.04.1 Ubuntu:22.04/jammy-updates [all])
+Inst libsecret-common (0.20.5-2 Ubuntu:22.04/jammy [all])
+Inst libsecret-1-0 (0.20.5-2 Ubuntu:22.04/jammy [amd64])
+Inst isaacsim-webrtc-streaming-client (2.0.0-429 local-deb [amd64])
+Inst libfontenc1 (1:1.1.4-1build3 Ubuntu:22.04/jammy [amd64])
+Inst libwayland-server0 (1.20.0-1ubuntu0.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libgbm1 (23.2.1-1ubuntu3.1~22.04.4 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libice6 (2:1.0.10-1build2 Ubuntu:22.04/jammy [amd64])
+Inst libid3tag0 (0.15.1b-14 Ubuntu:22.04/jammy [amd64])
+Inst libimlib2 (1.7.4-1build1 Ubuntu:22.04/jammy [amd64])
+Inst libobt2v5 (3.6.1-10 Ubuntu:22.04/jammy [amd64])
+Inst libpangoxft-1.0-0 (1.50.6+ds-2ubuntu1 Ubuntu:22.04/jammy-updates [amd64])
+Inst libobrender32v5 (3.6.1-10 Ubuntu:22.04/jammy [amd64])
+Inst libsm6 (2:1.2.3-1build2 Ubuntu:22.04/jammy [amd64])
+Inst libxcb-util1 (0.4.0-1build2 Ubuntu:22.04/jammy [amd64])
+Inst libstartup-notification0 (0.12-6build2 Ubuntu:22.04/jammy [amd64])
+Inst libxt6 (1:1.2.1-1 Ubuntu:22.04/jammy [amd64])
+Inst libxmu6 (2:1.1.3-3 Ubuntu:22.04/jammy [amd64])
+Inst libxaw7 (2:1.0.14-1 Ubuntu:22.04/jammy [amd64])
+Inst libxcb-shape0 (1.14-3ubuntu3 Ubuntu:22.04/jammy [amd64])
+Inst libxfont2 (1:2.0.5-1ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libxkbfile1 (1:1.1.0-1build3 Ubuntu:22.04/jammy [amd64])
+Inst libxv1 (2:1.0.11-1build2 Ubuntu:22.04/jammy [amd64])
+Inst libxxf86dga1 (2:1.1.5-0ubuntu3 Ubuntu:22.04/jammy [amd64])
+Inst openbox (3.6.1-10 Ubuntu:22.04/jammy [amd64])
+Inst x11-xkb-utils (7.7+5build4 Ubuntu:22.04/jammy [amd64])
+Inst turbovnc (3.3.1-20260820 local-deb [amd64])
+Inst x11-utils (7.7+5build2 Ubuntu:22.04/jammy [amd64])
+Inst xbitmaps (1.1.1-2.1ubuntu1 Ubuntu:22.04/jammy [all])
+Inst xterm (372-1ubuntu1 Ubuntu:22.04/jammy [amd64])
+Conf libpython3.10 (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpython3.10-stdlib (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf python3.10 (3.10.12-1~22.04.18 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpython3-stdlib (3.10.6-1~22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Conf python3 (3.10.6-1~22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Conf libxmuu1 (2:1.1.3-3 Ubuntu:22.04/jammy [amd64])
+Conf xauth (1:1.1-1build2 Ubuntu:22.04/jammy [amd64])
+Conf dbus-x11 (1.12.20-2ubuntu4.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libnotify4 (0.7.9-3ubuntu5.22.04.1 Ubuntu:22.04/jammy-updates [amd64])
+Conf libxtst6 (2:1.2.3-1ubuntu0.22.04.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf xdg-utils (1.1.3-4.1ubuntu3~22.04.1 Ubuntu:22.04/jammy-updates [all])
+Conf libsecret-common (0.20.5-2 Ubuntu:22.04/jammy [all])
+Conf libsecret-1-0 (0.20.5-2 Ubuntu:22.04/jammy [amd64])
+Conf isaacsim-webrtc-streaming-client (2.0.0-429 local-deb [amd64])
+Conf libfontenc1 (1:1.1.4-1build3 Ubuntu:22.04/jammy [amd64])
+Conf libwayland-server0 (1.20.0-1ubuntu0.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libgbm1 (23.2.1-1ubuntu3.1~22.04.4 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libice6 (2:1.0.10-1build2 Ubuntu:22.04/jammy [amd64])
+Conf libid3tag0 (0.15.1b-14 Ubuntu:22.04/jammy [amd64])
+Conf libimlib2 (1.7.4-1build1 Ubuntu:22.04/jammy [amd64])
+Conf libobt2v5 (3.6.1-10 Ubuntu:22.04/jammy [amd64])
+Conf libpangoxft-1.0-0 (1.50.6+ds-2ubuntu1 Ubuntu:22.04/jammy-updates [amd64])
+Conf libobrender32v5 (3.6.1-10 Ubuntu:22.04/jammy [amd64])
+Conf libsm6 (2:1.2.3-1build2 Ubuntu:22.04/jammy [amd64])
+Conf libxcb-util1 (0.4.0-1build2 Ubuntu:22.04/jammy [amd64])
+Conf libstartup-notification0 (0.12-6build2 Ubuntu:22.04/jammy [amd64])
+Conf libxt6 (1:1.2.1-1 Ubuntu:22.04/jammy [amd64])
+Conf libxmu6 (2:1.1.3-3 Ubuntu:22.04/jammy [amd64])
+Conf libxaw7 (2:1.0.14-1 Ubuntu:22.04/jammy [amd64])
+Conf libxcb-shape0 (1.14-3ubuntu3 Ubuntu:22.04/jammy [amd64])
+Conf libxfont2 (1:2.0.5-1ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libxkbfile1 (1:1.1.0-1build3 Ubuntu:22.04/jammy [amd64])
+Conf libxv1 (2:1.0.11-1build2 Ubuntu:22.04/jammy [amd64])
+Conf libxxf86dga1 (2:1.1.5-0ubuntu3 Ubuntu:22.04/jammy [amd64])
+Conf openbox (3.6.1-10 Ubuntu:22.04/jammy [amd64])
+Conf x11-xkb-utils (7.7+5build4 Ubuntu:22.04/jammy [amd64])
+Conf turbovnc (3.3.1-20260820 local-deb [amd64])
+Conf x11-utils (7.7+5build2 Ubuntu:22.04/jammy [amd64])
+Conf xbitmaps (1.1.1-2.1ubuntu1 Ubuntu:22.04/jammy [all])
+Conf xterm (372-1ubuntu1 Ubuntu:22.04/jammy [amd64])
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  dbus-x11 libfontenc1 libgbm1 libice6 libid3tag0 libimlib2 libnotify4
+  libobrender32v5 libobt2v5 libpangoxft-1.0-0 libpython3-stdlib libpython3.10
+  libpython3.10-minimal libpython3.10-stdlib libsecret-1-0 libsecret-common
+  libsm6 libstartup-notification0 libwayland-server0 libxaw7 libxcb-shape0
+  libxcb-util1 libxfont2 libxkbfile1 libxmu6 libxmuu1 libxt6 libxtst6 libxv1
+  libxxf86dga1 python3 python3-minimal python3.10 python3.10-minimal
+  x11-xkb-utils xbitmaps xdg-utils
+Suggested packages:
+  gnome-shell | notification-daemon fonts-dejavu libxml2-dev tint2
+  openbox-gnome-session openbox-kde-session python3-doc python3-tk
+  python3-venv python3.10-venv python3.10-doc binfmt-support mesa-utils
+  xfonts-cyrillic
+Recommended packages:
+  libappindicator3-1 obconf | obconf-qt scrot libfile-mimeinfo-perl
+  libnet-dbus-perl libx11-protocol-perl x11-xserver-utils
+The following NEW packages will be installed:
+  dbus-x11 isaacsim-webrtc-streaming-client libfontenc1 libgbm1 libice6
+  libid3tag0 libimlib2 libnotify4 libobrender32v5 libobt2v5 libpangoxft-1.0-0
+  libpython3-stdlib libsecret-1-0 libsecret-common libsm6
+  libstartup-notification0 libwayland-server0 libxaw7 libxcb-shape0
+  libxcb-util1 libxfont2 libxkbfile1 libxmu6 libxmuu1 libxt6 libxtst6 libxv1
+  libxxf86dga1 openbox python3 python3-minimal python3.10 python3.10-minimal
+  turbovnc x11-utils x11-xkb-utils xauth xbitmaps xdg-utils xterm
+The following packages will be upgraded:
+  libpython3.10 libpython3.10-minimal libpython3.10-stdlib
+3 upgraded, 40 newly installed, 0 to remove and 182 not upgraded.
+Need to get 10.4 MB/151 MB of archives.
+After this operation, 430 MB of additional disk space will be used.
+Get:1 /root/autodl-tmp/vla-project/materials/installers/isaacsim-webrtc-streaming-client-2.0.0-linux-x86_64.deb isaacsim-webrtc-streaming-client amd64 2.0.0-429 [97.2 MB]
+Get:2 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10 amd64 3.10.12-1~22.04.18 [1950 kB]
+Get:3 /root/autodl-tmp/vla-project/materials/installers/turbovnc_3.3.1_amd64.deb turbovnc amd64 3.3.1-20260820 [42.9 MB]
+Get:4 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10-stdlib amd64 3.10.12-1~22.04.18 [1850 kB]
+Get:5 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10-minimal amd64 3.10.12-1~22.04.18 [817 kB]
+Get:6 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3.10-minimal amd64 3.10.12-1~22.04.18 [2277 kB]
+Get:7 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-minimal amd64 3.10.6-1~22.04.1 [24.3 kB]
+Get:8 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3.10 amd64 3.10.12-1~22.04.18 [508 kB]
+Get:9 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3-stdlib amd64 3.10.6-1~22.04.1 [6812 B]
+Get:10 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3 amd64 3.10.6-1~22.04.1 [22.8 kB]
+Get:11 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxmuu1 amd64 2:1.1.3-3 [10.2 kB]
+Get:12 https://archive.ubuntu.com/ubuntu jammy/main amd64 xauth amd64 1:1.1-1build2 [27.5 kB]
+Get:13 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 dbus-x11 amd64 1.12.20-2ubuntu4.1 [23.0 kB]
+Get:14 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libnotify4 amd64 0.7.9-3ubuntu5.22.04.1 [20.3 kB]
+Get:15 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxtst6 amd64 2:1.2.3-1ubuntu0.22.04.1 [13.4 kB]
+Get:16 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 xdg-utils all 1.1.3-4.1ubuntu3~22.04.1 [61.9 kB]
+Get:17 https://archive.ubuntu.com/ubuntu jammy/main amd64 libsecret-common all 0.20.5-2 [4278 B]
+Get:18 https://archive.ubuntu.com/ubuntu jammy/main amd64 libsecret-1-0 amd64 0.20.5-2 [124 kB]
+Get:19 https://archive.ubuntu.com/ubuntu jammy/main amd64 libfontenc1 amd64 1:1.1.4-1build3 [14.7 kB]
+Get:20 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwayland-server0 amd64 1.20.0-1ubuntu0.1 [34.3 kB]
+Get:21 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgbm1 amd64 23.2.1-1ubuntu3.1~22.04.4 [33.7 kB]
+Get:22 https://archive.ubuntu.com/ubuntu jammy/main amd64 libice6 amd64 2:1.0.10-1build2 [42.6 kB]
+Get:23 https://archive.ubuntu.com/ubuntu jammy/universe amd64 libid3tag0 amd64 0.15.1b-14 [31.3 kB]
+Get:24 https://archive.ubuntu.com/ubuntu jammy/universe amd64 libimlib2 amd64 1.7.4-1build1 [195 kB]
+Get:25 https://archive.ubuntu.com/ubuntu jammy/universe amd64 libobt2v5 amd64 3.6.1-10 [35.5 kB]
+Get:26 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpangoxft-1.0-0 amd64 1.50.6+ds-2ubuntu1 [31.0 kB]
+Get:27 https://archive.ubuntu.com/ubuntu jammy/universe amd64 libobrender32v5 amd64 3.6.1-10 [42.4 kB]
+Get:28 https://archive.ubuntu.com/ubuntu jammy/main amd64 libsm6 amd64 2:1.2.3-1build2 [16.7 kB]
+Get:29 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-util1 amd64 0.4.0-1build2 [11.4 kB]
+Get:30 https://archive.ubuntu.com/ubuntu jammy/main amd64 libstartup-notification0 amd64 0.12-6build2 [19.5 kB]
+Get:31 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxt6 amd64 1:1.2.1-1 [177 kB]
+Get:32 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxmu6 amd64 2:1.1.3-3 [49.6 kB]
+Get:33 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxaw7 amd64 2:1.0.14-1 [191 kB]
+Get:34 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-shape0 amd64 1.14-3ubuntu3 [6158 B]
+Get:35 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxfont2 amd64 1:2.0.5-1ubuntu0.2 [95.6 kB]
+Get:36 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxkbfile1 amd64 1:1.1.0-1build3 [71.8 kB]
+Get:37 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxv1 amd64 2:1.0.11-1build2 [11.2 kB]
+Get:38 https://archive.ubuntu.com/ubuntu jammy/main amd64 libxxf86dga1 amd64 2:1.1.5-0ubuntu3 [12.6 kB]
+Get:39 https://archive.ubuntu.com/ubuntu jammy/universe amd64 openbox amd64 3.6.1-10 [311 kB]
+Get:40 https://archive.ubuntu.com/ubuntu jammy/main amd64 x11-xkb-utils amd64 7.7+5build4 [172 kB]
+Get:41 https://archive.ubuntu.com/ubuntu jammy/main amd64 x11-utils amd64 7.7+5build2 [206 kB]
+Get:42 https://archive.ubuntu.com/ubuntu jammy/main amd64 xbitmaps all 1.1.1-2.1ubuntu1 [23.4 kB]
+Get:43 https://archive.ubuntu.com/ubuntu jammy/universe amd64 xterm amd64 372-1ubuntu1 [857 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 10.4 MB in 60s (173 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48259 files and directories currently installed.)
+Preparing to unpack .../libpython3.10_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking libpython3.10:amd64 (3.10.12-1~22.04.18) over (3.10.12-1~22.04.9) ...
+Preparing to unpack .../libpython3.10-stdlib_3.10.12-1~22.04.18_amd64.deb ...
+find: ‘/usr/lib/python3’: No such file or directory
+Unpacking libpython3.10-stdlib:amd64 (3.10.12-1~22.04.18) over (3.10.12-1~22.04.9) ...
+Preparing to unpack .../libpython3.10-minimal_3.10.12-1~22.04.18_amd64.deb ...
+find: ‘/usr/lib/python3’: No such file or directory
+Unpacking libpython3.10-minimal:amd64 (3.10.12-1~22.04.18) over (3.10.12-1~22.04.9) ...
+Selecting previously unselected package python3.10-minimal.
+Preparing to unpack .../python3.10-minimal_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking python3.10-minimal (3.10.12-1~22.04.18) ...
+Setting up libpython3.10-minimal:amd64 (3.10.12-1~22.04.18) ...
+Setting up python3.10-minimal (3.10.12-1~22.04.18) ...
+Selecting previously unselected package python3-minimal.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48269 files and directories currently installed.)
+Preparing to unpack .../python3-minimal_3.10.6-1~22.04.1_amd64.deb ...
+Unpacking python3-minimal (3.10.6-1~22.04.1) ...
+Selecting previously unselected package python3.10.
+Preparing to unpack .../python3.10_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking python3.10 (3.10.12-1~22.04.18) ...
+Selecting previously unselected package libpython3-stdlib:amd64.
+Preparing to unpack .../libpython3-stdlib_3.10.6-1~22.04.1_amd64.deb ...
+Unpacking libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+Setting up python3-minimal (3.10.6-1~22.04.1) ...
+Selecting previously unselected package python3.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 48314 files and directories currently installed.)
+Preparing to unpack .../00-python3_3.10.6-1~22.04.1_amd64.deb ...
+Unpacking python3 (3.10.6-1~22.04.1) ...
+Selecting previously unselected package libxmuu1:amd64.
+Preparing to unpack .../01-libxmuu1_2%3a1.1.3-3_amd64.deb ...
+Unpacking libxmuu1:amd64 (2:1.1.3-3) ...
+Selecting previously unselected package xauth.
+Preparing to unpack .../02-xauth_1%3a1.1-1build2_amd64.deb ...
+Unpacking xauth (1:1.1-1build2) ...
+Selecting previously unselected package dbus-x11.
+Preparing to unpack .../03-dbus-x11_1.12.20-2ubuntu4.1_amd64.deb ...
+Unpacking dbus-x11 (1.12.20-2ubuntu4.1) ...
+Selecting previously unselected package libnotify4:amd64.
+Preparing to unpack .../04-libnotify4_0.7.9-3ubuntu5.22.04.1_amd64.deb ...
+Unpacking libnotify4:amd64 (0.7.9-3ubuntu5.22.04.1) ...
+Selecting previously unselected package libxtst6:amd64.
+Preparing to unpack .../05-libxtst6_2%3a1.2.3-1ubuntu0.22.04.1_amd64.deb ...
+Unpacking libxtst6:amd64 (2:1.2.3-1ubuntu0.22.04.1) ...
+Selecting previously unselected package xdg-utils.
+Preparing to unpack .../06-xdg-utils_1.1.3-4.1ubuntu3~22.04.1_all.deb ...
+Unpacking xdg-utils (1.1.3-4.1ubuntu3~22.04.1) ...
+Selecting previously unselected package libsecret-common.
+Preparing to unpack .../07-libsecret-common_0.20.5-2_all.deb ...
+Unpacking libsecret-common (0.20.5-2) ...
+Selecting previously unselected package libsecret-1-0:amd64.
+Preparing to unpack .../08-libsecret-1-0_0.20.5-2_amd64.deb ...
+Unpacking libsecret-1-0:amd64 (0.20.5-2) ...
+Selecting previously unselected package isaacsim-webrtc-streaming-client.
+Preparing to unpack .../09-isaacsim-webrtc-streaming-client-2.0.0-linux-x86_64.deb ...
+Unpacking isaacsim-webrtc-streaming-client (2.0.0-429) ...
+Selecting previously unselected package libfontenc1:amd64.
+Preparing to unpack .../10-libfontenc1_1%3a1.1.4-1build3_amd64.deb ...
+Unpacking libfontenc1:amd64 (1:1.1.4-1build3) ...
+Selecting previously unselected package libwayland-server0:amd64.
+Preparing to unpack .../11-libwayland-server0_1.20.0-1ubuntu0.1_amd64.deb ...
+Unpacking libwayland-server0:amd64 (1.20.0-1ubuntu0.1) ...
+Selecting previously unselected package libgbm1:amd64.
+Preparing to unpack .../12-libgbm1_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Unpacking libgbm1:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+Selecting previously unselected package libice6:amd64.
+Preparing to unpack .../13-libice6_2%3a1.0.10-1build2_amd64.deb ...
+Unpacking libice6:amd64 (2:1.0.10-1build2) ...
+Selecting previously unselected package libid3tag0:amd64.
+Preparing to unpack .../14-libid3tag0_0.15.1b-14_amd64.deb ...
+Unpacking libid3tag0:amd64 (0.15.1b-14) ...
+Selecting previously unselected package libimlib2:amd64.
+Preparing to unpack .../15-libimlib2_1.7.4-1build1_amd64.deb ...
+Unpacking libimlib2:amd64 (1.7.4-1build1) ...
+Selecting previously unselected package libobt2v5.
+Preparing to unpack .../16-libobt2v5_3.6.1-10_amd64.deb ...
+Unpacking libobt2v5 (3.6.1-10) ...
+Selecting previously unselected package libpangoxft-1.0-0:amd64.
+Preparing to unpack .../17-libpangoxft-1.0-0_1.50.6+ds-2ubuntu1_amd64.deb ...
+Unpacking libpangoxft-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Selecting previously unselected package libobrender32v5.
+Preparing to unpack .../18-libobrender32v5_3.6.1-10_amd64.deb ...
+Unpacking libobrender32v5 (3.6.1-10) ...
+Selecting previously unselected package libsm6:amd64.
+Preparing to unpack .../19-libsm6_2%3a1.2.3-1build2_amd64.deb ...
+Unpacking libsm6:amd64 (2:1.2.3-1build2) ...
+Selecting previously unselected package libxcb-util1:amd64.
+Preparing to unpack .../20-libxcb-util1_0.4.0-1build2_amd64.deb ...
+Unpacking libxcb-util1:amd64 (0.4.0-1build2) ...
+Selecting previously unselected package libstartup-notification0:amd64.
+Preparing to unpack .../21-libstartup-notification0_0.12-6build2_amd64.deb ...
+Unpacking libstartup-notification0:amd64 (0.12-6build2) ...
+Selecting previously unselected package libxt6:amd64.
+Preparing to unpack .../22-libxt6_1%3a1.2.1-1_amd64.deb ...
+Unpacking libxt6:amd64 (1:1.2.1-1) ...
+Selecting previously unselected package libxmu6:amd64.
+Preparing to unpack .../23-libxmu6_2%3a1.1.3-3_amd64.deb ...
+Unpacking libxmu6:amd64 (2:1.1.3-3) ...
+Selecting previously unselected package libxaw7:amd64.
+Preparing to unpack .../24-libxaw7_2%3a1.0.14-1_amd64.deb ...
+Unpacking libxaw7:amd64 (2:1.0.14-1) ...
+Selecting previously unselected package libxcb-shape0:amd64.
+Preparing to unpack .../25-libxcb-shape0_1.14-3ubuntu3_amd64.deb ...
+Unpacking libxcb-shape0:amd64 (1.14-3ubuntu3) ...
+Selecting previously unselected package libxfont2:amd64.
+Preparing to unpack .../26-libxfont2_1%3a2.0.5-1ubuntu0.2_amd64.deb ...
+Unpacking libxfont2:amd64 (1:2.0.5-1ubuntu0.2) ...
+Selecting previously unselected package libxkbfile1:amd64.
+Preparing to unpack .../27-libxkbfile1_1%3a1.1.0-1build3_amd64.deb ...
+Unpacking libxkbfile1:amd64 (1:1.1.0-1build3) ...
+Selecting previously unselected package libxv1:amd64.
+Preparing to unpack .../28-libxv1_2%3a1.0.11-1build2_amd64.deb ...
+Unpacking libxv1:amd64 (2:1.0.11-1build2) ...
+Selecting previously unselected package libxxf86dga1:amd64.
+Preparing to unpack .../29-libxxf86dga1_2%3a1.1.5-0ubuntu3_amd64.deb ...
+Unpacking libxxf86dga1:amd64 (2:1.1.5-0ubuntu3) ...
+Selecting previously unselected package openbox.
+Preparing to unpack .../30-openbox_3.6.1-10_amd64.deb ...
+Unpacking openbox (3.6.1-10) ...
+Selecting previously unselected package x11-xkb-utils.
+Preparing to unpack .../31-x11-xkb-utils_7.7+5build4_amd64.deb ...
+Unpacking x11-xkb-utils (7.7+5build4) ...
+Selecting previously unselected package turbovnc.
+Preparing to unpack .../32-turbovnc_3.3.1_amd64.deb ...
+Unpacking turbovnc (3.3.1-20260820) ...
+Selecting previously unselected package x11-utils.
+Preparing to unpack .../33-x11-utils_7.7+5build2_amd64.deb ...
+Unpacking x11-utils (7.7+5build2) ...
+Selecting previously unselected package xbitmaps.
+Preparing to unpack .../34-xbitmaps_1.1.1-2.1ubuntu1_all.deb ...
+Unpacking xbitmaps (1.1.1-2.1ubuntu1) ...
+Selecting previously unselected package xterm.
+Preparing to unpack .../35-xterm_372-1ubuntu1_amd64.deb ...
+Unpacking xterm (372-1ubuntu1) ...
+Setting up libwayland-server0:amd64 (1.20.0-1ubuntu0.1) ...
+Setting up libice6:amd64 (2:1.0.10-1build2) ...
+Setting up libpangoxft-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Setting up libgbm1:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+Setting up libxtst6:amd64 (2:1.2.3-1ubuntu0.22.04.1) ...
+Setting up libxcb-shape0:amd64 (1.14-3ubuntu3) ...
+Setting up libxxf86dga1:amd64 (2:1.1.5-0ubuntu3) ...
+Setting up libxcb-util1:amd64 (0.4.0-1build2) ...
+Setting up libpython3.10-stdlib:amd64 (3.10.12-1~22.04.18) ...
+Setting up libid3tag0:amd64 (0.15.1b-14) ...
+Setting up libfontenc1:amd64 (1:1.1.4-1build3) ...
+Setting up libnotify4:amd64 (0.7.9-3ubuntu5.22.04.1) ...
+Setting up libxv1:amd64 (2:1.0.11-1build2) ...
+Setting up libobt2v5 (3.6.1-10) ...
+Setting up libimlib2:amd64 (1.7.4-1build1) ...
+Setting up dbus-x11 (1.12.20-2ubuntu4.1) ...
+Setting up libxkbfile1:amd64 (1:1.1.0-1build3) ...
+Setting up libobrender32v5 (3.6.1-10) ...
+Setting up libsm6:amd64 (2:1.2.3-1build2) ...
+Setting up libxfont2:amd64 (1:2.0.5-1ubuntu0.2) ...
+Setting up xdg-utils (1.1.3-4.1ubuntu3~22.04.1) ...
+update-alternatives: using /usr/bin/xdg-open to provide /usr/bin/open (open) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/open.1.gz because associated file /usr/share/man/man1/xdg-open.1.gz (of link group open) doesn't exist
+Setting up libxmuu1:amd64 (2:1.1.3-3) ...
+Setting up xbitmaps (1.1.1-2.1ubuntu1) ...
+Setting up libsecret-common (0.20.5-2) ...
+Setting up libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+Setting up libstartup-notification0:amd64 (0.12-6build2) ...
+Setting up libpython3.10:amd64 (3.10.12-1~22.04.18) ...
+Setting up python3.10 (3.10.12-1~22.04.18) ...
+Setting up python3 (3.10.6-1~22.04.1) ...
+Setting up libsecret-1-0:amd64 (0.20.5-2) ...
+Setting up openbox (3.6.1-10) ...
+update-alternatives: using /usr/bin/openbox to provide /usr/bin/x-window-manager (x-window-manager) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/x-window-manager.1.gz because associated file /usr/share/man/man1/openbox.1.gz (of link group x-window-manager) doesn't exist
+update-alternatives: using /usr/bin/openbox-session to provide /usr/bin/x-session-manager (x-session-manager) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/x-session-manager.1.gz because associated file /usr/share/man/man1/openbox-session.1.gz (of link group x-session-manager) doesn't exist
+Setting up libxt6:amd64 (1:1.2.1-1) ...
+Setting up xauth (1:1.1-1build2) ...
+Setting up libxmu6:amd64 (2:1.1.3-3) ...
+Setting up libxaw7:amd64 (2:1.0.14-1) ...
+Setting up isaacsim-webrtc-streaming-client (2.0.0-429) ...
+update-alternatives: using /opt/Isaac Sim WebRTC Streaming Client/isaacsim-webrtc-streaming-client to provide /usr/bin/isaacsim-webrtc-streaming-client (isaacsim-webrtc-streaming-client) in auto mode
+unshare: unshare failed: Operation not permitted
+Setting up x11-utils (7.7+5build2) ...
+Setting up xterm (372-1ubuntu1) ...
+update-alternatives: using /usr/bin/xterm to provide /usr/bin/x-terminal-emulator (x-terminal-emulator) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/x-terminal-emulator.1.gz because associated file /usr/share/man/man1/xterm.1.gz (of link group x-terminal-emulator) doesn't exist
+update-alternatives: using /usr/bin/lxterm to provide /usr/bin/x-terminal-emulator (x-terminal-emulator) in auto mode
+update-alternatives: warning: skip creation of /usr/share/man/man1/x-terminal-emulator.1.gz because associated file /usr/share/man/man1/lxterm.1.gz (of link group x-terminal-emulator) doesn't exist
+Setting up x11-xkb-utils (7.7+5build4) ...
+Setting up turbovnc (3.3.1-20260820) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.8) ...
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLESv1_CM_nvidia.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLESv2_nvidia.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libcuda.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libcudadebugger.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvcuvid.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-allocator.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-cfg.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-egl-gbm.so.1.1.3 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-egl-wayland.so.1.1.20 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-eglcore.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-encode.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-fbc.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-glcore.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-glsi.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-glvkspirv.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-gpucomp.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-gtk2.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-gtk3.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ngx.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-nvvm.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-opencl.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-opticalflow.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-pkcs11.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-present.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-rtcore.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-sandboxutils.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-tileiras.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-tls.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-vksc-core.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-wayland-client.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvoptix.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libEGL_nvidia.so.0 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLESv1_CM_nvidia.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLESv2_nvidia.so.2 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLX_indirect.so.0 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.0 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libcuda.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libcuda.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libcudadebugger.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvcuvid.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvcuvid.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-allocator.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-allocator.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-cfg.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-cfg.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-encode.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-encode.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-fbc.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-fbc.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ml.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ml.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ngx.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-nvvm.so.4 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-nvvm.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-opencl.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-opticalflow.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-opticalflow.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-sandboxutils.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-sandboxutils.so is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-vksc-core.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvoptix.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-egl-wayland.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/libnvidia-egl-gbm.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/vdpau/libvdpau_nvidia.so.595.71.05 is empty, not checked.
+/sbin/ldconfig.real: File /usr/lib/x86_64-linux-gnu/vdpau/libvdpau_nvidia.so.1 is empty, not checked.
+Processing triggers for hicolor-icon-theme (0.17-2) ...
+DESKTOP_COMPONENTS_INSTALLED

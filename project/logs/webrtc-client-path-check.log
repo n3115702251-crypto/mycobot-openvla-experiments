@@ -1,0 +1,4 @@
+LaunchProcess: failed to execvp:
+/opt/Isaac
+[3512:1107/193135.153395:FATAL:content/browser/zygote_host/zygote_host_impl_linux.cc:207] Check failed: . : Invalid argument (22)
+Trace/breakpoint trap (core dumped)

@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "robot_urdf": "materials/source/mycobot_ros2/mycobot_description/urdf/mycobot_280_pi/mycobot_280_pi_adaptive_gripper.urdf",
+  "robot_usd": "assets/mycobot/mycobot-aligned.usda",
+  "scene": "assets/mycobot/tabletop-mycobot-front-high.usda",
+  "camera": {
+    "prim": "/World/ObservationCamera",
+    "resolution_wh": [
+      1280,
+      960
+    ],
+    "position_m": [
+      0.5,
+      0,
+      0.28
+    ],
+    "look_at_m": [
+      0.155,
+      0,
+      0.075
+    ],
+    "focal_mm": 24,
+    "confirmed": true,
+    "version": "workbench-front-yellow-180-v1",
+    "locked": {
+      "version": "workbench-front-yellow-180-v1",
+      "prim": "/World/ObservationCamera",
+      "resolution_wh": [
+        1280,
+        960
+      ],
+      "usd_camera_to_world": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.5108265911944526,
+          0.0,
+          0.8596837754248103,
+          0.0
+        ],
+        [
+          0.8596837754248103,
+          0.0,
+          0.5108265911944526,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.28,
+          1.0
+        ]
+      ],
+      "focal_length": 24.0,
+      "horizontal_aperture": 24.0,
+      "vertical_aperture": 18.0
+    }
+  },
+  "task": {
+    "shapes": [
+      "cube",
+      "box",
+      "cylinder"
+    ],
+    "target_half_width_m": 0.03,
+    "settle_seconds": 0.5,
+    "object_mass_kg": 0.018,
+    "physics_hz": 60,
+    "control_hz": 5,
+    "max_episode_seconds": 45,
+    "max_translation_m": 0.02,
+    "max_rotation_rad": 0.15,
+    "arm_speed_rad_s": 0.9,
+    "minimum_lift_m": 0.025,
+    "joint_drives": {
+      "arm": {
+        "stiffness": 5.0,
+        "damping": 0.17,
+        "max_torque_nm": 4.0
+      },
+      "gripper": {
+        "stiffness": 0.4,
+        "damping": 0.02,
+        "max_torque_nm": 0.35
+      }
+    }
+  },
+  "robot_calibration": {
+    "confirmed": true,
+    "tcp_offset_m": [
+      -0.0006,
+      0.076,
+      -0.008
+    ],
+    "tcp_down_rpy_rad": [
+      -1.5707963267948966,
+      0,
+      -1.5707963267948966
+    ],
+    "home_joints_rad": [
+      0.38809385858567164,
+      0.13442247946493022,
+      -1.619811029180964,
+      -0.09299772259548976,
+      0.003097068687634463,
+      0.3880784377113958
+    ],
+    "gripper_open_rad": 0.14,
+    "gripper_closed_rad": -0.48,
+    "reference": "Official DAE finger geometry and URDF IK. Passed 48 offline workspace checks. Confirm contact and mimic motion in Isaac Sim before production."
+  },
+  "appearance": {
+    "reference": "pending real workbench reference",
+    "profiles": {
+      "nominal": {
+        "light_multiplier": [
+          1,
+          1
+        ],
+        "temperature_k": [
+          5200,
+          5200
+        ],
+        "table_color": [
+          [
+            0.42,
+            0.4,
+            0.36
+          ],
+          [
+            0.42,
+            0.4,
+            0.36
+          ]
+        ],
+        "roughness": [
+          0.65,
+          0.65
+        ],
+        "clutter_count": [
+          0,
+          0
+        ]
+      },
+      "everyday": {
+        "light_multiplier": [
+          0.75,
+          1.25
+        ],
+        "temperature_k": [
+          4400,
+          6200
+        ],
+        "table_color": [
+          [
+            0.32,
+            0.3,
+            0.28
+          ],
+          [
+            0.54,
+            0.5,
+            0.46
+          ]
+        ],
+        "roughness": [
+          0.4,
+          0.8
+        ],
+        "clutter_count": [
+          0,
+          2
+        ]
+      }
+    }
+  },
+  "seed_ranges": {
+    "train": [
+      0,
+      999999
+    ],
+    "validation": [
+      1000000,
+      1999999
+    ],
+    "test": [
+      2000000,
+      2999999
+    ]
+  },
+  "note": "Engineering defaults for checkout. Confirm camera, robot calibration, and realistic visual ranges before production collection.",
+  "workspace": {
+    "inner_radius_m": 0.115,
+    "outer_radius_m": 0.24,
+    "rear_clearance_m": 0.034,
+    "line_width_m": 0.002,
+    "min_gap_m": 0.005,
+    "transfer_radius_m": 0.175
+  }
+}

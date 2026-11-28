@@ -1,0 +1,107 @@
+[
+  {
+    "seed": 1650000,
+    "shape": "box",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650000-58a2c345/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-box-1650000-b6f4b8fd/episode.json",
+    "new_frames": 49,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  },
+  {
+    "seed": 1650001,
+    "shape": "box",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650001-985fb9b9/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-box-1650001-d0663171/episode.json",
+    "new_frames": 48,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  },
+  {
+    "seed": 1650002,
+    "shape": "box",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650002-fcbe3de8/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-box-1650002-27f3328c/episode.json",
+    "new_frames": 40,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  },
+  {
+    "seed": 1640000,
+    "shape": "cube",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cube-1640000-d4f7a414/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-cube-1640000-dc54d75e/episode.json",
+    "new_frames": 46,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  },
+  {
+    "seed": 1640001,
+    "shape": "cube",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cube-1640001-84b742ab/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-cube-1640001-d6f0d6c0/episode.json",
+    "new_frames": 59,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  },
+  {
+    "seed": 1640002,
+    "shape": "cube",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cube-1640002-c38216f0/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-cube-1640002-27e13195/episode.json",
+    "new_frames": 38,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  },
+  {
+    "seed": 1660001,
+    "shape": "cylinder",
+    "old": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cylinder-1660001-4bb72f89/episode.json",
+    "new": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/episodes/validation-cylinder-1660001-654cabbd/episode.json",
+    "new_frames": 42,
+    "render_contract": {
+      "mode": "PathTracing",
+      "spp": 64,
+      "denoiser_requested": true,
+      "optix_blend_factor": 0.0,
+      "optix_temporal": false,
+      "subframes": 1
+    }
+  }
+]

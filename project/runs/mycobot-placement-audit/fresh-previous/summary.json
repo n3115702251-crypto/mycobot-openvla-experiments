@@ -1,0 +1,531 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+  "horizon_seconds": 16,
+  "floor_margin_m": 0.002,
+  "counts": {
+    "cube": {
+      "success": 2,
+      "completed": 3,
+      "planned": 3
+    },
+    "box": {
+      "success": 2,
+      "completed": 3,
+      "planned": 3
+    },
+    "cylinder": {
+      "success": 2,
+      "completed": 3,
+      "planned": 3
+    }
+  },
+  "results": [
+    {
+      "shape": "cube",
+      "seed": 2500100,
+      "appearance": "nominal",
+      "wall_seconds": 111.64,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/cube-2500100-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1837899386882782,
+        -0.04903830215334892,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.1460694742325144,
+        0.06959126860251427,
+        0.010999954305589199
+      ],
+      "max_lift_m": 0.04890815168619156,
+      "final_object_m": [
+        0.16038240492343903,
+        0.07383326441049576,
+        0.05990810692310333
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.6,
+        "close_command": 1.6,
+        "lift": 3.0,
+        "carry": 3.6,
+        "above_goal": 4.2
+      },
+      "terminal_state": {
+        "object_m": [
+          0.16038240492343903,
+          0.07383326441049576,
+          0.05990810692310333
+        ],
+        "gripper_rad": -0.4654712975025177,
+        "inside_goal": false,
+        "resting": false,
+        "gripper_open": false,
+        "last_open_command": false,
+        "stable_since_s": null
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-cube-2500100-df85efdd/episode.json"
+    },
+    {
+      "shape": "cube",
+      "seed": 2500101,
+      "appearance": "everyday",
+      "wall_seconds": 60.85,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/cube-2500101-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.14669567346572876,
+        -0.05099541321396828,
+        0.010999954305589199
+      ],
+      "goal_m": [
+        0.17874197778739093,
+        0.07168870980804626,
+        0.010999954305589199
+      ],
+      "max_lift_m": 0.04474527761340141,
+      "final_object_m": [
+        0.17552503943443298,
+        0.06835866719484329,
+        0.01100003719329834
+      ],
+      "actions": 36,
+      "sim_seconds": 7.199999999999999,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.6,
+        "close_command": 1.8,
+        "lift": 2.4,
+        "carry": 3.8,
+        "above_goal": 4.6,
+        "descend_command": 5.6,
+        "open_command": 6.4,
+        "resting_in_goal": 6.6,
+        "gripper_open": 6.6,
+        "success": 7.2
+      },
+      "terminal_state": {
+        "object_m": [
+          0.17552503943443298,
+          0.06835866719484329,
+          0.01100003719329834
+        ],
+        "gripper_rad": 0.1395714282989502,
+        "inside_goal": true,
+        "resting": true,
+        "gripper_open": true,
+        "last_open_command": true,
+        "stable_since_s": 6.6
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-cube-2500101-a59acc6f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "seed": 2500102,
+      "appearance": "everyday",
+      "wall_seconds": 62.81,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/cube-2500102-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.15177509188652039,
+        -0.06917601078748703,
+        0.01099995244294405
+      ],
+      "goal_m": [
+        0.16969863984472605,
+        0.06220523392587439,
+        0.01099995244294405
+      ],
+      "max_lift_m": 0.0520784892141819,
+      "final_object_m": [
+        0.16556164622306824,
+        0.06361664086580276,
+        0.010999946855008602
+      ],
+      "actions": 45,
+      "sim_seconds": 9.0,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.8,
+        "close_command": 1.8,
+        "lift": 3.2,
+        "carry": 4.2,
+        "above_goal": 5.0,
+        "descend_command": 7.4,
+        "open_command": 8.0,
+        "gripper_open": 8.2,
+        "resting_in_goal": 8.4,
+        "retreat_clearance": 8.6,
+        "success": 9.0
+      },
+      "terminal_state": {
+        "object_m": [
+          0.16556164622306824,
+          0.06361664086580276,
+          0.010999946855008602
+        ],
+        "gripper_rad": 0.13957571983337402,
+        "inside_goal": true,
+        "resting": true,
+        "gripper_open": true,
+        "last_open_command": true,
+        "stable_since_s": 8.4
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-cube-2500102-c01e3ba1/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 2500200,
+      "appearance": "nominal",
+      "wall_seconds": 63.47,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/box-2500200-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.15259768068790436,
+        -0.057296786457300186,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.15014155635780366,
+        0.05591259808294855,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.049138184636831284,
+      "final_object_m": [
+        0.15312325954437256,
+        0.04483412951231003,
+        0.008999951183795929
+      ],
+      "actions": 35,
+      "sim_seconds": 7.0,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.6,
+        "close_command": 2.0,
+        "lift": 3.4,
+        "carry": 4.4,
+        "above_goal": 5.0,
+        "descend_command": 5.0,
+        "open_command": 6.0,
+        "gripper_open": 6.2,
+        "resting_in_goal": 6.4,
+        "retreat_clearance": 6.6,
+        "success": 7.0
+      },
+      "terminal_state": {
+        "object_m": [
+          0.15312325954437256,
+          0.04483412951231003,
+          0.008999951183795929
+        ],
+        "gripper_rad": 0.13956597447395325,
+        "inside_goal": true,
+        "resting": true,
+        "gripper_open": true,
+        "last_open_command": true,
+        "stable_since_s": 6.4
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-box-2500200-e909b3aa/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 2500201,
+      "appearance": "everyday",
+      "wall_seconds": 99.86,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/box-2500201-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.18102528154850006,
+        -0.06717364490032196,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.17268937739392615,
+        0.0520833538332276,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.0013842163607478142,
+      "final_object_m": [
+        0.18500670790672302,
+        -0.07320445030927658,
+        0.010342532768845558
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.8,
+        "close_command": 1.6
+      },
+      "terminal_state": {
+        "object_m": [
+          0.18500670790672302,
+          -0.07320445030927658,
+          0.010342532768845558
+        ],
+        "gripper_rad": -0.4767139256000519,
+        "inside_goal": false,
+        "resting": true,
+        "gripper_open": false,
+        "last_open_command": false,
+        "stable_since_s": null
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-box-2500201-43bdbd6a/episode.json"
+    },
+    {
+      "shape": "box",
+      "seed": 2500202,
+      "appearance": "everyday",
+      "wall_seconds": 58.75,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/box-2500202-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.1675817370414734,
+        -0.06369681656360626,
+        0.008999952115118504
+      ],
+      "goal_m": [
+        0.18128140836712797,
+        0.05001659419674117,
+        0.008999952115118504
+      ],
+      "max_lift_m": 0.04644869267940521,
+      "final_object_m": [
+        0.18084082007408142,
+        0.05064176768064499,
+        0.008999952115118504
+      ],
+      "actions": 37,
+      "sim_seconds": 7.4,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.8,
+        "close_command": 1.8,
+        "lift": 3.2,
+        "carry": 4.2,
+        "above_goal": 4.8,
+        "descend_command": 5.6,
+        "open_command": 6.4,
+        "gripper_open": 6.6,
+        "resting_in_goal": 6.8,
+        "retreat_clearance": 7.4,
+        "success": 7.4
+      },
+      "terminal_state": {
+        "object_m": [
+          0.18084082007408142,
+          0.05064176768064499,
+          0.008999952115118504
+        ],
+        "gripper_rad": 0.1395818442106247,
+        "inside_goal": true,
+        "resting": true,
+        "gripper_open": true,
+        "last_open_command": true,
+        "stable_since_s": 6.800000000000001
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-box-2500202-c386f7ea/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2500300,
+      "appearance": "nominal",
+      "wall_seconds": 112.99,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/cylinder-2500300-nominal.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": false,
+      "reason": "time_limit",
+      "policy_ik_error": null,
+      "start_m": [
+        0.17283426225185394,
+        -0.05543065443634987,
+        0.012000015936791897
+      ],
+      "goal_m": [
+        0.15302006955382327,
+        0.04959850873547607,
+        0.012000015936791897
+      ],
+      "max_lift_m": 0.04805748909711838,
+      "final_object_m": [
+        0.15346112847328186,
+        0.05532340332865715,
+        0.06005750596523285
+      ],
+      "actions": 80,
+      "sim_seconds": 16.0,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.6,
+        "close_command": 1.8,
+        "lift": 3.2,
+        "carry": 4.0,
+        "above_goal": 4.6
+      },
+      "terminal_state": {
+        "object_m": [
+          0.15346112847328186,
+          0.05532340332865715,
+          0.06005750596523285
+        ],
+        "gripper_rad": -0.47110798954963684,
+        "inside_goal": true,
+        "resting": false,
+        "gripper_open": false,
+        "last_open_command": false,
+        "stable_since_s": null
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-cylinder-2500300-e42e48a2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2500301,
+      "appearance": "everyday",
+      "wall_seconds": 97.56,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/cylinder-2500301-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.18516606092453003,
+        -0.06902237981557846,
+        0.011999993585050106
+      ],
+      "goal_m": [
+        0.15586595700145647,
+        0.05986167892200363,
+        0.011999993585050106
+      ],
+      "max_lift_m": 0.04357852414250374,
+      "final_object_m": [
+        0.15597283840179443,
+        0.05210781469941139,
+        0.01200002059340477
+      ],
+      "actions": 74,
+      "sim_seconds": 14.799999999999999,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.8,
+        "close_command": 1.6,
+        "lift": 2.4,
+        "carry": 3.0,
+        "above_goal": 3.8,
+        "descend_command": 13.2,
+        "open_command": 14.0,
+        "resting_in_goal": 14.2,
+        "gripper_open": 14.2,
+        "success": 14.8
+      },
+      "terminal_state": {
+        "object_m": [
+          0.15597283840179443,
+          0.05210781469941139,
+          0.01200002059340477
+        ],
+        "gripper_rad": 0.13957473635673523,
+        "inside_goal": true,
+        "resting": true,
+        "gripper_open": true,
+        "last_open_command": true,
+        "stable_since_s": 14.2
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-cylinder-2500301-1ea0487e/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2500302,
+      "appearance": "everyday",
+      "wall_seconds": 61.9,
+      "log": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/logs/cylinder-2500302-everyday.log",
+      "returncode": 0,
+      "status": "complete",
+      "success": true,
+      "reason": "placed_and_stable",
+      "policy_ik_error": null,
+      "start_m": [
+        0.17149893939495087,
+        -0.06442511081695557,
+        0.011999997310340405
+      ],
+      "goal_m": [
+        0.1496494603183417,
+        0.04805627622393861,
+        0.011999997310340405
+      ],
+      "max_lift_m": 0.04708782583475113,
+      "final_object_m": [
+        0.15490634739398956,
+        0.04876246303319931,
+        0.012000002898275852
+      ],
+      "actions": 62,
+      "sim_seconds": 12.4,
+      "workspace_stop": null,
+      "projected_steps": 0,
+      "stages": {
+        "approach": 0.8,
+        "close_command": 1.6,
+        "lift": 3.0,
+        "carry": 3.6,
+        "above_goal": 4.2,
+        "descend_command": 10.4,
+        "open_command": 11.4,
+        "gripper_open": 11.6,
+        "resting_in_goal": 11.8,
+        "success": 12.4
+      },
+      "terminal_state": {
+        "object_m": [
+          0.15490634739398956,
+          0.04876246303319931,
+          0.012000002898275852
+        ],
+        "gripper_rad": 0.13957564532756805,
+        "inside_goal": true,
+        "resting": true,
+        "gripper_open": true,
+        "last_open_command": true,
+        "stable_since_s": 11.799999999999999
+      },
+      "episode": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/fresh-previous/episodes/test-cylinder-2500302-6468634e/episode.json"
+    }
+  ]
+}

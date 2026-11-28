@@ -1,0 +1,853 @@
+[
+  {
+    "episode": "train-cube-640000-d28bc5f3",
+    "shape": "cube",
+    "seed": 640000,
+    "split": "train",
+    "start_m": [
+      0.021713638678193092,
+      -0.128730908036232,
+      0.010999995283782482
+    ],
+    "goal_m": [
+      0.14562876790094523,
+      -0.10299762502724663,
+      0.010999995283782482
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640001-c9e1fb1b",
+    "shape": "cube",
+    "seed": 640001,
+    "split": "train",
+    "start_m": [
+      0.032422322779893875,
+      0.1340610235929489,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.12869132977196365,
+      0.12466664809777031,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640020-75045dd5",
+    "shape": "cube",
+    "seed": 640020,
+    "split": "train",
+    "start_m": [
+      0.13152438402175903,
+      0.0017741457559168339,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.18778387015834358,
+      -0.002907505930295956,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640026-c88972e9",
+    "shape": "cube",
+    "seed": 640026,
+    "split": "train",
+    "start_m": [
+      0.17938517034053802,
+      -0.032320134341716766,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.003820044769779745,
+      -0.15694565667387372,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 5,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640035-e40c951a",
+    "shape": "cube",
+    "seed": 640035,
+    "split": "train",
+    "start_m": [
+      0.20387642085552216,
+      0.018147554248571396,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.04232104988436935,
+      -0.1587159215401645,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 5,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640037-1fa3ef85",
+    "shape": "cube",
+    "seed": 640037,
+    "split": "train",
+    "start_m": [
+      0.09302497655153275,
+      0.20193758606910706,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.035956286350440916,
+      -0.1593070077040958,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640040-4cd52035",
+    "shape": "cube",
+    "seed": 640040,
+    "split": "train",
+    "start_m": [
+      0.05124025419354439,
+      0.12391097843647003,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.13044944770028755,
+      0.10155952380753011,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640049-2d77e1da",
+    "shape": "cube",
+    "seed": 640049,
+    "split": "train",
+    "start_m": [
+      0.044667378067970276,
+      0.21726293861865997,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.17969571282053523,
+      0.007522646406481398,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640057-4bec0e9b",
+    "shape": "cube",
+    "seed": 640057,
+    "split": "train",
+    "start_m": [
+      0.12272720038890839,
+      0.04936550185084343,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.1658195712351533,
+      -0.08273467427034922,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640058-b2316553",
+    "shape": "cube",
+    "seed": 640058,
+    "split": "train",
+    "start_m": [
+      0.006329196039587259,
+      0.22471126914024353,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.08273298696534712,
+      -0.16022353158472893,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640062-166847db",
+    "shape": "cube",
+    "seed": 640062,
+    "split": "train",
+    "start_m": [
+      0.06894046813249588,
+      -0.16306838393211365,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.1714240165935495,
+      0.029152168424158742,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640068-53c85454",
+    "shape": "cube",
+    "seed": 640068,
+    "split": "train",
+    "start_m": [
+      0.11718712002038956,
+      0.06554622948169708,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.14999360461299543,
+      -0.055685002343900974,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640069-a2fac1bb",
+    "shape": "cube",
+    "seed": 640069,
+    "split": "train",
+    "start_m": [
+      0.11402811855077744,
+      0.0743018090724945,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.13754708531967527,
+      -0.08134710947110538,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640071-b4fe72f4",
+    "shape": "cube",
+    "seed": 640071,
+    "split": "train",
+    "start_m": [
+      0.10935073345899582,
+      0.08288512378931046,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.19426651459043404,
+      -0.016560403233447957,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640072-39a1bd15",
+    "shape": "cube",
+    "seed": 640072,
+    "split": "train",
+    "start_m": [
+      0.05458959564566612,
+      0.1300630122423172,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.19758161364968235,
+      0.018517713528936358,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640091-a6c85db6",
+    "shape": "cube",
+    "seed": 640091,
+    "split": "train",
+    "start_m": [
+      0.024553697556257248,
+      0.1310170441865921,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.08457447970138418,
+      0.15065366834165492,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640099-3da24a21",
+    "shape": "cube",
+    "seed": 640099,
+    "split": "train",
+    "start_m": [
+      0.02975468523800373,
+      0.1324075162410736,
+      0.010999995283782482
+    ],
+    "goal_m": [
+      0.18195908000096955,
+      -0.060513046807495,
+      0.010999995283782482
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640108-513c724a",
+    "shape": "cube",
+    "seed": 640108,
+    "split": "train",
+    "start_m": [
+      0.05662727355957031,
+      0.20973628759384155,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.19061943199902234,
+      -0.007771486694950314,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640110-6c52e354",
+    "shape": "cube",
+    "seed": 640110,
+    "split": "train",
+    "start_m": [
+      0.023710649460554123,
+      -0.12979397177696228,
+      0.010999995283782482
+    ],
+    "goal_m": [
+      0.14601995531653122,
+      -0.11712518881224242,
+      0.010999995283782482
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640112-9aa0c2c0",
+    "shape": "cube",
+    "seed": 640112,
+    "split": "train",
+    "start_m": [
+      0.014172609895467758,
+      -0.18715475499629974,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.15330781185884929,
+      -0.03874134762049905,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640121-002b4daf",
+    "shape": "cube",
+    "seed": 640121,
+    "split": "train",
+    "start_m": [
+      0.016059542074799538,
+      0.13215647637844086,
+      0.010999995283782482
+    ],
+    "goal_m": [
+      0.08034224652206562,
+      0.17335061180655545,
+      0.010999995283782482
+    ],
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640126-e618de09",
+    "shape": "cube",
+    "seed": 640126,
+    "split": "train",
+    "start_m": [
+      0.13128124177455902,
+      0.17500053346157074,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.009803546268106535,
+      0.149554876788817,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640128-87322c2f",
+    "shape": "cube",
+    "seed": 640128,
+    "split": "train",
+    "start_m": [
+      0.17505857348442078,
+      0.026157423853874207,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.023203139424392002,
+      -0.1558834804470438,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 5,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640132-eba5b15d",
+    "shape": "cube",
+    "seed": 640132,
+    "split": "train",
+    "start_m": [
+      0.004069631453603506,
+      -0.1301579624414444,
+      0.010999995283782482
+    ],
+    "goal_m": [
+      0.1043947084572318,
+      -0.13961463884800285,
+      0.010999995283782482
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640136-2df52ae4",
+    "shape": "cube",
+    "seed": 640136,
+    "split": "train",
+    "start_m": [
+      0.10405782610177994,
+      0.08600491285324097,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.05245962462241831,
+      0.16922180258075067,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 3,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640138-d04b6a9d",
+    "shape": "cube",
+    "seed": 640138,
+    "split": "train",
+    "start_m": [
+      0.19822074472904205,
+      -0.10331915318965912,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.12747384732191971,
+      -0.10452804111230261,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640139-4e6ada88",
+    "shape": "cube",
+    "seed": 640139,
+    "split": "train",
+    "start_m": [
+      0.16130834817886353,
+      0.14622561633586884,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.05295262485748458,
+      0.16783822432878168,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640149-955c8b8c",
+    "shape": "cube",
+    "seed": 640149,
+    "split": "train",
+    "start_m": [
+      0.10701797157526016,
+      0.1899852603673935,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.013222738798998206,
+      0.20178132625291775,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640158-4ffc7dde",
+    "shape": "cube",
+    "seed": 640158,
+    "split": "train",
+    "start_m": [
+      0.10032151639461517,
+      0.18751873075962067,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.026345040615243575,
+      0.18706906787996722,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640170-c11f8afc",
+    "shape": "cube",
+    "seed": 640170,
+    "split": "train",
+    "start_m": [
+      0.1285984069108963,
+      0.1077805608510971,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.025436082821321638,
+      -0.15004175896689023,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 6,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640172-4deccec0",
+    "shape": "cube",
+    "seed": 640172,
+    "split": "train",
+    "start_m": [
+      0.011632355861365795,
+      0.22435258328914642,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.16970300820342932,
+      0.06194241360643751,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640181-ddd6eec5",
+    "shape": "cube",
+    "seed": 640181,
+    "split": "train",
+    "start_m": [
+      0.09045534580945969,
+      0.10424792766571045,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.154210994817696,
+      -0.0010879990849407828,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 7,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640183-3af315b8",
+    "shape": "cube",
+    "seed": 640183,
+    "split": "train",
+    "start_m": [
+      0.008175918832421303,
+      0.1311243325471878,
+      0.010999995283782482
+    ],
+    "goal_m": [
+      0.17308600770421845,
+      0.07168323181856176,
+      0.010999995283782482
+    ],
+    "sampling": {
+      "direction": 0,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640185-4e38371b",
+    "shape": "cube",
+    "seed": 640185,
+    "split": "train",
+    "start_m": [
+      0.011860058642923832,
+      -0.1834692806005478,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.061667676221473074,
+      -0.1457790122207767,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 1,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640190-e8f84ce5",
+    "shape": "cube",
+    "seed": 640190,
+    "split": "train",
+    "start_m": [
+      0.11895619332790375,
+      -0.18126823008060455,
+      0.010999954305589199
+    ],
+    "goal_m": [
+      0.014842689102636107,
+      -0.14818217205282996,
+      0.010999954305589199
+    ],
+    "sampling": {
+      "direction": 4,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640192-d083ff24",
+    "shape": "cube",
+    "seed": 640192,
+    "split": "train",
+    "start_m": [
+      0.04740842059254646,
+      -0.12172526866197586,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.000705886048738602,
+      -0.20219687993160115,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 5,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  },
+  {
+    "episode": "train-cube-640193-62e041e2",
+    "shape": "cube",
+    "seed": 640193,
+    "split": "train",
+    "start_m": [
+      0.1798972338438034,
+      0.08309881389141083,
+      0.01099995244294405
+    ],
+    "goal_m": [
+      0.02975463225944034,
+      -0.1529266919018417,
+      0.01099995244294405
+    ],
+    "sampling": {
+      "direction": 5,
+      "yaw": null
+    },
+    "appearance": "everyday",
+    "physics_only": false,
+    "camera": "workbench-front-yellow-180-v1"
+  }
+]

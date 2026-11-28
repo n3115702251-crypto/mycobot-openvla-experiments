@@ -1,0 +1,622 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+  "selected": {
+    "step": 480,
+    "hits": {
+      "preclose": 7,
+      "close": 9,
+      "lift": 8,
+      "settle": 9,
+      "transfer": 9,
+      "mid": 9,
+      "release": 9
+    },
+    "cases": [
+      {
+        "phase": "preclose",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": false,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001262,
+        "open": false
+      },
+      {
+        "phase": "close",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001262,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": false,
+        "dy_m": -0.000225,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": true,
+        "dy_m": 0.019482,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": true,
+        "dy_m": 0.019482,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": true,
+        "dy_m": 0.019626,
+        "dz_m": 0.001391,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "box",
+        "seed": 1001000,
+        "hit": true,
+        "dy_m": 0.00021,
+        "dz_m": 0.000875,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": 0.0005,
+        "dz_m": 0.003582,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": 0.00021,
+        "dz_m": 0.001133,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": -8e-05,
+        "dz_m": 0.010673,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "box",
+        "seed": 1020000,
+        "hit": true,
+        "dy_m": 0.00021,
+        "dz_m": 0.001004,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": 0.001369,
+        "dz_m": 0.004743,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": 0.00021,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": 0.000355,
+        "dz_m": 0.012349,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": -0.000804,
+        "dz_m": 0.001133,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": 0.018902,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": 0.018757,
+        "dz_m": 0.000746,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "box",
+        "seed": 1020100,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001262,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": -0.000225,
+        "dz_m": 0.004614,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001133,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": -0.000804,
+        "dz_m": 0.011317,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": 0.019916,
+        "dz_m": 0.000102,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": 0.019916,
+        "dz_m": 0.000102,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000746,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "cube",
+        "seed": 1000000,
+        "hit": true,
+        "dy_m": -0.001963,
+        "dz_m": 0.000488,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": false,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "close",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": true,
+        "dy_m": -0.000514,
+        "dz_m": 0.01222,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": true,
+        "dy_m": -0.003412,
+        "dz_m": 0.000746,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000102,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": true,
+        "dy_m": 0.019337,
+        "dz_m": 0.000488,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "cube",
+        "seed": 1010000,
+        "hit": true,
+        "dy_m": -0.002398,
+        "dz_m": 0.000488,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": -8e-05,
+        "dz_m": 0.003196,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001262,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": -0.000804,
+        "dz_m": 0.010802,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": -0.003123,
+        "dz_m": -0.000801,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": 0.019916,
+        "dz_m": 0.000617,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "cube",
+        "seed": 1010100,
+        "hit": true,
+        "dy_m": -0.002398,
+        "dz_m": 0.000488,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": 0.000355,
+        "dz_m": 0.005516,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001133,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": -0.00037,
+        "dz_m": 0.011833,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": -0.002108,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": 0.019916,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": 0.019916,
+        "dz_m": 0.000617,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "cylinder",
+        "seed": 1002000,
+        "hit": true,
+        "dy_m": -0.001094,
+        "dz_m": 0.000617,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": 0.00021,
+        "dz_m": 0.00268,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": -0.00037,
+        "dz_m": 0.01222,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": -0.002108,
+        "dz_m": 0.001004,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": 0.019482,
+        "dz_m": 0.000875,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "cylinder",
+        "seed": 1030000,
+        "hit": true,
+        "dy_m": -0.000949,
+        "dz_m": 0.000875,
+        "open": true
+      },
+      {
+        "phase": "preclose",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": 0.00021,
+        "dz_m": 0.003453,
+        "open": true
+      },
+      {
+        "phase": "close",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": 6.5e-05,
+        "dz_m": 0.001133,
+        "open": false
+      },
+      {
+        "phase": "lift",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": -0.00037,
+        "dz_m": 0.011188,
+        "open": false
+      },
+      {
+        "phase": "settle",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "transfer",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": 0.019771,
+        "dz_m": 0.000231,
+        "open": false
+      },
+      {
+        "phase": "mid",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": 0.019916,
+        "dz_m": 0.000875,
+        "open": false
+      },
+      {
+        "phase": "release",
+        "shape": "cylinder",
+        "seed": 1030100,
+        "hit": true,
+        "dy_m": 0.001659,
+        "dz_m": 0.002164,
+        "open": true
+      }
+    ]
+  },
+  "validated_checkpoints": [
+    {
+      "step": 160,
+      "hits": {
+        "preclose": 5,
+        "close": 9,
+        "lift": 7,
+        "settle": 9,
+        "transfer": 8,
+        "mid": 9,
+        "release": 9
+      }
+    },
+    {
+      "step": 320,
+      "hits": {
+        "preclose": 6,
+        "close": 9,
+        "lift": 9,
+        "settle": 9,
+        "transfer": 6,
+        "mid": 9,
+        "release": 9
+      }
+    },
+    {
+      "step": 480,
+      "hits": {
+        "preclose": 7,
+        "close": 9,
+        "lift": 8,
+        "settle": 9,
+        "transfer": 9,
+        "mid": 9,
+        "release": 9
+      }
+    }
+  ]
+}

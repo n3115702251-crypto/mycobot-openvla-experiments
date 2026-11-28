@@ -1,0 +1,5 @@
+BEFORE_RESULTS [(1800000, True, 'placed_and_stable'), (1801002, True, 'placed_and_stable'), (1803000, False, 'time_limit')]
+OPTIX_RESTORED 580.82.09 /usr/share/nvidia/nvoptix.bin 60858204 d5eacd24c18bda32f0b40d82c6fb2597c6b8fc72294b16a71c22ce164b9c26a2
+2026-11-15T21:58:12+08:00 EVAL_START step-00014400-acceptance-10-no-props 10 1 60945
+2026-11-15T22:19:32+08:00 EVAL_COMPLETE step-00014400-acceptance-10-no-props {'cube': (2, 2), 'box': (1, 2), 'cylinder': (1, 2), 'cylinder-side': (1, 2), 'sphere': (2, 2)}
+ACCEPTANCE_VERIFIED /root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-14400-20261115/step-00014400-acceptance-10-no-props/summary.json

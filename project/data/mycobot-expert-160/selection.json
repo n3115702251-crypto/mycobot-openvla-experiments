@@ -1,0 +1,3016 @@
+{
+  "counts": {
+    "test": 9,
+    "validation": 9,
+    "train": 480
+  },
+  "train_by_shape_and_profile": {
+    "cube": {
+      "nominal": 80,
+      "everyday": 80
+    },
+    "box": {
+      "nominal": 74,
+      "everyday": 86
+    },
+    "cylinder": {
+      "nominal": 71,
+      "everyday": 89
+    }
+  },
+  "reused_v2_train": 72,
+  "new_top_up": [
+    950000,
+    950001
+  ],
+  "episodes": [
+    {
+      "shape": "box",
+      "split": "test",
+      "seed": 2001000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-box-2001000-4913c52f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "test",
+      "seed": 2000000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-cube-2000000-079e1a7f/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "test",
+      "seed": 2002000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-cylinder-2002000-39954d71/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "validation",
+      "seed": 1001000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-box-1001000-d6f725f3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "validation",
+      "seed": 1000000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-cube-1000000-c532c677/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "validation",
+      "seed": 1002000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-cylinder-1002000-a2a7a916/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "test",
+      "seed": 2020000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-box-2020000-1832b44a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "test",
+      "seed": 2020100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-box-2020100-3079a9ad/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "test",
+      "seed": 2030000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-cylinder-2030000-a1a22b32/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "validation",
+      "seed": 1030100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-cylinder-1030100-0e5e80f7/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "test",
+      "seed": 2010000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-cube-2010000-8f6fb15d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "validation",
+      "seed": 1030000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-cylinder-1030000-daeb256b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "validation",
+      "seed": 1020000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-box-1020000-b9c13344/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "validation",
+      "seed": 1020100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-box-1020100-32937820/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "validation",
+      "seed": 1010000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-cube-1010000-ada12fcd/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "test",
+      "seed": 2030100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-cylinder-2030100-144be401/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "validation",
+      "seed": 1010100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/validation-cube-1010100-775bc262/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "test",
+      "seed": 2010100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v2/episodes/test-cube-2010100-d5748c29/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10007-1d0d9fda/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10005-ad098a7f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10002-c6645a7d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10004-02baa1c7/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10008-ef13c69e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102-d63ede57/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10001-397090f1/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10006-2cc462f2/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10009-b6ff92c0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101-be9e7664/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10003-2b9b55f0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10000-0b407954/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100009-f63d2901/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103007-44555bb7/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103009-ec2b96e9/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101011-6a886d0a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104009-f9a5a069/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102002-04309c2d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103003-fc093b78/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104003-1c99082e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100005-19e082cd/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103013-07475f35/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104012-171865a5/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104011-7f0ac8b5/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103010-339c53c5/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103008-b4d22f04/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103011-dfee081d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103006-0cc9b7ef/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103004-498ac929/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100004-e27af9eb/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102012-d03acdb0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100007-1ec8b13b/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102000-e4a8c9dd/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100008-8f654dc2/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104007-39b67fd4/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104002-55cc78e1/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103000-83ffb4fc/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101004-13d91233/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101002-d2cec0fc/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101008-3679a861/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102006-81352b3a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103002-9cf845fc/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101012-e9e3a2ef/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104006-451734b9/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102005-5c31c9b3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103001-fc88b608/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101003-379a35bd/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100013-23a61629/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100011-7363b11b/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104008-4e84e48d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102010-80807ef9/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104001-7155a8c4/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101014-446cad34/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101009-af67fbfe/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103014-27fd92cb/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102003-87ddb49f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102013-23c19ce7/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100000-0f4486ab/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103005-8719aa60/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102008-ca4f5c26/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101001-e3097939/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102004-316de4a5/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100014-77d45060/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100001-a8cfd92b/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100006-e687c948/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104004-5cb74dab/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101010-74003f22/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102009-f6c1104f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101013-6dee0ca7/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104000-3164e674/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100010-4fc48ea1/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100003-ed311913/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100012-f07063b3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104005-1eabd21c/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102014-0aa49e96/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101006-72dd8ea3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 101007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-101007-6274a46b/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 104010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-104010-95c1b157/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 100002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-100002-431c49ee/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 102011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-102011-2f310e53/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10101,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10101-99ae522a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10110,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10110-8496c861/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10102,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10102-ca4a38d6/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10107,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10107-fc3fffa3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10105,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10105-3e643dd0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10106,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10106-5fe32875/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10103,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10103-1ea2df0c/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 103,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-103-5b20567c/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10109,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10109-96438de3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10104,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10104-1a006e1e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10108,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10108-7e90583a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 10100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-10100-577195b1/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202002-da585602/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204002-8343af8a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201011-7b8cc943/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202004-e0326d06/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203003-1dff3cfc/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201006-d5eb122d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203013-a3029506/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201008-50c9d4b5/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202005-b4bed302/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204005-01da24b0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203006-ab6988ce/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200008-659b838e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203011-8d4f0875/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201009-53ee8915/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204000-4c858d8d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200005-c1fe3552/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201004-ce1bd3d8/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204008-d71bda7c/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201000-039a93bd/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203004-b18629cd/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204006-543c7675/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204009-f0ea0f5f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200003-90310e87/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202008-ba1471f1/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202014-aa6cabc2/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202007-805cb7b3/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203001-b51617b0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203010-960d5f12/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204004-a493ab5a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202001-6a028984/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200000-8bce90d7/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203007-a30dcf53/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201010-0ca62f24/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201014-c619b04d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200014-b2aa85a2/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201002-c042a7ef/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200006-56d9aa9b/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202009-c362a498/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202010-a9d939f9/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201013-4d8844c9/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203008-bf90b900/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200007-2575d077/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204010-4fcf7234/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202003-7615399a/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203005-0d3011ca/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202011-f660e54c/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200002-5c894967/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204011-051912c0/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202000-459e3db4/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203000-bceacb69/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201003-62c2c019/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200013-b66a9db6/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203012-736fc31e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200011-efdc44f1/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201005-9c4f690c/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200004-c5ee0a88/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201001-c5b32197/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200012-5c25e254/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203002-1d58e361/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204003-9e232cce/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201007-a7cd2938/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 204007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-204007-2bad226d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 203014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-203014-f8a38a2f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200001-1d0a1f9e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 200010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-200010-4a01228e/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202012-6d0fa73d/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 202013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-202013-9fabd01f/episode.json"
+    },
+    {
+      "shape": "cube",
+      "split": "train",
+      "seed": 201012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cube-201012-34291891/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20008-7bc4dfeb/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20000-789d1dc4/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20003-d9756d38/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20009-c1cf2d8a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20006-02ba9a06/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20002-bffc9ea1/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20004-e9088566/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 1100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-1100-4ea78c1e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20005-ff516a0d/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20001-3440474d/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20007-ef2e91dd/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302014-dc440c6e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302006-34cdf4dd/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301014-4da286a9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301007-ef3be261/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303005-7113b842/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302010-b0987917/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303006-8ed42da2/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303002-7325bb66/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301010-99d7156f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301002-852d3cf2/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303013-2de73103/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303009-4a4f4682/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302007-0d51b704/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302002-79d7c265/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302005-4fdc2c94/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300003-3b300c75/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300010-a53fb57c/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300007-1c6122b3/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301000-6c695cb7/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300013-58745cce/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301013-de6a4e42/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303001-76a15508/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303014-abb90bf9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302000-b0e54f64/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302003-5d7adbd3/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303010-ea6f9081/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301005-5c86fe01/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303000-febe254f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303011-e77d5515/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301011-c7a472e9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300008-bbadcb5b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303008-6600297a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301012-44b50dd4/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302009-952d21d0/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301004-013c74dd/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302013-53a62d49/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300000-ca1a9dc1/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300012-f3f47190/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303007-46e9b462/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300005-a46176f0/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300001-ddbf5282/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301009-8f4bdfa8/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300006-53f93306/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 304002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-304002-e593d515/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302004-bc3771b2/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302001-0352187e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 304000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-304000-39b29399/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301001-f51d98fa/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300004-f437f360/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303004-e80acd4c/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303012-5f945deb/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302012-c283f3f0/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301008-40a6b05f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 303003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-303003-54bf641e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300011-21567018/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301006-853a1ed2/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300009-68c2ba03/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302011-9e7e7c54/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300014-aac3eaef/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 300002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-300002-ebc47a33/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 301003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-301003-1afb2e74/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 304001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-304001-af1fed7b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 302008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-302008-d8fcaa6f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20104,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20104-ca5780a5/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20100-6024db4c/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20101,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20101-eb5f2051/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20103,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20103-3236bf60/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20106,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20106-7abd0062/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20102,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20102-f25b0351/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20105,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20105-942a385e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20109,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20109-b3e88232/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20110,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20110-162dbaee/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 1111,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-1111-061fea60/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20107,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20107-add6b78b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 1110,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-1110-368e7482/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 20108,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-20108-ba5ea99e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401005-eeb7e7d9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402011-0ef0eb9e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402013-0790870a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402000-80780308/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400011-4450492b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403000-8520dd40/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401006-3fb97cc3/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410010-61d73613/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401002-70953ad4/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403002-4cbb67d0/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402001-0859418d/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400013-303e8c81/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410011-cab4db5c/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410014-9092a1b1/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400006-5d195373/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410007-cd6c71bc/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402006-d1be292b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402012-b88786a9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410008-9216beb8/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402014-873dd855/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401011-c500fefc/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400003-df7580ae/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401013-9ee6a546/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403006-0b8d93f8/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401000-0bca120a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402009-5c337942/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401009-30bd83bd/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400007-f6747f20/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400014-b8f12ab4/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402008-b8710568/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410013-7664f573/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403014-1341b4a9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402003-c98dcf6f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400012-8888aff1/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410001-c6e757bc/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410000-e2805436/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401004-8505d490/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403003-59829eb8/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403010-8ddf44d6/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403004-82d2711a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 404001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-404001-ab25a5dc/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 404000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-404000-550e4bb2/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401012-261f2428/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401001-80049e84/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410005-1d46270f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400010-c8d02db3/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400005-a6c6e36d/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402002-b5f35d5e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400008-e3cc27c4/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403008-bb86e941/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403005-73c8def7/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410006-1d4eeb2f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402005-1e0df8f4/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403011-2cdcb1d9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400000-898e3184/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403012-92f58f2f/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401014-aaded977/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400009-e7db5927/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400002-d0d51822/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410003-cf8f0660/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410002-618f2e84/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403007-04c045a3/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402004-8b0362f1/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401008-c6adec4e/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401010-fa2c8e4a/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 401007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-401007-23562537/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402007-145249b9/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 402010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-402010-2900fcfc/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410009-b0067c6b/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403013-5d9d4a66/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 400004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-400004-e9a19d57/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 410004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-410004-5d2d4cdf/episode.json"
+    },
+    {
+      "shape": "box",
+      "split": "train",
+      "seed": 403009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-box-403009-6bd888f8/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30002-cdcb231a/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30008-4cc1fd96/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30007-f6cab0f9/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30006-75d89b27/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30003-033288dc/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 2100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-2100-c46df0e6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30000-dc788e02/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30005-d2a951ad/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30001-35b865fd/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30004-425f046d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30009-29d400eb/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501013-62f2d046/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500004-7e4c7896/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503001-39002518/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501007-19760ea6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503004-15d236e9/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502014-e4954868/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502013-9adc114a/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501009-c67fffec/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503007-bc8576e3/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502004-1f40002c/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501011-36b81523/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503012-5b000fd4/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502009-8ff40e13/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502005-13b6c665/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500014-c7c1a7e2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500000-bc486cf6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502002-8baa225f/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500005-7521fd39/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502003-f776c11f/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500001-729b8898/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500003-3af29014/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503011-9fdb61ab/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503014-df2063f4/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501004-44b8acc4/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501014-35f2207f/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503008-41cce56d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503006-0caec421/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501002-1e2c6060/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502012-84fac909/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500012-3c6d98e5/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500013-30b471df/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503003-da98d3be/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502011-e68ce339/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501000-3e4f81cb/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503013-227caec8/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501003-9ee968b6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503005-4b2057f6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501010-b0bb725e/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500006-b9ce28cf/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500009-707063a1/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500008-86c8474e/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502001-221de819/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501012-89c922c6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501008-8af6f7e2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503000-d3106dbf/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502000-4760dca7/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503002-0ab3f9b7/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502008-e87648d8/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501006-58ebdd50/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502007-0d50b9e3/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502010-f00fcd4c/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501005-f40e347b/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500010-c1ab6b05/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 502006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-502006-055b8723/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503010-fa8fe52c/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500011-e6932fa0/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 503009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-503009-ca166bd4/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 501001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-501001-d911d3f8/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500002-feb4d4d4/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 500007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-500007-d29b6224/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30105,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30105-58537484/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30110,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30110-e3697afa/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 2110,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-2110-00758111/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30107,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30107-3da5b8ec/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30104,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30104-3774490c/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30100,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30100-1db601ff/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30106,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30106-26c5e7c4/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30102,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30102-93b4e845/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30108,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30108-c77b8289/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30101,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30101-99f60e22/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30109,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30109-ed7a6cb7/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 2111,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-2111-5254a9af/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 30103,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-30103-4b1d0471/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602012-fc7fd3cc/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610012-6ae27ba1/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600000-097235fc/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601004-ea3d7f2d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603011-68e841d1/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600011-6a80245a/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600005-65b27167/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602007-4b678833/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603004-9f829797/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603003-1a5c5b06/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602003-b86b649c/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602000-ef4b6e32/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600003-27322cad/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610009-6f6bad3d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603012-6d3466ae/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610006-ba85a2ac/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610007-c0a2529a/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610013-866fc8b6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601007-cee50d2d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610002-8f663cfa/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603009-966c5071/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 950000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-160/top-up/train-cylinder-950000-c9794182/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600014-4d0eb0c6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603005-0b7597e2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600009-baf17674/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602004-ae4c5f65/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600010-35bce137/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601003-a32f06ae/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603000-bc3d981e/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610008-a43ec378/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600001-d6aa290c/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603007-80dd6c21/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610001-0460cf61/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600006-0f9da9e9/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600008-080d6cd5/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603010-1c3574e7/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602014-57472b32/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602002-fff94ff0/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602005-80d7c7d0/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610011-c0d8c2aa/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610000-291a3f52/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603013-62666641/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610010-13124cf2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601001-3c36b575/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600004-40f256dc/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601008-4b31aeed/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603006-30b26088/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600013-7b2d2bf6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601005-c2177d50/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602010-f1b81c2a/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602013-0ae366cd/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601014-85b2df50/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601000,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601000-a222f569/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601011-6508f515/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602009-acf5945b/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603008-111f5f24/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600007,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600007-f72e5190/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601010,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601010-3554762b/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601006-9a6a3f6d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601002-309302d6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610014,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610014-a4cbc562/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602001-9f3ee680/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602011,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602011-f972b31b/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600002-e36732d2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 600012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-600012-ae49f8fc/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602008,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602008-d7e85e50/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601009,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601009-1d1ba6d2/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601013,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601013-deff2647/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 601012,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-601012-9eb275e3/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610003,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610003-03460067/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610005,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610005-42de21fa/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603001-947244b5/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 603002,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-603002-6ce30fc6/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 950001,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-160/top-up/train-cylinder-950001-50f1ee3d/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 602006,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-602006-86d31206/episode.json"
+    },
+    {
+      "shape": "cylinder",
+      "split": "train",
+      "seed": 610004,
+      "source": "/root/autodl-tmp/vla-project/data/mycobot-expert-v3/episodes/train-cylinder-610004-870085a7/episode.json"
+    }
+  ]
+}

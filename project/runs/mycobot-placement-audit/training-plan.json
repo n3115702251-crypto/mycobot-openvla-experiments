@@ -1,0 +1,20 @@
+{
+  "initial_checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-transition-fix/history-checkpoints/step-00000480",
+  "dataset": "/root/autodl-tmp/vla-project/data/mycobot-expert-160/rlds/dataset-manifest.json",
+  "profiles": [
+    {
+      "batch": 28,
+      "peak_reserved_gib": 87.640625,
+      "samples_per_second": 16.11419109689721
+    }
+  ],
+  "chosen": {
+    "batch": 28,
+    "peak_reserved_gib": 87.640625,
+    "samples_per_second": 16.11419109689721
+  },
+  "optimizer_steps_max": 480,
+  "save_every": 160,
+  "learning_rate": 8e-05,
+  "scope": "all phases, descent start weighted, tool travel history and mild RGB variation"
+}

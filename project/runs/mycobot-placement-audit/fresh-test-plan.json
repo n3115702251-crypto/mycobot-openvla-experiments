@@ -1,0 +1,47 @@
+[
+  {
+    "shape": "cube",
+    "seed": 2500100,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cube",
+    "seed": 2500101,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cube",
+    "seed": 2500102,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2500200,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "box",
+    "seed": 2500201,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "box",
+    "seed": 2500202,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2500300,
+    "appearance": "nominal"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2500301,
+    "appearance": "everyday"
+  },
+  {
+    "shape": "cylinder",
+    "seed": 2500302,
+    "appearance": "everyday"
+  }
+]

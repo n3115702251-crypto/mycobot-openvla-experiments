@@ -1,0 +1,290 @@
+[
+  {
+    "name": "numpy",
+    "version": "1.26.4",
+    "filename": "numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed"
+  },
+  {
+    "name": "scipy",
+    "version": "1.13.1",
+    "filename": "scipy-1.13.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "de3ade0e53bc1f21358aa74ff4830235d716211d7d077e340c7349bc3542e884"
+  },
+  {
+    "name": "transformers",
+    "version": "4.40.1",
+    "filename": "transformers-4.40.1-py3-none-any.whl",
+    "sha256": "9d5ee0c8142a60501faf9e49a0b42f8e9cb8611823bce4f195a9325a6816337e"
+  },
+  {
+    "name": "peft",
+    "version": "0.11.1",
+    "filename": "peft-0.11.1-py3-none-any.whl",
+    "sha256": "76f2d2a4c9e0644e2741465663b8a02097775e9725d26d7b41551e6f1e72e7dd"
+  },
+  {
+    "name": "accelerate",
+    "version": "0.30.1",
+    "filename": "accelerate-0.30.1-py3-none-any.whl",
+    "sha256": "8dd4edd532a4dac72558c5fe6fe8cb70d0c8ec9e8733f48db97d51ee41cbe763"
+  },
+  {
+    "name": "timm",
+    "version": "0.9.10",
+    "filename": "timm-0.9.10-py3-none-any.whl",
+    "sha256": "c5bdd76403ee68bf57a1aab44c117e44f378779d868976cdd820edf1d223b9f9"
+  },
+  {
+    "name": "sentencepiece",
+    "version": "0.2.0",
+    "filename": "sentencepiece-0.2.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "f295105c6bdbb05bd5e1b0cafbd78ff95036f5d3641e7949455a3f4e5e7c3109"
+  },
+  {
+    "name": "tensorflow-cpu",
+    "version": "2.16.2",
+    "filename": "tensorflow_cpu-2.16.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "8ec09acc09534017e02318456f77e96947b2ab4d24d2eb580541405c45ea3b70"
+  },
+  {
+    "name": "tensorflow-datasets",
+    "version": "4.9.6",
+    "filename": "tensorflow_datasets-4.9.6-py3-none-any.whl",
+    "sha256": "b14698a575e4a1e30f8e2ad6614e8e5f97036cc415b0d21eea6bc9f4d82b24ed"
+  },
+  {
+    "name": "tensorflow-metadata",
+    "version": "1.16.1",
+    "filename": "tensorflow_metadata-1.16.1-py3-none-any.whl",
+    "sha256": "2ce72ea31d78a00c0c74c6d465482335aa5cb2a3b2a104dedba0b258bc7bb18a"
+  },
+  {
+    "name": "protobuf",
+    "version": "4.25.5",
+    "filename": "protobuf-4.25.5-cp37-abi3-manylinux2014_x86_64.whl",
+    "sha256": "fe14e16c22be926d3abfcb500e60cab068baf10b542b8c858fa27e098123e331"
+  },
+  {
+    "name": "promise",
+    "version": "2.3",
+    "filename": "promise-2.3.tar.gz",
+    "sha256": "dfd18337c523ba4b6a58801c164c1904a9d4d1b1747c7d5dbf45b693a49d93d0"
+  },
+  {
+    "name": "usd-core",
+    "version": "25.11",
+    "filename": "usd_core-25.11-cp312-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "c05c05150f6c4598e0738677f0b7c8f82ff9fc492d040ed78147eb1ad5ce8545"
+  },
+  {
+    "name": "array_record",
+    "version": "0.8.6",
+    "filename": "array_record-0.8.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "76ffba6a477b50e2911e9c094742a17df006fb9b655c6c644aeafc84e35d995c"
+  },
+  {
+    "name": "astunparse",
+    "version": "1.6.3",
+    "filename": "astunparse-1.6.3-py2.py3-none-any.whl",
+    "sha256": "c2652417f2c8b5bb325c885ae329bdf3f86424075c4fd1a128674bc6fba4b8e8"
+  },
+  {
+    "name": "etils",
+    "version": "1.15.0",
+    "filename": "etils-1.15.0-py3-none-any.whl",
+    "sha256": "b9e7f3d7ab980c564245cd54e2b928e6abcb0521d6042ad3fdb13eea725309f0"
+  },
+  {
+    "name": "flatbuffers",
+    "version": "25.12.19",
+    "filename": "flatbuffers-25.12.19-py2.py3-none-any.whl",
+    "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+  },
+  {
+    "name": "gast",
+    "version": "0.7.0",
+    "filename": "gast-0.7.0-py3-none-any.whl",
+    "sha256": "99cbf1365633a74099f69c59bd650476b96baa5ef196fec88032b00b31ba36f7"
+  },
+  {
+    "name": "google-pasta",
+    "version": "0.2.0",
+    "filename": "google_pasta-0.2.0-py3-none-any.whl",
+    "sha256": "b32482794a366b5366a32c92a9a9201b107821889935a02b3e51f6b432ea84ed"
+  },
+  {
+    "name": "googleapis-common-protos",
+    "version": "1.73.0",
+    "filename": "googleapis_common_protos-1.73.0-py3-none-any.whl",
+    "sha256": "dfdaaa2e860f242046be561e6d6cb5c5f1541ae02cfbcb034371aadb2942b4e8"
+  },
+  {
+    "name": "h5py",
+    "version": "3.16.0",
+    "filename": "h5py-3.16.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "sha256": "dfc21898ff025f1e8e67e194965a95a8d4754f452f83454538f98f8a3fcb207e"
+  },
+  {
+    "name": "huggingface_hub",
+    "version": "0.36.2",
+    "filename": "huggingface_hub-0.36.2-py3-none-any.whl",
+    "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270"
+  },
+  {
+    "name": "keras",
+    "version": "3.15.1",
+    "filename": "keras-3.15.1-py3-none-any.whl",
+    "sha256": "836460e480930acbd19bb7a17e62f9ecad40e8a9af9a651fc8d0586a96d27e20"
+  },
+  {
+    "name": "libclang",
+    "version": "18.1.1",
+    "filename": "libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl",
+    "sha256": "c533091d8a3bbf7460a00cb6c1a71da93bffe148f172c7d03b1c31fbf8aa2a0b"
+  },
+  {
+    "name": "ml-dtypes",
+    "version": "0.3.2",
+    "filename": "ml_dtypes-0.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "e8505946df1665db01332d885c2020b4cb9e84a8b1241eb4ba69d59591f65855"
+  },
+  {
+    "name": "opt_einsum",
+    "version": "3.4.0",
+    "filename": "opt_einsum-3.4.0-py3-none-any.whl",
+    "sha256": "69bb92469f86a1565195ece4ac0323943e83477171b91d24c35afe028a90d7cd"
+  },
+  {
+    "name": "regex",
+    "version": "2026.11.7",
+    "filename": "regex-2026.11.7-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "36f1bff9b25e6fe78ad664aacf0cf99ccba6927b32ba31de42a3ca21f9fb15a8"
+  },
+  {
+    "name": "safetensors",
+    "version": "0.8.0",
+    "filename": "safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774"
+  },
+  {
+    "name": "tensorboard",
+    "version": "2.16.2",
+    "filename": "tensorboard-2.16.2-py3-none-any.whl",
+    "sha256": "9f2b4e7dad86667615c0e5cd072f1ea8403fc032a299f0072d6f74855775cc45"
+  },
+  {
+    "name": "termcolor",
+    "version": "3.3.0",
+    "filename": "termcolor-3.3.0-py3-none-any.whl",
+    "sha256": "cf642efadaf0a8ebbbf4bc7a31cec2f9b5f21a9f726f4ccbb08192c9c26f43a5"
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.19.1",
+    "filename": "tokenizers-0.19.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "sha256": "7c9d5b6c0e7a1e979bec10ff960fae925e947aab95619a6fdb4c1d8ff3708ce3"
+  },
+  {
+    "name": "wrapt",
+    "version": "2.5.2",
+    "filename": "wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+    "sha256": "092472b7b1494deef40dac5e9f6295013a9d51b112b5fbc4350f64dc2574e46a"
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "filename": "click-8.5.1-py3-none-any.whl",
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+  },
+  {
+    "name": "dm-tree",
+    "version": "0.1.10",
+    "filename": "dm_tree-0.1.10-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "012c2b376e88d3685c73a4b5c23be41fe933e14e380dcd90172971690b0e02d2"
+  },
+  {
+    "name": "immutabledict",
+    "version": "4.3.1",
+    "filename": "immutabledict-4.3.1-py3-none-any.whl",
+    "sha256": "c9facdc0ff30fdb8e35bd16532026cac472a549e182c94fa201b51b25e4bf7bf"
+  },
+  {
+    "name": "pyarrow",
+    "version": "16.1.0",
+    "filename": "pyarrow-16.1.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+    "sha256": "e1369af39587b794873b8a307cc6623a3b1194e69399af0efd05bb202195a5a7"
+  },
+  {
+    "name": "simple-parsing",
+    "version": "0.1.9",
+    "filename": "simple_parsing-0.1.9-py3-none-any.whl",
+    "sha256": "398c6b2c3d6ee3b865a6b8d7413999ee7b373de3c5a047f0b12b03b705d52e16"
+  },
+  {
+    "name": "toml",
+    "version": "0.10.2",
+    "filename": "toml-0.10.2-py2.py3-none-any.whl",
+    "sha256": "806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b"
+  },
+  {
+    "name": "docstring_parser",
+    "version": "0.18.0",
+    "filename": "docstring_parser-0.18.0-py3-none-any.whl",
+    "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b"
+  },
+  {
+    "name": "hf-xet",
+    "version": "1.8.0",
+    "filename": "hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sha256": "29dab7c904cd1914a0439c6e1306c12c7497c8bd32290fbe563ebf51ca4b6d6d"
+  },
+  {
+    "name": "einops",
+    "version": "0.8.2",
+    "filename": "einops-0.8.2-py3-none-any.whl",
+    "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193"
+  },
+  {
+    "name": "namex",
+    "version": "0.1.0",
+    "filename": "namex-0.1.0-py3-none-any.whl",
+    "sha256": "e2012a474502f1e2251267062aae3114611f07df4224b6e06334c57b0f2ce87c"
+  },
+  {
+    "name": "optree",
+    "version": "0.20.0",
+    "filename": "optree-0.20.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "5c4ed341ea1ee7eb04eff01527b88a868cb19aac672a667e0aefadf7d14c0260"
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "filename": "rich-15.0.0-py3-none-any.whl",
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+  },
+  {
+    "name": "zipp",
+    "version": "4.1.2",
+    "filename": "zipp-4.1.2-py3-none-any.whl",
+    "sha256": "b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d"
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.2.0",
+    "filename": "markdown_it_py-4.2.0-py3-none-any.whl",
+    "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a"
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "filename": "mdurl-0.1.2-py3-none-any.whl",
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+  },
+  {
+    "name": "importlib_resources",
+    "version": "6.5.2",
+    "filename": "importlib_resources-6.5.2-py3-none-any.whl",
+    "sha256": "789cfdc3ed28c78b67a06acb8126751ced69a3d5f79c095a98298cd8a760ccec"
+  }
+]

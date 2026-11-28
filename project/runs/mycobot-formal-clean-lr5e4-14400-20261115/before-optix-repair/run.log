@@ -1,0 +1,3 @@
+2026-11-15T21:52:01+08:00 EVAL_START acceptance-3 3 1 49675
+2026-11-15T21:58:08+08:00 EVAL_COMPLETE acceptance-3 {'cube': (1, 1), 'box': (1, 1), 'cylinder': (0, 0), 'cylinder-side': (0, 1), 'sphere': (0, 0)}
+BEFORE_OPTIX_REPAIR_COMPLETE

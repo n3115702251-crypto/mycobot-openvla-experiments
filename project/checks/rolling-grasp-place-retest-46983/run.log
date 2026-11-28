@@ -1,0 +1,5 @@
+START sphere 1794559808.3099315
+EXIT sphere 0 [[680082, 'placed_and_stable'], [680087, 'placed_and_stable'], [680088, 'placed_and_stable'], [680090, 'placed_and_stable'], [680091, 'placed_and_stable'], [680097, 'placed_and_stable']]
+START cylinder-side 1794559959.5212777
+EXIT cylinder-side 0 [[670155, 'placed_and_stable'], [670161, 'placed_and_stable'], [670169, 'stalled_retreat'], [670216, 'placed_and_stable'], [670227, 'placed_and_stable'], [670236, 'placed_and_stable']]
+DONE

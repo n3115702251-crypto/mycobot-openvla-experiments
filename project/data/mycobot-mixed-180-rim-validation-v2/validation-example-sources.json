@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 1640000,
+    "type": "Cube",
+    "ref": "Old",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cube-1640000-d4f7a414/000015.jpg",
+    "frame": 15,
+    "timestamp": 2.9999999999999996
+  },
+  {
+    "seed": 1640000,
+    "type": "Cube",
+    "ref": "OptiX recapture",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/validation-recapture/episodes/validation-cube-1640000-dc54d75e/000015.jpg",
+    "frame": 15,
+    "timestamp": 2.9999999999999996
+  },
+  {
+    "seed": 1650000,
+    "type": "Rectangular block",
+    "ref": "Old",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-box-1650000-58a2c345/000015.jpg",
+    "frame": 15,
+    "timestamp": 2.9999999999999996
+  },
+  {
+    "seed": 1650000,
+    "type": "Rectangular block",
+    "ref": "OptiX recapture",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/validation-recapture/episodes/validation-box-1650000-b6f4b8fd/000015.jpg",
+    "frame": 15,
+    "timestamp": 2.9999999999999996
+  },
+  {
+    "seed": 1660001,
+    "type": "Upright cylinder",
+    "ref": "Old",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cylinder-1660001-4bb72f89/000014.jpg",
+    "frame": 14,
+    "timestamp": 2.8
+  },
+  {
+    "seed": 1660001,
+    "type": "Upright cylinder",
+    "ref": "OptiX recapture",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-validation-v2/validation-recapture/episodes/validation-cylinder-1660001-654cabbd/000014.jpg",
+    "frame": 14,
+    "timestamp": 2.8
+  },
+  {
+    "seed": 1670000,
+    "type": "Horizontal cylinder",
+    "ref": "Old",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cylinder-side-1670000-fcdfed87/000022.jpg",
+    "frame": 22,
+    "timestamp": 4.4
+  },
+  {
+    "seed": 1670000,
+    "type": "Horizontal cylinder",
+    "ref": "Original retained",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-cylinder-side-1670000-fcdfed87/000022.jpg",
+    "frame": 22,
+    "timestamp": 4.4
+  },
+  {
+    "seed": 1680001,
+    "type": "Sphere",
+    "ref": "Old",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-sphere-1680001-2104d9ba/000016.jpg",
+    "frame": 16,
+    "timestamp": 3.1999999999999997
+  },
+  {
+    "seed": 1680001,
+    "type": "Sphere",
+    "ref": "Original retained",
+    "image": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/episodes/validation-sphere-1680001-2104d9ba/000016.jpg",
+    "frame": 16,
+    "timestamp": 3.1999999999999997
+  }
+]

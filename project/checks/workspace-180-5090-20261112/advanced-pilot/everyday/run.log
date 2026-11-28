@@ -1,0 +1,10 @@
+START box 630110
+EXIT box 0
+START sphere 631110
+EXIT sphere 0
+START cylinder-side 632110
+EXIT cylinder-side 0
+START cube 633110
+EXIT cube 0
+START cylinder 634110
+EXIT cylinder 0

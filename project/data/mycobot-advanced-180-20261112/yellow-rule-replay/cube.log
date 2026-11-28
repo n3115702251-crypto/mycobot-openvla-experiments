@@ -1,0 +1,1314 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1794502256.685581   45691 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1794502256.685619   45691 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+2026-11-12T16:50:55Z [Info] [carb] Logging to file: /root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/logs/Kit/Isaac-Sim Python/6.0/kit_20261113_005055.log
+[0.113s] [ext: omni.assets.plugins-0.0.0] startup
+[0.115s] [ext: omni.blobkey-1.1.2] startup
+[0.115s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.676s] [ext: omni.client.lib-1.1.1] startup
+[0.691s] [ext: omni.client-1.3.0] startup
+[0.696s] [ext: omni.protobuf.lib-1.0.0] startup
+[0.697s] [ext: omni.grpc.lib-1.0.0] startup
+[0.703s] [ext: omni.metrics.core-0.0.3] startup
+[0.703s] [ext: omni.datastore-0.0.0] startup
+[0.704s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.707s] [ext: omni.hsscclient-1.1.4] startup
+[0.707s] [ext: omni.stats-1.0.1] startup
+[0.708s] [ext: omni.ujitso.default-1.0.0] startup
+[0.712s] [ext: omni.gpu_foundation-0.0.0] startup
+[1.032s] [ext: carb.windowing.plugins-1.0.1] startup
+[1.032s] [ext: omni.kit.renderer.init-1.0.1] startup
+2026-11-12T16:50:57Z [1,108ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.71.05     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32853   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | 198e1a71.. |
+|     |                                  |        |     |            | c8        |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 5.15.0-78-generic
+| Processor: Intel(R) Xeon(R) Platinum 8470Q
+| Bare Metal Cores: 104 | Bare Metal Logical Cores: 208
+| Core Usage Quota: 25
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94208 | Free Memory: 81623
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+[2.165s] [ext: omni.kit.pipapi-0.0.0] startup
+[2.169s] [ext: omni.kit.pip_archive-0.0.0] startup
+[2.169s] [ext: isaacsim.pip.newton-0.6.0] startup
+[2.170s] [ext: omni.pip.compute-1.9.0] startup
+[2.171s] [ext: omni.isaac.core_archive-5.3.0] startup
+[2.171s] [ext: omni.kit.telemetry-0.5.2] startup
+[2.229s] [ext: omni.kit.loop-isaac-1.6.0] startup
+[2.232s] [ext: omni.kit.test-2.0.7] startup
+[2.348s] [ext: omni.materialx.libs-1.0.9] startup
+[2.362s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[2.362s] [ext: omni.usd.config-1.0.7] startup
+[2.370s] [ext: omni.usd.libs-1.0.3] startup
+[2.500s] [ext: omni.iray.libs-0.0.1] startup
+[2.506s] [ext: omni.mdl-57.0.3] startup
+[2.589s] [ext: omni.mdl.neuraylib-0.2.20] startup
+[2.591s] [ext: omni.kit.usd.mdl-1.1.9] startup
+[2.733s] [ext: omni.appwindow-1.2.2] startup
+[2.736s] [ext: omni.kit.renderer.core-1.2.2] startup
+2026-11-12T16:50:58Z [2,735ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-12T16:50:58Z [2,735ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[2.772s] [ext: omni.kit.renderer.capture-2.0.1] startup
+[2.774s] [ext: omni.kit.renderer.imgui-2.0.6] startup
+2026-11-12T16:50:58Z [2,760ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-12T16:50:58Z [2,760ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-11-12T16:50:58Z [2,761ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-12T16:50:58Z [2,761ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[2.950s] [ext: omni.ui-3.1.3] startup
+[2.962s] [ext: omni.kit.mainwindow-1.0.3] startup
+[2.964s] [ext: carb.audio-0.1.0] startup
+[2.969s] [ext: omni.uiaudio-1.0.0] startup
+[2.970s] [ext: omni.kit.uiapp-0.0.0] startup
+[2.970s] [ext: omni.usd.schema.metrics.assembler-110.1.0] startup
+[2.974s] [ext: omni.usd.schema.audio-0.0.1] startup
+[2.981s] [ext: omni.usd_resolver-1.0.0] startup
+[2.987s] [ext: omni.usd.core-1.8.3] startup
+[2.991s] [ext: omni.metropolis.schema-0.0.3] startup
+[2.992s] [ext: isaacsim.anim.robot.schema-0.1.1] startup
+[2.993s] [ext: omni.usd.schema.anim-0.0.1] startup
+[3.017s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[3.020s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[3.027s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[3.030s] [ext: omni.activity.core-1.0.3] startup
+[3.032s] [ext: omni.cubric-0.1.0] startup
+[3.032s] [ext: omni.graph.exec-0.9.6] startup
+[3.032s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[3.037s] [ext: usdrt.scenegraph-7.6.3] startup
+[3.072s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[3.080s] [ext: omni.inspect-1.0.2] startup
+[3.082s] [ext: omni.kit.actions.core-1.0.0] startup
+[3.084s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[3.086s] [ext: omni.kit.commands-1.5.0] startup
+[3.090s] [ext: omni.kit.exec.core-0.13.5] startup
+[3.092s] [ext: omni.kit.usd_undo-0.1.8] startup
+[3.092s] [ext: omni.kit.window.popup_dialog-2.0.25] startup
+[3.097s] [ext: omni.kit.widget.nucleus_connector-2.3.1] startup
+[3.101s] [ext: omni.timeline-1.1.0] startup
+[3.104s] [ext: omni.usd-1.15.2] startup
+[3.153s] [ext: omni.graph.core-3.1.2] startup
+[3.156s] [ext: omni.kit.notification_manager-1.0.11] startup
+[3.160s] [ext: isaacsim.core.deprecation_manager-0.4.2] startup
+[3.161s] [ext: isaacsim.replicator.agent.schema-0.1.1] startup
+[3.162s] [ext: isaacsim.robot.schema-6.3.6] startup
+[3.169s] [ext: isaacsim.robot_motion.schema-0.2.0] startup
+[3.170s] [ext: omni.anim.behavior.schema-110.1.0] startup
+[3.174s] [ext: omni.anim.graph.schema-110.1.1] startup
+[3.181s] [ext: omni.anim.navigation.schema-110.1.0] startup
+[3.189s] [ext: omni.behavior.tree.schema-110.1.0] startup
+[3.191s] [ext: omni.isaac.ml_archive-3.3.0] startup
+[3.191s] [ext: omni.kit.asset_converter-5.1.4] startup
+[3.206s] [ext: omni.pip.cloud-1.5.3] startup
+[3.210s] [ext: omni.usd.schema.flow-110.0.0] startup
+[3.211s] [ext: omni.usd.schema.mujoco-1.1.0] startup
+[3.213s] [ext: omni.usd.schema.newton-1.2.0] startup
+[3.215s] [ext: omni.usd.schema.omni_lens_distortion-1.0.0] startup
+[3.216s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[3.216s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[3.226s] [ext: omni.usd.schema.omniscripting-1.0.1] startup
+[3.232s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[3.236s] [ext: omni.usd.schema.physx-110.1.11] startup
+[3.276s] [ext: omni.usd.schema.render_settings.rtx-1.0.2] startup
+[3.281s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[3.281s] [ext: isaacsim.core.version-2.1.0] startup
+[3.282s] [ext: omni.kit.menu.core-1.2.0] startup
+[3.283s] [ext: omni.kit.menu.utils-2.2.3] startup
+[3.293s] [ext: isaacsim.app.about-2.3.0] startup
+[3.299s] [ext: isaacsim.asset.transformer-1.2.3] startup
+[3.304s] [ext: omni.scene.optimizer.core-110.1.0] startup
+[3.368s] [ext: isaacsim.asset.importer.utils-1.8.0] startup
+[3.372s] [ext: omni.convexdecomposition-110.1.11] startup
+[3.375s] [ext: omni.physics-110.1.11] startup
+[3.379s] [ext: omni.physx.gpu-110.1.11] startup
+[3.379s] [ext: omni.physx.foundation-110.1.11] startup
+[3.381s] [ext: omni.usdphysics-110.1.11] startup
+[3.383s] [ext: omni.physx.cooking-110.1.11] startup
+[3.386s] [ext: omni.physx-110.1.11] startup
+[3.399s] [ext: omni.physics.physx-110.1.11] startup
+[3.402s] [ext: isaacsim.asset.exporter.urdf-2.0.3] startup
+[3.414s] [ext: omni.kit.clipboard-1.1.1] startup
+[3.415s] [ext: omni.kit.usd.layers-2.6.1] startup
+[3.425s] [ext: omni.kit.widget.context_menu-1.4.0] startup
+[3.427s] [ext: omni.kit.context_menu-1.9.0] startup
+[3.429s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[3.431s] [ext: omni.kit.widget.nucleus_info-2.0.2] startup
+[3.432s] [ext: omni.kit.search_core-1.0.8] startup
+[3.433s] [ext: omni.kit.widget.path_field-2.0.13] startup
+[3.434s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[3.435s] [ext: omni.kit.widget.filebrowser-2.13.4] startup
+[3.444s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[3.448s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[3.449s] [ext: omni.kit.widget.search_delegate-1.0.9] startup
+[3.450s] [ext: omni.ui.scene-2.0.1] startup
+[3.456s] [ext: omni.kit.window.filepicker-2.15.5] startup
+[3.475s] [ext: omni.kit.window.file_importer-1.1.21] startup
+[3.477s] [ext: omni.kit.material.library-3.1.2] startup
+[3.485s] [ext: isaacsim.asset.transformer.rules-1.7.8] startup
+[3.500s] [ext: omni.usdex.libs-2.2.2] startup
+[3.511s] [ext: isaacsim.asset.importer.mjcf-3.10.0] startup
+[3.514s] [ext: isaacsim.asset.importer.urdf-3.11.0] startup
+[3.524s] [ext: omni.kit.primitive.mesh-1.1.0] startup
+[3.527s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[3.528s] [ext: omni.kit.stage_templates-2.0.2] startup
+[3.530s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[3.534s] [ext: omni.warp.core-1.13.0] startup
+[3.897s] [ext: isaacsim.core.experimental.utils-0.17.1] startup
+[3.899s] [ext: omni.physics.stageupdate-110.1.11] startup
+[3.903s] [ext: omni.physics.tensors-110.1.11] startup
+[3.909s] [ext: omni.physx.tensors-110.1.11] startup
+[3.915s] [ext: isaacsim.core.simulation_manager-1.15.4] startup
+2026-11-12T16:50:59Z [3,917ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-11-12T16:50:59Z [3,917ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+[3.935s] [ext: isaacsim.storage.native-1.9.2] startup
+[3.937s] [ext: omni.usd.metrics.assembler.physics-110.1.11] startup
+[3.940s] [ext: isaacsim.core.utils-4.1.6] startup
+[3.943s] [ext: isaacsim.core.prims-0.11.6] startup
+[5.697s] [ext: isaacsim.core.api-5.2.12] startup
+[5.709s] [ext: isaacsim.core.cloner-1.7.2] startup
+[5.711s] [ext: isaacsim.test.docstring-1.3.1] startup
+[5.716s] [ext: isaacsim.core.experimental.prims-1.8.8] startup
+[5.754s] [ext: isaacsim.core.experimental.primdata-0.3.2] startup
+[5.757s] [ext: omni.graph.tools-1.81.0] startup
+[5.792s] [ext: omni.graph-1.142.5] startup
+[5.857s] [ext: isaacsim.core.experimental.actuators-0.1.0] startup
+[9.609s] [ext: isaacsim.core.experimental.materials-0.7.0] startup
+[9.615s] [ext: isaacsim.core.experimental.objects-0.8.0] startup
+[9.717s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[9.721s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[9.723s] [ext: omni.index.libs-387500.3473.0] startup
+[9.723s] [ext: omni.index-1.0.1] startup
+[9.724s] [ext: omni.ujitso.client-0.0.0] startup
+[9.724s] [ext: omni.usd.schema.playback-1.0.0] startup
+[9.729s] [ext: omni.volume-0.5.2] startup
+[9.736s] [ext: omni.hydra.rtx-1.0.3] startup
+2026-11-12T16:51:05Z [9,739ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[9.782s] [ext: omni.kit.hydra_texture-1.6.0] startup
+[9.787s] [ext: omni.kit.raycast.query-1.2.0] startup
+[9.794s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[9.798s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[9.799s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[9.804s] [ext: omni.kit.widget.viewport-109.2.0] startup
+[9.810s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[9.812s] [ext: omni.kit.viewport.window-109.0.2] startup
+[9.837s] [ext: omni.kit.viewport.utility-2.0.1] startup
+[9.839s] [ext: isaacsim.core.rendering_manager-0.4.2] startup
+[9.876s] [ext: omni.graph.action_core-1.1.9] startup
+[9.879s] [ext: omni.graph.action_nodes_core-2.10.2] startup
+[9.882s] [ext: omni.graph.action_nodes-2.10.3] startup
+[9.933s] [ext: omni.graph.action-2.10.2] startup
+[9.935s] [ext: omni.graph.image.core-0.6.1] startup
+[9.936s] [ext: omni.graph.image.nodes-1.3.1] startup
+[9.937s] [ext: omni.graph.nodes_core-2.10.3] startup
+[9.944s] [ext: omni.graph.nodes-2.11.1] startup
+[9.952s] [ext: omni.kit.hotkeys.core-1.3.12] startup
+[9.954s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[9.958s] [ext: omni.kit.property.adapter.usd-1.0.5] startup
+[9.960s] [ext: omni.kit.widget.filter-1.1.5] startup
+[9.962s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[9.963s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[9.965s] [ext: omni.kit.window.file_exporter-1.0.36] startup
+[9.967s] [ext: omni.kit.widget.stage-4.3.0] startup
+[9.980s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[9.982s] [ext: omni.kit.window.file-2.0.10] startup
+[9.987s] [ext: omni.kit.window.content_browser-3.1.8] startup
+[10.003s] [ext: omni.kit.window.property-1.15.1] startup
+[10.020s] [ext: omni.kit.property.usd-4.8.1] startup
+[10.036s] [ext: omni.graph.scriptnode-2.10.2] startup
+[10.051s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[10.053s] [ext: omni.kit.widget.settings-2.0.0] startup
+[10.056s] [ext: omni.kit.window.preferences-1.8.3] startup
+[10.064s] [ext: omni.kit.viewport.menubar.core-107.2.2] startup
+[10.082s] [ext: omni.syntheticdata-0.6.15] startup
+[10.132s] [ext: omni.replicator.nv-1.1.1] startup
+[10.140s] [ext: omni.videoencoding-0.2.1] startup
+[10.142s] [ext: omni.replicator.core-1.13.25] startup
+2026-11-12T16:51:06Z [10,141ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-11-12T16:51:06Z [10,277ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[10.551s] [ext: isaacsim.core.nodes-5.10.4] startup
+[10.611s] [ext: isaacsim.core.throttling-2.3.3] startup
+[10.613s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[10.615s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[10.642s] [ext: omni.kit.window.extensions-1.5.7] startup
+[10.651s] [ext: isaacsim.gui.components-1.8.4] startup
+[10.658s] [ext: isaacsim.robot.surface_gripper-3.6.1] startup
+[10.677s] [ext: isaacsim.robot.manipulators-3.4.4] startup
+[10.696s] [ext: isaacsim.robot_motion.lula-4.1.2] startup
+[10.706s] [ext: isaacsim.robot_motion.motion_generation-8.2.8] startup
+[10.720s] [ext: isaacsim.cortex.framework-1.0.17] startup
+[10.723s] [ext: isaacsim.cortex.behaviors-2.0.16] startup
+[10.726s] [ext: isaacsim.examples.base-1.3.1] startup
+[10.728s] [ext: omni.kit.widget.zoombar-1.0.7] startup
+[10.730s] [ext: omni.kit.browser.core-2.3.18] startup
+[10.735s] [ext: omni.kit.browser.folder.core-2.0.2] startup
+[10.742s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[10.743s] [ext: omni.kit.window.stage-2.6.1] startup
+[10.748s] [ext: omni.kit.menu.stage-1.2.7] startup
+[10.751s] [ext: omni.kit.usd.collect-3.0.5] startup
+[10.755s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[10.756s] [ext: omni.kit.tool.collect-2.2.19] startup
+[10.759s] [ext: isaacsim.examples.browser-0.3.1] startup
+[10.763s] [ext: omni.kit.search.files-1.0.4] startup
+[10.764s] [ext: omni.kit.widget.calendar-1.0.9] startup
+[10.766s] [ext: omni.kit.widget.extended_searchfield-1.0.31] startup
+[10.778s] [ext: omni.simready.content.browser-0.3.7] startup
+[10.941s] [ext: isaacsim.gui.content_browser-0.4.2] startup
+[10.946s] [ext: omni.kit.selection-0.1.6] startup
+[10.948s] [ext: isaacsim.gui.menu-2.10.5] startup
+[10.961s] [ext: isaacsim.gui.property-1.6.2] startup
+[10.972s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[10.979s] [ext: omni.kit.viewport.menubar.display-107.1.3] startup
+[10.982s] [ext: isaacsim.gui.sensors.icon-2.2.0] startup
+[10.986s] [ext: omni.behavior.scripting.core-110.1.0] startup
+[10.991s] [ext: isaacsim.replicator.behavior-1.5.3] startup
+[10.992s] [ext: isaacsim.replicator.experimental.domain_randomization-1.2.4] startup
+[11.022s] [ext: isaacsim.replicator.domain_randomization-1.2.1] startup
+[11.160s] [ext: isaacsim.replicator.writers-1.5.3] startup
+[11.202s] [ext: isaacsim.robot.experimental.wheeled_robots-0.2.9] startup
+[11.238s] [ext: isaacsim.robot.policy.examples-5.2.11] startup
+[11.271s] [ext: isaacsim.robot.wheeled_robots-5.2.3] startup
+[11.277s] [ext: isaacsim.robot.wheeled_robots.nodes-0.1.2] startup
+[11.313s] [ext: isaacsim.robot_motion.experimental.motion_generation-6.1.2] startup
+[11.332s] [ext: isaacsim.robot_motion.cumotion-1.3.0] startup
+[11.353s] [ext: omni.kit.numpy.common-0.1.3] startup
+[11.356s] [ext: isaacsim.sensors.camera-1.7.8] startup
+[11.414s] [ext: isaacsim.sensors.experimental.physics-3.0.1] startup
+[11.426s] [ext: omni.sensors.net-1.0.1] startup
+[11.433s] [ext: omni.sensors.nv.common-3.0.0] startup
+[11.450s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[11.454s] [ext: omni.sensors.nv.acoustic-3.0.0] startup
+[11.458s] [ext: omni.sensors.nv.ids-2.0.1] startup
+[11.461s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[11.467s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[11.472s] [ext: isaacsim.sensors.experimental.rtx-1.4.3] startup
+[11.916s] [ext: isaacsim.sensors.physics.nodes-1.5.2] startup
+[11.926s] [ext: isaacsim.util.debug_draw-3.2.2] startup
+[11.935s] [ext: isaacsim.sensors.physx-2.5.4] startup
+[11.947s] [ext: isaacsim.sensors.rtx-15.17.0] startup
+[11.964s] [ext: isaacsim.simulation_app-2.18.3] startup
+[11.965s] [ext: omni.anim.curve.core-1.6.0] startup
+[12.025s] [ext: omni.graph.ui_nodes-2.10.5] startup
+[12.091s] [ext: omni.hydra.scene_api-0.1.3] startup
+[12.098s] [ext: omni.kit.manipulator.camera-110.0.0] startup
+[12.107s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[12.109s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[12.118s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[12.129s] [ext: omni.kit.manipulator.tool.snap-1.5.14] startup
+[12.135s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[12.139s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[12.149s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[12.151s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[12.151s] [ext: omni.kit.manipulator.selection-109.0.1] startup
+[12.153s] [ext: omni.kit.menu.create-2.0.2] startup
+[12.156s] [ext: omni.kit.property.audio-1.0.16] startup
+[12.162s] [ext: omni.kit.property.camera-1.0.14] startup
+[12.164s] [ext: omni.kit.property.geometry-2.1.2] startup
+[12.169s] [ext: omni.kit.property.light-1.0.14] startup
+2026-11-12T16:51:08Z [12,192ms] [Warning] [omni.usd] Encountered USD Warnings but USD Diagnostics are currently muted. To view USD Warnings, please set the '/persistent/app/usd/muteUsdDiagnostics' setting to false in Preferences page.
+[12.230s] [ext: omni.kit.property.material-1.14.2] startup
+[12.239s] [ext: omni.kit.property.render-1.2.2] startup
+[12.241s] [ext: omni.kit.property.transform-1.6.9] startup
+[12.247s] [ext: omni.kit.property.bundle-1.5.1] startup
+[12.250s] [ext: omni.kit.usdz_export-1.1.0] startup
+[12.254s] [ext: omni.kit.tool.asset_importer-5.2.0] startup
+[12.262s] [ext: omni.kit.ui.actions-1.0.5] startup
+[12.265s] [ext: omni.kit.viewport.menubar.camera-107.0.10] startup
+[12.273s] [ext: omni.kit.viewport.menubar.lighting-107.3.2] startup
+[12.278s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[12.281s] [ext: omni.kit.viewport.menubar.settings-110.0.1] startup
+[12.287s] [ext: omni.kit.window.console-1.1.8] startup
+[12.293s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[12.297s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[12.301s] [ext: omni.ocio-0.1.1] startup
+[12.302s] [ext: omni.physx.commands-110.1.11] startup
+[12.308s] [ext: omni.replicator.replicator_yaml-2.0.12] startup
+[12.327s] [ext: omni.rtx.window.settings-0.8.0] startup
+[12.334s] [ext: omni.rtx.settings.core-0.7.0] startup
+[12.348s] [ext: omni.usd.metrics.assembler.ui-110.1.1] startup
+[12.360s] [ext: semantics.schema.editor-2.0.2] startup
+[12.364s] [ext: semantics.schema.property-2.0.1] startup
+[12.367s] [ext: omni.kit.menu.common-2.0.2] startup
+[12.369s] [ext: isaacsim.exp.base-6.0.0] startup
+[12.369s] [ext: isaacsim.exp.base.python-6.0.0] startup
+[12.373s] Simulation App Starting
+2026-11-12T16:51:08Z [12,461ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+2026-11-12T16:51:08Z [12,461ms] [Warning] [carb.audio.output] failed to retrieve the capabilities for device 0 {result = eDeviceLost (2)}
+2026-11-12T16:51:08Z [12,461ms] [Warning] [carb.audio.context] failed to set the requested output during context creation.  Using a null streamer instead {result = eDeviceLost (2)}
+[14.762s] Simulation App Startup Complete
+[14.778s] app ready
+Starting kit application with the following args:  ['/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=4', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=4', '--portable', '--no-window', '--/app/window/hideUi=1', '--allow-root']
+Passing the following args to the base kit application:  ['--config', '/root/autodl-tmp/vla-project/configs/mycobot-collection-advanced-yellow.json', '--shape', 'cube', '--split', 'train', '--appearance', 'everyday', '--seed', '640000', '--output', '/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes', '--min-free-gb', '7', '--replay-manifest', '/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/cube.json']
+Warp 1.13.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.13.0
+EPISODE_START train cube 640000
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.021713638678193092, -0.128730908036232, 0.010999995283782482]
+PHASE descend 3.4 [0.02168937586247921, -0.12395571172237396, 0.010997806675732136]
+PHASE close 4.2 [0.022158972918987274, -0.12873299419879913, 0.011812051758170128]
+PHASE lift 5.8 [0.013840531930327415, -0.12768545746803284, 0.07930007576942444]
+PHASE transfer_via 6.8 [0.02124834433197975, -0.17131789028644562, 0.07893317192792892]
+PHASE transfer_via 7.2 [0.05431037396192551, -0.1623503863811493, 0.07894662767648697]
+PHASE transfer_via 7.6 [0.085002601146698, -0.14703094959259033, 0.07897812873125076]
+PHASE transfer_via 8.0 [0.11210331320762634, -0.12599262595176697, 0.0790185034275055]
+PHASE transfer_via 8.4 [0.13455888628959656, -0.10006216168403625, 0.0790652483701706]
+PHASE transfer 8.8 [0.13732033967971802, -0.10197895020246506, 0.0790252536535263]
+OBJECT_VALIDATION {'max_lift_m': 0.0766734853386879, 'final_object_m': [0.13713723421096802, -0.1019522175192833, 0.03720568120479584], 'min_object_workspace_clearance_m': -0.013075202979264913}
+EPISODE_TIMING 640000 90 {'physics': 38.655, 'capture': 7.485, 'write': 0.707} total 53.235
+EPISODE_RESULT stalled_place /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640000-b11d3467
+EPISODE_START train cube 640001
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.032422322779893875, 0.1340610235929489, 0.010999954305589199]
+PHASE descend 3.6 [0.032539404928684235, 0.12272918969392776, 0.011118652299046516]
+PHASE close 4.4 [0.03220609575510025, 0.1332446187734604, 0.010957031510770321]
+PHASE lift 6.4 [0.03223903477191925, 0.13328474760055542, 0.055205464363098145]
+PHASE transfer 7.6 [0.12738406658172607, 0.12410835921764374, 0.05487370863556862]
+PHASE place 8.4 [0.1272817850112915, 0.12390954792499542, 0.013164355419576168]
+PHASE release 9.2 [0.12751837074756622, 0.12608595192432404, 0.010999995283782482]
+OBJECT_VALIDATION {'max_lift_m': 0.060702890157699585, 'final_object_m': [0.12751831114292145, 0.12608595192432404, 0.010999995283782482], 'min_object_workspace_clearance_m': -0.005582206047506463}
+EPISODE_TIMING 640001 50 {'physics': 20.485, 'capture': 3.925, 'write': 0.372} total 28.43
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640001-d6a5be10
+EPISODE_START train cube 640020
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 0.8 [0.13152438402175903, 0.0017741457559168339, 0.010999954305589199]
+PHASE descend 2.0 [0.14128218591213226, -0.007740010041743517, 0.010999943129718304]
+PHASE close 2.8 [0.14327025413513184, 0.0017833658494055271, 0.010986531153321266]
+PHASE lift 4.6 [0.1429109424352646, 0.0016742820153012872, 0.05501015484333038]
+PHASE transfer_via 5.4 [0.18618495762348175, 0.002418224001303315, 0.05460822954773903]
+PHASE transfer_via 5.6 [0.18622814118862152, -0.0026145766023546457, 0.054578788578510284]
+PHASE transfer 6.0 [0.19899024069309235, -0.0028173341415822506, 0.05440928786993027]
+PHASE place 6.8 [0.19880831241607666, -0.0028781818691641092, 0.012653974816203117]
+PHASE release 7.6 [0.19823822379112244, 0.00025502018979750574, 0.010999957099556923]
+OBJECT_VALIDATION {'max_lift_m': 0.0576648935675621, 'final_object_m': [0.19823817908763885, 0.00025517147150821984, 0.010999957099556923], 'min_object_workspace_clearance_m': -0.0023937387058851345}
+EPISODE_TIMING 640020 42 {'physics': 17.661, 'capture': 3.586, 'write': 0.309} total 24.927
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640020-509ba0ca
+EPISODE_START train cube 640026
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 0.6 [0.17938517034053802, -0.032320134341716766, 0.010999954305589199]
+PHASE descend 1.6 [0.17938528954982758, -0.0323200449347496, 0.010999954305589199]
+PHASE close 2.4 [0.18047872185707092, -0.030635474249720573, 0.011078367941081524]
+PHASE lift 3.6 [0.17936664819717407, -0.0307676550000906, 0.054990336298942566]
+PHASE transfer_via 3.8 [0.172241672873497, -0.029485374689102173, 0.05507834628224373]
+PHASE transfer_via 4.4 [0.16095930337905884, -0.06744031608104706, 0.05496792867779732]
+PHASE transfer_via 5.0 [0.14137810468673706, -0.10198180377483368, 0.0548575334250927]
+PHASE transfer_via 5.6 [0.1144738718867302, -0.1312665492296219, 0.05476462095975876]
+PHASE transfer_via 6.2 [0.0816333219408989, -0.15372687578201294, 0.05469799414277077]
+PHASE transfer_via 6.6 [0.04610975831747055, -0.16714465618133545, 0.05450809746980667]
+PHASE transfer_via 7.0 [0.0074060470797121525, -0.17295236885547638, 0.054441627115011215]
+PHASE transfer 7.4 [0.004786947276443243, -0.15581190586090088, 0.0548102892935276]
+PHASE place 8.8 [0.004460237920284271, -0.15575218200683594, 0.01545027270913124]
+PHASE release 9.6 [0.004809223115444183, -0.15314945578575134, 0.011000006459653378]
+OBJECT_VALIDATION {'max_lift_m': 0.047041334211826324, 'final_object_m': [0.004809169098734856, -0.15314948558807373, 0.011000006459653378], 'min_object_workspace_clearance_m': -0.002371073292706097}
+EPISODE_TIMING 640026 52 {'physics': 22.801, 'capture': 4.622, 'write': 0.402} total 31.378
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640026-e1265c8f
+EPISODE_START train cube 640035
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 0.8 [0.20387642085552216, 0.018147554248571396, 0.010999954305589199]
+PHASE descend 1.6 [0.2038765549659729, 0.018147647380828857, 0.010999954305589199]
+PHASE close 2.4 [0.20458640158176422, 0.01977292075753212, 0.011061092838644981]
+PHASE lift 3.4 [0.2037433236837387, 0.0194393303245306, 0.0549747571349144]
+PHASE transfer 6.4 [0.043343834578990936, -0.15734776854515076, 0.054968561977148056]
+PHASE place 7.6 [0.04243558272719383, -0.15748149156570435, 0.0143436873331666]
+PHASE release 8.4 [0.043269313871860504, -0.15526796877384186, 0.011000004597008228]
+OBJECT_VALIDATION {'max_lift_m': 0.04469669982790947, 'final_object_m': [0.043269265443086624, -0.15526799857616425, 0.011000004597008228], 'min_object_workspace_clearance_m': -0.007438584020108774}
+EPISODE_TIMING 640035 46 {'physics': 18.816, 'capture': 3.549, 'write': 0.337} total 25.983
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640035-f54d3504
+EPISODE_START train cube 640037
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.4 [0.09302497655153275, 0.20193758606910706, 0.010999954305589199]
+PHASE descend 3.2 [0.09298244118690491, 0.2017275094985962, 0.010999995283782482]
+PHASE close 4.0 [0.09286902099847794, 0.20161208510398865, 0.011117443442344666]
+PHASE lift 5.2 [0.09261500835418701, 0.20144271850585938, 0.055027641355991364]
+PHASE transfer_via 6.0 [0.07297069579362869, 0.15865686535835266, 0.05576531961560249]
+PHASE transfer_via 6.6 [0.10941470414400101, 0.1359618604183197, 0.05575598403811455]
+PHASE transfer_via 7.2 [0.13919411599636078, 0.10505214333534241, 0.05572604387998581]
+PHASE transfer_via 7.8 [0.16048398613929749, 0.06778593361377716, 0.05566979944705963]
+PHASE transfer_via 8.4 [0.17197872698307037, 0.026396479457616806, 0.055584292858839035]
+PHASE transfer_via 9.0 [0.1729516088962555, -0.016635475680232048, 0.055471211671829224]
+PHASE transfer_via 9.6 [0.16330033540725708, -0.05870973318815231, 0.05534069240093231]
+PHASE transfer_via 10.2 [0.14356668293476105, -0.09724170714616776, 0.05521107092499733]
+PHASE transfer_via 10.8 [0.11492534726858139, -0.12981604039669037, 0.0551011860370636]
+PHASE transfer_via 11.4 [0.07912924885749817, -0.1543581783771515, 0.05502435564994812]
+PHASE transfer_via 12.0 [0.03839588910341263, -0.1692967414855957, 0.05498287081718445]
+PHASE transfer 12.4 [0.03583056479692459, -0.15791982412338257, 0.055099230259656906]
+PHASE place 13.6 [0.03541234880685806, -0.15785828232765198, 0.015014932490885258]
+PHASE release 14.4 [0.03575339913368225, -0.15532803535461426, 0.011000003665685654]
+OBJECT_VALIDATION {'max_lift_m': 0.05509692430496216, 'final_object_m': [0.03575334697961807, -0.15532805025577545, 0.011000003665685654], 'min_object_workspace_clearance_m': -0.006475070892549756}
+EPISODE_TIMING 640037 76 {'physics': 31.193, 'capture': 6.148, 'write': 0.587} total 42.385
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640037-a87c1666
+EPISODE_START train cube 640040
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.8 [0.05124025419354439, 0.12391097843647003, 0.010999954305589199]
+PHASE descend 3.4 [0.05184121057391167, 0.11254818737506866, 0.011120796203613281]
+PHASE close 4.2 [0.05168991908431053, 0.1232181116938591, 0.010975291952490807]
+PHASE lift 6.2 [0.051683876663446426, 0.12311480194330215, 0.05522849038243294]
+PHASE transfer_via 7.0 [0.06711659580469131, 0.16075682640075684, 0.05493403971195221]
+PHASE transfer_via 7.6 [0.10579018294811249, 0.1384907215833664, 0.054914213716983795]
+PHASE transfer_via 8.2 [0.13752196729183197, 0.10712996125221252, 0.05488716810941696]
+PHASE transfer 8.6 [0.12993471324443817, 0.10117313265800476, 0.054986000061035156]
+PHASE place 9.4 [0.129805326461792, 0.10092929750680923, 0.013255871832370758]
+PHASE release 10.2 [0.130014106631279, 0.10310140997171402, 0.010999994352459908]
+OBJECT_VALIDATION {'max_lift_m': 0.06089107692241669, 'final_object_m': [0.13001403212547302, 0.10310143977403641, 0.010999994352459908], 'min_object_workspace_clearance_m': -0.0075793536656160315}
+EPISODE_TIMING 640040 55 {'physics': 21.567, 'capture': 4.116, 'write': 0.446} total 29.919
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640040-4222b71d
+EPISODE_START train cube 640049
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.6 [0.044667378067970276, 0.21726293861865997, 0.010999954305589199]
+PHASE descend 3.4 [0.04471764713525772, 0.21687759459018707, 0.011000002734363079]
+PHASE close 4.2 [0.04459987208247185, 0.21695713698863983, 0.011126682162284851]
+PHASE lift 5.4 [0.04456496611237526, 0.2167006880044937, 0.05503042787313461]
+PHASE transfer 8.4 [0.1783377230167389, 0.008975476957857609, 0.05545278638601303]
+PHASE place 9.2 [0.17817436158657074, 0.008912402205169201, 0.013691031374037266]
+PHASE release 10.0 [0.178695410490036, 0.01115425769239664, 0.011000004597008228]
+OBJECT_VALIDATION {'max_lift_m': 0.047329675406217575, 'final_object_m': [0.17869539558887482, 0.011154376901686192, 0.011000039055943489], 'min_object_workspace_clearance_m': -0.005867115100768788}
+EPISODE_TIMING 640049 54 {'physics': 23.182, 'capture': 4.535, 'write': 0.414} total 31.836
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640049-e82bc3bf
+EPISODE_START train cube 640057
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 0.8 [0.12272720038890839, 0.04936550185084343, 0.010999954305589199]
+PHASE descend 2.2 [0.12517258524894714, 0.042573388665914536, 0.011005526408553123]
+PHASE close 3.0 [0.12839245796203613, 0.049398764967918396, 0.010989824309945107]
+PHASE lift 4.8 [0.1279601901769638, 0.049165695905685425, 0.055074118077754974]
+PHASE transfer_via 5.6 [0.16736705601215363, 0.06520023196935654, 0.05470820143818855]
+PHASE transfer_via 6.0 [0.17684076726436615, 0.031803011894226074, 0.054550305008888245]
+PHASE transfer_via 6.6 [0.17990122735500336, -0.006401773542165756, 0.05456220731139183]
+PHASE transfer_via 7.2 [0.17467385530471802, -0.04268158972263336, 0.05447862669825554]
+PHASE transfer_via 7.8 [0.16194632649421692, -0.07713760435581207, 0.054391633719205856]
+PHASE transfer 8.2 [0.1711438000202179, -0.08174191415309906, 0.054259106516838074]
+PHASE place 9.0 [0.170100599527359, -0.08164095133543015, 0.012070123106241226]
+PHASE release 9.8 [0.16984696686267853, -0.07927349209785461, 0.010999953374266624]
+OBJECT_VALIDATION {'max_lift_m': 0.05814486742019653, 'final_object_m': [0.16984714567661285, -0.07927343994379044, 0.010999953374266624], 'min_object_workspace_clearance_m': -0.0033485836297405536}
+EPISODE_TIMING 640057 53 {'physics': 21.807, 'capture': 4.34, 'write': 0.402} total 30.248
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640057-2043ebb7
+EPISODE_START train cube 640058
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 3.0 [0.006329196039587259, 0.22471126914024353, 0.010999954305589199]
+PHASE descend 3.8 [0.006342920009046793, 0.2244209349155426, 0.010999998077750206]
+PHASE close 4.6 [0.005983349867165089, 0.22452367842197418, 0.011133082211017609]
+PHASE lift 5.8 [0.006193871609866619, 0.224223792552948, 0.05501319095492363]
+PHASE transfer_via 6.6 [0.004868661053478718, 0.1747492104768753, 0.05575786158442497]
+PHASE transfer_via 7.0 [0.043830908834934235, 0.16894565522670746, 0.05569465830922127]
+PHASE transfer_via 7.6 [0.08409564197063446, 0.1527189165353775, 0.055778827518224716]
+PHASE transfer_via 8.2 [0.11758836358785629, 0.12841810286045074, 0.055767327547073364]
+PHASE transfer_via 8.8 [0.14438462257385254, 0.09691381454467773, 0.05573410913348198]
+PHASE transfer_via 9.4 [0.1629708707332611, 0.0599612221121788, 0.05567513778805733]
+PHASE transfer_via 10.0 [0.1722845882177353, 0.01961580477654934, 0.05558816343545914]
+PHASE transfer_via 10.6 [0.17177219688892365, -0.021875660866498947, 0.05547548457980156]
+PHASE transfer_via 11.2 [0.1614229381084442, -0.062180399894714355, 0.05534802004694939]
+PHASE transfer_via 11.8 [0.14178162813186646, -0.09899448603391647, 0.05522248148918152]
+PHASE transfer_via 12.4 [0.11393722891807556, -0.13017171621322632, 0.055116523057222366]
+PHASE transfer_via 13.0 [0.0794726237654686, -0.15386730432510376, 0.05504135414958]
+PHASE transfer 13.4 [0.08189254254102707, -0.1586025357246399, 0.05498073995113373]
+PHASE place 14.4 [0.08180209249258041, -0.15850049257278442, 0.014579003676772118]
+PHASE release 15.2 [0.08263189345598221, -0.15621772408485413, 0.010999955236911774]
+OBJECT_VALIDATION {'max_lift_m': 0.054040148854255676, 'final_object_m': [0.08263202011585236, -0.15621763467788696, 0.010999955236911774], 'min_object_workspace_clearance_m': -0.006922584883262167}
+EPISODE_TIMING 640058 80 {'physics': 33.033, 'capture': 6.505, 'write': 0.638} total 44.565
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640058-261499aa
+EPISODE_START train cube 640062
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.06894046813249588, -0.16306838393211365, 0.010999954305589199]
+PHASE descend 3.0 [0.06982820481061935, -0.16310495138168335, 0.011000005528330803]
+PHASE close 3.8 [0.07053818553686142, -0.16256020963191986, 0.010981506668031216]
+PHASE lift 4.8 [0.07015576958656311, -0.1620432585477829, 0.054945677518844604]
+PHASE transfer 7.0 [0.17168714106082916, 0.0298141036182642, 0.05552619695663452]
+PHASE place 7.8 [0.17154905200004578, 0.02971157245337963, 0.013749797828495502]
+PHASE release 8.6 [0.17175933718681335, 0.03179703280329704, 0.010999946855008602]
+OBJECT_VALIDATION {'max_lift_m': 0.0447809211909771, 'final_object_m': [0.1717594414949417, 0.031797152012586594, 0.010999946855008602], 'min_object_workspace_clearance_m': -0.0007465633118243081}
+EPISODE_TIMING 640062 47 {'physics': 19.663, 'capture': 3.748, 'write': 0.354} total 27.055
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640062-acdbec1d
+EPISODE_START train cube 640068
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.0 [0.11718712002038956, 0.06554622948169708, 0.01099995244294405]
+PHASE descend 2.4 [0.12272587418556213, 0.05920274555683136, 0.011003628373146057]
+PHASE close 3.2 [0.1292632520198822, 0.06671500951051712, 0.011092297732830048]
+PHASE lift 5.0 [0.12875722348690033, 0.06579684466123581, 0.054746322333812714]
+PHASE transfer_via 5.8 [0.1640826016664505, 0.08573664724826813, 0.05439748615026474]
+PHASE transfer_via 6.4 [0.1787678450345993, 0.05138428881764412, 0.05432815104722977]
+PHASE transfer_via 7.0 [0.18575479090213776, 0.014639359898865223, 0.054256364703178406]
+PHASE transfer_via 7.6 [0.1847062110900879, -0.022818030789494514, 0.054175227880477905]
+PHASE transfer_via 8.2 [0.17564021050930023, -0.05926799774169922, 0.05408783257007599]
+PHASE transfer 8.6 [0.16160409152507782, -0.05406856909394264, 0.05426005274057388]
+PHASE place 9.6 [0.16036191582679749, -0.05411272495985031, 0.015199113637208939]
+PHASE release 10.4 [0.16054265201091766, -0.051669009029865265, 0.010999956168234348]
+OBJECT_VALIDATION {'max_lift_m': 0.059035319834947586, 'final_object_m': [0.1605427861213684, -0.051668930798769, 0.010999956168234348], 'min_object_workspace_clearance_m': -0.003816386968903865}
+EPISODE_TIMING 640068 56 {'physics': 25.179, 'capture': 4.923, 'write': 0.431} total 34.545
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640068-65803beb
+EPISODE_START train cube 640069
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.0 [0.11402811855077744, 0.0743018090724945, 0.01099995244294405]
+PHASE descend 2.6 [0.11722391098737717, 0.06554706394672394, 0.010995143093168736]
+PHASE close 3.4 [0.11748029291629791, 0.0739174410700798, 0.010973473079502583]
+PHASE lift 5.2 [0.11721964925527573, 0.07393039762973785, 0.05521604046225548]
+PHASE transfer_via 5.8 [0.14958621561527252, 0.09520412981510162, 0.05489741638302803]
+PHASE transfer_via 6.4 [0.16692081093788147, 0.060954440385103226, 0.05483056604862213]
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1794502945.542548   49367 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1794502945.542590   49367 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+2026-11-12T17:02:24Z [Info] [carb] Logging to file: /root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/logs/Kit/Isaac-Sim Python/6.0/kit_20261113_010224.log
+[0.095s] [ext: omni.assets.plugins-0.0.0] startup
+[0.096s] [ext: omni.blobkey-1.1.2] startup
+[0.097s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.653s] [ext: omni.client.lib-1.1.1] startup
+[0.668s] [ext: omni.client-1.3.0] startup
+[0.672s] [ext: omni.protobuf.lib-1.0.0] startup
+[0.674s] [ext: omni.grpc.lib-1.0.0] startup
+[0.679s] [ext: omni.metrics.core-0.0.3] startup
+[0.679s] [ext: omni.datastore-0.0.0] startup
+[0.680s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.683s] [ext: omni.hsscclient-1.1.4] startup
+[0.684s] [ext: omni.stats-1.0.1] startup
+[0.685s] [ext: omni.ujitso.default-1.0.0] startup
+[0.689s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.984s] [ext: carb.windowing.plugins-1.0.1] startup
+[0.985s] [ext: omni.kit.renderer.init-1.0.1] startup
+2026-11-12T17:02:25Z [1,087ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.71.05     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32853   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | 198e1a71.. |
+|     |                                  |        |     |            | c8        |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 5.15.0-78-generic
+| Processor: Intel(R) Xeon(R) Platinum 8470Q
+| Bare Metal Cores: 104 | Bare Metal Logical Cores: 208
+| Core Usage Quota: 25
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 94208 | Free Memory: 80752
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+[2.067s] [ext: omni.kit.pipapi-0.0.0] startup
+[2.070s] [ext: omni.kit.pip_archive-0.0.0] startup
+[2.071s] [ext: isaacsim.pip.newton-0.6.0] startup
+[2.071s] [ext: omni.pip.compute-1.9.0] startup
+[2.071s] [ext: omni.isaac.core_archive-5.3.0] startup
+[2.072s] [ext: omni.kit.telemetry-0.5.2] startup
+[2.117s] [ext: omni.kit.loop-isaac-1.6.0] startup
+[2.119s] [ext: omni.kit.test-2.0.7] startup
+[2.199s] [ext: omni.materialx.libs-1.0.9] startup
+[2.208s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[2.209s] [ext: omni.usd.config-1.0.7] startup
+[2.214s] [ext: omni.usd.libs-1.0.3] startup
+[2.316s] [ext: omni.iray.libs-0.0.1] startup
+[2.321s] [ext: omni.mdl-57.0.3] startup
+[2.404s] [ext: omni.mdl.neuraylib-0.2.20] startup
+[2.407s] [ext: omni.kit.usd.mdl-1.1.9] startup
+[2.545s] [ext: omni.appwindow-1.2.2] startup
+[2.548s] [ext: omni.kit.renderer.core-1.2.2] startup
+2026-11-12T17:02:27Z [2,545ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-12T17:02:27Z [2,545ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[2.583s] [ext: omni.kit.renderer.capture-2.0.1] startup
+[2.586s] [ext: omni.kit.renderer.imgui-2.0.6] startup
+2026-11-12T17:02:27Z [2,570ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-12T17:02:27Z [2,570ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-11-12T17:02:27Z [2,571ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-12T17:02:27Z [2,571ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[2.704s] [ext: omni.ui-3.1.3] startup
+[2.716s] [ext: omni.kit.mainwindow-1.0.3] startup
+[2.718s] [ext: carb.audio-0.1.0] startup
+[2.723s] [ext: omni.uiaudio-1.0.0] startup
+[2.724s] [ext: omni.kit.uiapp-0.0.0] startup
+[2.724s] [ext: omni.usd.schema.metrics.assembler-110.1.0] startup
+[2.728s] [ext: omni.usd.schema.audio-0.0.1] startup
+[2.732s] [ext: omni.usd_resolver-1.0.0] startup
+[2.735s] [ext: omni.usd.core-1.8.3] startup
+[2.739s] [ext: omni.metropolis.schema-0.0.3] startup
+[2.740s] [ext: isaacsim.anim.robot.schema-0.1.1] startup
+[2.741s] [ext: omni.usd.schema.anim-0.0.1] startup
+[2.764s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[2.767s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[2.774s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[2.776s] [ext: omni.activity.core-1.0.3] startup
+[2.778s] [ext: omni.cubric-0.1.0] startup
+[2.778s] [ext: omni.graph.exec-0.9.6] startup
+[2.778s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[2.782s] [ext: usdrt.scenegraph-7.6.3] startup
+[2.818s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[2.825s] [ext: omni.inspect-1.0.2] startup
+[2.827s] [ext: omni.kit.actions.core-1.0.0] startup
+[2.829s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[2.831s] [ext: omni.kit.commands-1.5.0] startup
+[2.835s] [ext: omni.kit.exec.core-0.13.5] startup
+[2.837s] [ext: omni.kit.usd_undo-0.1.8] startup
+[2.838s] [ext: omni.kit.window.popup_dialog-2.0.25] startup
+[2.842s] [ext: omni.kit.widget.nucleus_connector-2.3.1] startup
+[2.848s] [ext: omni.timeline-1.1.0] startup
+[2.851s] [ext: omni.usd-1.15.2] startup
+[2.900s] [ext: omni.graph.core-3.1.2] startup
+[2.903s] [ext: omni.kit.notification_manager-1.0.11] startup
+[2.905s] [ext: isaacsim.core.deprecation_manager-0.4.2] startup
+[2.906s] [ext: isaacsim.replicator.agent.schema-0.1.1] startup
+[2.907s] [ext: isaacsim.robot.schema-6.3.6] startup
+[2.914s] [ext: isaacsim.robot_motion.schema-0.2.0] startup
+[2.915s] [ext: omni.anim.behavior.schema-110.1.0] startup
+[2.919s] [ext: omni.anim.graph.schema-110.1.1] startup
+[2.926s] [ext: omni.anim.navigation.schema-110.1.0] startup
+[2.930s] [ext: omni.behavior.tree.schema-110.1.0] startup
+[2.931s] [ext: omni.isaac.ml_archive-3.3.0] startup
+[2.931s] [ext: omni.kit.asset_converter-5.1.4] startup
+[2.946s] [ext: omni.pip.cloud-1.5.3] startup
+[2.949s] [ext: omni.usd.schema.flow-110.0.0] startup
+[2.950s] [ext: omni.usd.schema.mujoco-1.1.0] startup
+[2.950s] [ext: omni.usd.schema.newton-1.2.0] startup
+[2.951s] [ext: omni.usd.schema.omni_lens_distortion-1.0.0] startup
+[2.952s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[2.952s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[2.962s] [ext: omni.usd.schema.omniscripting-1.0.1] startup
+[2.968s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[2.972s] [ext: omni.usd.schema.physx-110.1.11] startup
+[3.011s] [ext: omni.usd.schema.render_settings.rtx-1.0.2] startup
+[3.016s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[3.016s] [ext: isaacsim.core.version-2.1.0] startup
+[3.017s] [ext: omni.kit.menu.core-1.2.0] startup
+[3.018s] [ext: omni.kit.menu.utils-2.2.3] startup
+[3.027s] [ext: isaacsim.app.about-2.3.0] startup
+[3.034s] [ext: isaacsim.asset.transformer-1.2.3] startup
+[3.038s] [ext: omni.scene.optimizer.core-110.1.0] startup
+[3.101s] [ext: isaacsim.asset.importer.utils-1.8.0] startup
+[3.104s] [ext: omni.convexdecomposition-110.1.11] startup
+[3.107s] [ext: omni.physics-110.1.11] startup
+[3.111s] [ext: omni.physx.gpu-110.1.11] startup
+[3.111s] [ext: omni.physx.foundation-110.1.11] startup
+[3.113s] [ext: omni.usdphysics-110.1.11] startup
+[3.115s] [ext: omni.physx.cooking-110.1.11] startup
+[3.118s] [ext: omni.physx-110.1.11] startup
+[3.131s] [ext: omni.physics.physx-110.1.11] startup
+[3.133s] [ext: isaacsim.asset.exporter.urdf-2.0.3] startup
+[3.145s] [ext: omni.kit.clipboard-1.1.1] startup
+[3.146s] [ext: omni.kit.usd.layers-2.6.1] startup
+[3.156s] [ext: omni.kit.widget.context_menu-1.4.0] startup
+[3.158s] [ext: omni.kit.context_menu-1.9.0] startup
+[3.160s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[3.162s] [ext: omni.kit.widget.nucleus_info-2.0.2] startup
+[3.163s] [ext: omni.kit.search_core-1.0.8] startup
+[3.164s] [ext: omni.kit.widget.path_field-2.0.13] startup
+[3.165s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[3.166s] [ext: omni.kit.widget.filebrowser-2.13.4] startup
+[3.172s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[3.176s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[3.177s] [ext: omni.kit.widget.search_delegate-1.0.9] startup
+[3.178s] [ext: omni.ui.scene-2.0.1] startup
+[3.187s] [ext: omni.kit.window.filepicker-2.15.5] startup
+[3.206s] [ext: omni.kit.window.file_importer-1.1.21] startup
+[3.208s] [ext: omni.kit.material.library-3.1.2] startup
+[3.215s] [ext: isaacsim.asset.transformer.rules-1.7.8] startup
+[3.230s] [ext: omni.usdex.libs-2.2.2] startup
+[3.241s] [ext: isaacsim.asset.importer.mjcf-3.10.0] startup
+[3.243s] [ext: isaacsim.asset.importer.urdf-3.11.0] startup
+[3.249s] [ext: omni.kit.primitive.mesh-1.1.0] startup
+[3.253s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[3.253s] [ext: omni.kit.stage_templates-2.0.2] startup
+[3.255s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[3.259s] [ext: omni.warp.core-1.13.0] startup
+[3.618s] [ext: isaacsim.core.experimental.utils-0.17.1] startup
+[3.619s] [ext: omni.physics.stageupdate-110.1.11] startup
+[3.622s] [ext: omni.physics.tensors-110.1.11] startup
+[3.628s] [ext: omni.physx.tensors-110.1.11] startup
+[3.635s] [ext: isaacsim.core.simulation_manager-1.15.4] startup
+2026-11-12T17:02:28Z [3,635ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-11-12T17:02:28Z [3,635ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+[3.654s] [ext: isaacsim.storage.native-1.9.2] startup
+[3.657s] [ext: omni.usd.metrics.assembler.physics-110.1.11] startup
+[3.661s] [ext: isaacsim.core.utils-4.1.6] startup
+[3.666s] [ext: isaacsim.core.prims-0.11.6] startup
+[5.372s] [ext: isaacsim.core.api-5.2.12] startup
+[5.383s] [ext: isaacsim.core.cloner-1.7.2] startup
+[5.385s] [ext: isaacsim.test.docstring-1.3.1] startup
+[5.391s] [ext: isaacsim.core.experimental.prims-1.8.8] startup
+[5.425s] [ext: isaacsim.core.experimental.primdata-0.3.2] startup
+[5.428s] [ext: omni.graph.tools-1.81.0] startup
+[5.463s] [ext: omni.graph-1.142.5] startup
+[5.523s] [ext: isaacsim.core.experimental.actuators-0.1.0] startup
+[9.229s] [ext: isaacsim.core.experimental.materials-0.7.0] startup
+[9.235s] [ext: isaacsim.core.experimental.objects-0.8.0] startup
+[9.341s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[9.345s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[9.347s] [ext: omni.index.libs-387500.3473.0] startup
+[9.347s] [ext: omni.index-1.0.1] startup
+[9.348s] [ext: omni.ujitso.client-0.0.0] startup
+[9.348s] [ext: omni.usd.schema.playback-1.0.0] startup
+[9.353s] [ext: omni.volume-0.5.2] startup
+[9.360s] [ext: omni.hydra.rtx-1.0.3] startup
+2026-11-12T17:02:34Z [9,362ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[9.402s] [ext: omni.kit.hydra_texture-1.6.0] startup
+[9.407s] [ext: omni.kit.raycast.query-1.2.0] startup
+[9.413s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[9.417s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[9.418s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[9.423s] [ext: omni.kit.widget.viewport-109.2.0] startup
+[9.430s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[9.431s] [ext: omni.kit.viewport.window-109.0.2] startup
+[9.457s] [ext: omni.kit.viewport.utility-2.0.1] startup
+[9.459s] [ext: isaacsim.core.rendering_manager-0.4.2] startup
+[9.494s] [ext: omni.graph.action_core-1.1.9] startup
+[9.497s] [ext: omni.graph.action_nodes_core-2.10.2] startup
+[9.501s] [ext: omni.graph.action_nodes-2.10.3] startup
+[9.552s] [ext: omni.graph.action-2.10.2] startup
+[9.554s] [ext: omni.graph.image.core-0.6.1] startup
+[9.555s] [ext: omni.graph.image.nodes-1.3.1] startup
+[9.556s] [ext: omni.graph.nodes_core-2.10.3] startup
+[9.564s] [ext: omni.graph.nodes-2.11.1] startup
+[9.572s] [ext: omni.kit.hotkeys.core-1.3.12] startup
+[9.574s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[9.577s] [ext: omni.kit.property.adapter.usd-1.0.5] startup
+[9.579s] [ext: omni.kit.widget.filter-1.1.5] startup
+[9.581s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[9.582s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[9.585s] [ext: omni.kit.window.file_exporter-1.0.36] startup
+[9.586s] [ext: omni.kit.widget.stage-4.3.0] startup
+[9.600s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[9.602s] [ext: omni.kit.window.file-2.0.10] startup
+[9.606s] [ext: omni.kit.window.content_browser-3.1.8] startup
+[9.623s] [ext: omni.kit.window.property-1.15.1] startup
+[9.640s] [ext: omni.kit.property.usd-4.8.1] startup
+[9.656s] [ext: omni.graph.scriptnode-2.10.2] startup
+[9.673s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[9.675s] [ext: omni.kit.widget.settings-2.0.0] startup
+[9.678s] [ext: omni.kit.window.preferences-1.8.3] startup
+[9.685s] [ext: omni.kit.viewport.menubar.core-107.2.2] startup
+[9.703s] [ext: omni.syntheticdata-0.6.15] startup
+[9.754s] [ext: omni.replicator.nv-1.1.1] startup
+[9.764s] [ext: omni.videoencoding-0.2.1] startup
+[9.767s] [ext: omni.replicator.core-1.13.25] startup
+2026-11-12T17:02:34Z [9,762ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-11-12T17:02:34Z [9,891ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[10.212s] [ext: isaacsim.core.nodes-5.10.4] startup
+[10.271s] [ext: isaacsim.core.throttling-2.3.3] startup
+[10.273s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[10.275s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[10.299s] [ext: omni.kit.window.extensions-1.5.7] startup
+[10.308s] [ext: isaacsim.gui.components-1.8.4] startup
+[10.315s] [ext: isaacsim.robot.surface_gripper-3.6.1] startup
+[10.333s] [ext: isaacsim.robot.manipulators-3.4.4] startup
+[10.353s] [ext: isaacsim.robot_motion.lula-4.1.2] startup
+[10.362s] [ext: isaacsim.robot_motion.motion_generation-8.2.8] startup
+[10.371s] [ext: isaacsim.cortex.framework-1.0.17] startup
+[10.374s] [ext: isaacsim.cortex.behaviors-2.0.16] startup
+[10.376s] [ext: isaacsim.examples.base-1.3.1] startup
+[10.379s] [ext: omni.kit.widget.zoombar-1.0.7] startup
+[10.381s] [ext: omni.kit.browser.core-2.3.18] startup
+[10.386s] [ext: omni.kit.browser.folder.core-2.0.2] startup
+[10.392s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[10.394s] [ext: omni.kit.window.stage-2.6.1] startup
+[10.399s] [ext: omni.kit.menu.stage-1.2.7] startup
+[10.401s] [ext: omni.kit.usd.collect-3.0.5] startup
+[10.405s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[10.406s] [ext: omni.kit.tool.collect-2.2.19] startup
+[10.409s] [ext: isaacsim.examples.browser-0.3.1] startup
+[10.413s] [ext: omni.kit.search.files-1.0.4] startup
+[10.414s] [ext: omni.kit.widget.calendar-1.0.9] startup
+[10.416s] [ext: omni.kit.widget.extended_searchfield-1.0.31] startup
+[10.428s] [ext: omni.simready.content.browser-0.3.7] startup
+[10.586s] [ext: isaacsim.gui.content_browser-0.4.2] startup
+[10.590s] [ext: omni.kit.selection-0.1.6] startup
+[10.592s] [ext: isaacsim.gui.menu-2.10.5] startup
+[10.605s] [ext: isaacsim.gui.property-1.6.2] startup
+[10.616s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[10.623s] [ext: omni.kit.viewport.menubar.display-107.1.3] startup
+[10.626s] [ext: isaacsim.gui.sensors.icon-2.2.0] startup
+[10.631s] [ext: omni.behavior.scripting.core-110.1.0] startup
+[10.635s] [ext: isaacsim.replicator.behavior-1.5.3] startup
+[10.637s] [ext: isaacsim.replicator.experimental.domain_randomization-1.2.4] startup
+[10.666s] [ext: isaacsim.replicator.domain_randomization-1.2.1] startup
+[10.792s] [ext: isaacsim.replicator.writers-1.5.3] startup
+[10.834s] [ext: isaacsim.robot.experimental.wheeled_robots-0.2.9] startup
+[10.870s] [ext: isaacsim.robot.policy.examples-5.2.11] startup
+[10.904s] [ext: isaacsim.robot.wheeled_robots-5.2.3] startup
+[10.910s] [ext: isaacsim.robot.wheeled_robots.nodes-0.1.2] startup
+[10.947s] [ext: isaacsim.robot_motion.experimental.motion_generation-6.1.2] startup
+[10.966s] [ext: isaacsim.robot_motion.cumotion-1.3.0] startup
+[10.987s] [ext: omni.kit.numpy.common-0.1.3] startup
+[10.990s] [ext: isaacsim.sensors.camera-1.7.8] startup
+[11.041s] [ext: isaacsim.sensors.experimental.physics-3.0.1] startup
+[11.053s] [ext: omni.sensors.net-1.0.1] startup
+[11.059s] [ext: omni.sensors.nv.common-3.0.0] startup
+[11.076s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[11.080s] [ext: omni.sensors.nv.acoustic-3.0.0] startup
+[11.085s] [ext: omni.sensors.nv.ids-2.0.1] startup
+[11.087s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[11.093s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[11.097s] [ext: isaacsim.sensors.experimental.rtx-1.4.3] startup
+[11.525s] [ext: isaacsim.sensors.physics.nodes-1.5.2] startup
+[11.536s] [ext: isaacsim.util.debug_draw-3.2.2] startup
+[11.544s] [ext: isaacsim.sensors.physx-2.5.4] startup
+[11.556s] [ext: isaacsim.sensors.rtx-15.17.0] startup
+[11.573s] [ext: isaacsim.simulation_app-2.18.3] startup
+[11.574s] [ext: omni.anim.curve.core-1.6.0] startup
+[11.629s] [ext: omni.graph.ui_nodes-2.10.5] startup
+[11.692s] [ext: omni.hydra.scene_api-0.1.3] startup
+[11.698s] [ext: omni.kit.manipulator.camera-110.0.0] startup
+[11.704s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[11.706s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[11.713s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[11.723s] [ext: omni.kit.manipulator.tool.snap-1.5.14] startup
+[11.730s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[11.733s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[11.742s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[11.744s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[11.744s] [ext: omni.kit.manipulator.selection-109.0.1] startup
+[11.746s] [ext: omni.kit.menu.create-2.0.2] startup
+[11.749s] [ext: omni.kit.property.audio-1.0.16] startup
+[11.754s] [ext: omni.kit.property.camera-1.0.14] startup
+[11.756s] [ext: omni.kit.property.geometry-2.1.2] startup
+[11.761s] [ext: omni.kit.property.light-1.0.14] startup
+2026-11-12T17:02:36Z [11,785ms] [Warning] [omni.usd] Encountered USD Warnings but USD Diagnostics are currently muted. To view USD Warnings, please set the '/persistent/app/usd/muteUsdDiagnostics' setting to false in Preferences page.
+[11.825s] [ext: omni.kit.property.material-1.14.2] startup
+[11.834s] [ext: omni.kit.property.render-1.2.2] startup
+[11.836s] [ext: omni.kit.property.transform-1.6.9] startup
+[11.841s] [ext: omni.kit.property.bundle-1.5.1] startup
+[11.843s] [ext: omni.kit.usdz_export-1.1.0] startup
+[11.847s] [ext: omni.kit.tool.asset_importer-5.2.0] startup
+[11.855s] [ext: omni.kit.ui.actions-1.0.5] startup
+[11.858s] [ext: omni.kit.viewport.menubar.camera-107.0.10] startup
+[11.865s] [ext: omni.kit.viewport.menubar.lighting-107.3.2] startup
+[11.869s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[11.873s] [ext: omni.kit.viewport.menubar.settings-110.0.1] startup
+[11.878s] [ext: omni.kit.window.console-1.1.8] startup
+[11.884s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[11.888s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[11.891s] [ext: omni.ocio-0.1.1] startup
+[11.893s] [ext: omni.physx.commands-110.1.11] startup
+[11.898s] [ext: omni.replicator.replicator_yaml-2.0.12] startup
+[11.916s] [ext: omni.rtx.window.settings-0.8.0] startup
+[11.923s] [ext: omni.rtx.settings.core-0.7.0] startup
+[11.935s] [ext: omni.usd.metrics.assembler.ui-110.1.1] startup
+[11.945s] [ext: semantics.schema.editor-2.0.2] startup
+[11.949s] [ext: semantics.schema.property-2.0.1] startup
+[11.951s] [ext: omni.kit.menu.common-2.0.2] startup
+[11.953s] [ext: isaacsim.exp.base-6.0.0] startup
+[11.954s] [ext: isaacsim.exp.base.python-6.0.0] startup
+[11.956s] Simulation App Starting
+2026-11-12T17:02:36Z [12,040ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+2026-11-12T17:02:36Z [12,040ms] [Warning] [carb.audio.output] failed to retrieve the capabilities for device 0 {result = eDeviceLost (2)}
+2026-11-12T17:02:36Z [12,040ms] [Warning] [carb.audio.context] failed to set the requested output during context creation.  Using a null streamer instead {result = eDeviceLost (2)}
+[14.146s] Simulation App Startup Complete
+[14.156s] app ready
+Starting kit application with the following args:  ['/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=4', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=4', '--portable', '--no-window', '--/app/window/hideUi=1', '--allow-root']
+Passing the following args to the base kit application:  ['--config', '/root/autodl-tmp/vla-project/configs/mycobot-collection-advanced-yellow.json', '--shape', 'cube', '--split', 'train', '--appearance', 'everyday', '--seed', '640000', '--output', '/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes', '--min-free-gb', '7', '--replay-manifest', '/root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/cube.json']
+Warp 1.13.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.13.0
+EPISODE_START train cube 640069
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.0 [0.11402811855077744, 0.0743018090724945, 0.01099995244294405]
+PHASE descend 2.6 [0.11722391098737717, 0.06554706394672394, 0.010995143093168736]
+PHASE close 3.4 [0.11748029291629791, 0.0739174410700798, 0.010973473079502583]
+PHASE lift 5.2 [0.11721964925527573, 0.07393039762973785, 0.05521604046225548]
+PHASE transfer_via 5.8 [0.14958621561527252, 0.09520412981510162, 0.05489741638302803]
+PHASE transfer_via 6.4 [0.16692081093788147, 0.060954440385103226, 0.05483056604862213]
+PHASE transfer_via 7.0 [0.17628327012062073, 0.023689327761530876, 0.05476080998778343]
+PHASE transfer_via 7.6 [0.17721709609031677, -0.014788245782256126, 0.05467456206679344]
+PHASE transfer_via 8.2 [0.1696474403142929, -0.05261627212166786, 0.05457733944058418]
+PHASE transfer_via 8.8 [0.15391163527965546, -0.08793915808200836, 0.05447864904999733]
+PHASE transfer 9.2 [0.14085853099822998, -0.0802178904414177, 0.05464712157845497]
+PHASE place 10.2 [0.13828177750110626, -0.07968601584434509, 0.014998793601989746]
+PHASE release 11.0 [0.13940517604351044, -0.07876646518707275, 0.010999982245266438]
+OBJECT_VALIDATION {'max_lift_m': 0.05818180367350578, 'final_object_m': [0.13940510153770447, -0.07876640558242798, 0.010999982245266438], 'min_object_workspace_clearance_m': -0.0011379657212207406}
+EPISODE_TIMING 640069 59 {'physics': 22.975, 'capture': 4.162, 'write': 0.452} total 33.078
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640069-06c45ec1
+EPISODE_START train cube 640071
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.10935073345899582, 0.08288512378931046, 0.01099995244294405]
+PHASE descend 2.8 [0.11175724118947983, 0.07388127595186234, 0.010995311662554741]
+PHASE close 3.6 [0.11206842213869095, 0.08243609964847565, 0.010969038121402264]
+PHASE lift 5.4 [0.1118466854095459, 0.08250489085912704, 0.05521146208047867]
+PHASE transfer 7.2 [0.1963558942079544, -0.015624786727130413, 0.05439424142241478]
+PHASE place 8.0 [0.19617533683776855, -0.015676161274313927, 0.012633807957172394]
+PHASE release 8.8 [0.19605141878128052, -0.013637546449899673, 0.010999954305589199]
+OBJECT_VALIDATION {'max_lift_m': 0.05824482813477516, 'final_object_m': [0.19605159759521484, -0.013637482188642025, 0.010999954305589199], 'min_object_workspace_clearance_m': -0.0018699020031035657}
+EPISODE_TIMING 640071 48 {'physics': 19.934, 'capture': 3.899, 'write': 0.919} total 28.341
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640071-a464cf5e
+EPISODE_START train cube 640072
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.8 [0.05458959564566612, 0.1300630122423172, 0.010999954305589199]
+PHASE descend 3.4 [0.054632194340229034, 0.11869983375072479, 0.011056853458285332]
+PHASE close 4.2 [0.054248686879873276, 0.12924924492835999, 0.010960088111460209]
+PHASE lift 6.0 [0.054184962064027786, 0.12922173738479614, 0.055189892649650574]
+PHASE transfer_via 6.6 [0.06716006249189377, 0.16039100289344788, 0.054939039051532745]
+PHASE transfer_via 7.0 [0.09976919740438461, 0.14230898022651672, 0.05492209270596504]
+PHASE transfer_via 7.4 [0.12725679576396942, 0.11817200481891632, 0.054874006658792496]
+PHASE transfer_via 7.8 [0.14851230382919312, 0.08952033519744873, 0.054774921387434006]
+PHASE transfer_via 8.4 [0.16509467363357544, 0.05355355888605118, 0.05482402816414833]
+PHASE transfer_via 9.0 [0.17264755070209503, 0.016977859660983086, 0.054752010852098465]
+PHASE transfer 9.6 [0.19590583443641663, 0.01915515959262848, 0.05442478880286217]
+PHASE place 10.4 [0.19574981927871704, 0.019075384363532066, 0.01267288438975811]
+PHASE release 11.2 [0.1959802806377411, 0.021118227392435074, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.059408657252788544, 'final_object_m': [0.1959804743528366, 0.021118277683854103, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.0004194578545572425}
+EPISODE_TIMING 640072 60 {'physics': 23.232, 'capture': 4.393, 'write': 0.462} total 31.704
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640072-4859da1d
+EPISODE_START train cube 640091
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.024553697556257248, 0.1310170441865921, 0.010999954305589199]
+PHASE descend 3.6 [0.02291526459157467, 0.12092407047748566, 0.011166336014866829]
+PHASE close 4.4 [0.021892238408327103, 0.13189023733139038, 0.011028609238564968]
+PHASE lift 6.4 [0.02231176756322384, 0.1303669512271881, 0.05458752065896988]
+PHASE transfer_via 7.2 [0.02982582524418831, 0.17109465599060059, 0.054302409291267395]
+PHASE transfer_via 7.6 [0.05701342970132828, 0.16357837617397308, 0.05429859831929207]
+PHASE transfer_via 8.0 [0.08263693004846573, 0.1517719328403473, 0.05430443212389946]
+PHASE transfer 8.4 [0.08156782388687134, 0.1498250663280487, 0.05432863533496857]
+PHASE place 9.2 [0.08152137696743011, 0.14953963458538055, 0.012623127549886703]
+PHASE release 10.0 [0.08207610994577408, 0.15194521844387054, 0.011000039987266064]
+OBJECT_VALIDATION {'max_lift_m': 0.06026630103588104, 'final_object_m': [0.08207587897777557, 0.1519448310136795, 0.011000002734363079], 'min_object_workspace_clearance_m': -0.011185105924370553}
+EPISODE_TIMING 640091 54 {'physics': 20.795, 'capture': 3.926, 'write': 0.4} total 28.826
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640091-0ab4388c
+EPISODE_START train cube 640099
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.02975468523800373, 0.1324075162410736, 0.010999995283782482]
+PHASE descend 3.8 [0.0292047131806612, 0.12108870595693588, 0.011096755042672157]
+PHASE close 4.6 [0.028867490589618683, 0.1316874623298645, 0.010971120558679104]
+PHASE lift 6.6 [0.02888803370296955, 0.13173721730709076, 0.055250171571969986]
+PHASE transfer_via 7.4 [0.03734494000673294, 0.16985774040222168, 0.054972048848867416]
+PHASE transfer_via 7.8 [0.0736231878399849, 0.15709169209003448, 0.05485498532652855]
+PHASE transfer_via 8.4 [0.11064860969781876, 0.13342097401618958, 0.05496359243988991]
+PHASE transfer_via 9.0 [0.13884298503398895, 0.10338164865970612, 0.054939333349466324]
+PHASE transfer_via 9.6 [0.15916672348976135, 0.067550428211689, 0.05489141866564751]
+PHASE transfer_via 10.2 [0.17047415673732758, 0.027904052287340164, 0.054817456752061844]
+PHASE transfer_via 10.8 [0.1721087247133255, -0.013365992344915867, 0.05471872538328171]
+PHASE transfer_via 11.4 [0.16394297778606415, -0.05396126210689545, 0.05460349842905998]
+PHASE transfer 11.8 [0.1797872930765152, -0.05926394835114479, 0.05438102036714554]
+PHASE place 12.6 [0.17962175607681274, -0.059270020574331284, 0.012593029998242855]
+PHASE release 13.4 [0.17989695072174072, -0.05733795464038849, 0.010999999940395355]
+OBJECT_VALIDATION {'max_lift_m': 0.061324816197156906, 'final_object_m': [0.17989689111709595, -0.05733794718980789, 0.010999999940395355], 'min_object_workspace_clearance_m': -0.009985693535217069}
+EPISODE_TIMING 640099 71 {'physics': 28.178, 'capture': 5.781, 'write': 0.535} total 38.782
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640099-17a8bf64
+EPISODE_START train cube 640108
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.6 [0.05662727355957031, 0.20973628759384155, 0.010999954305589199]
+PHASE descend 3.4 [0.056828200817108154, 0.20915941894054413, 0.010999954305589199]
+PHASE close 4.2 [0.05666719749569893, 0.20939481258392334, 0.01110736932605505]
+PHASE lift 5.4 [0.05658574402332306, 0.209196075797081, 0.05505359172821045]
+PHASE transfer 8.6 [0.18944786489009857, -0.006206657737493515, 0.05518889054656029]
+PHASE place 9.4 [0.18927684426307678, -0.0062478515319526196, 0.01343572698533535]
+PHASE release 10.2 [0.18974316120147705, -0.004320172127336264, 0.011000003665685654]
+OBJECT_VALIDATION {'max_lift_m': 0.04787339270114899, 'final_object_m': [0.18974310159683228, -0.004320178180932999, 0.011000003665685654], 'min_object_workspace_clearance_m': -0.0029797392043220405}
+EPISODE_TIMING 640108 55 {'physics': 22.412, 'capture': 4.14, 'write': 0.421} total 30.44
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640108-24ebb0ae
+EPISODE_START train cube 640110
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.023710649460554123, -0.12979397177696228, 0.010999995283782482]
+PHASE descend 3.4 [0.0342552587389946, -0.13099922239780426, 0.010999995283782482]
+PHASE close 4.2 [0.03816903010010719, -0.12834300100803375, 0.011205247603356838]
+PHASE lift 5.6 [0.03850117698311806, -0.1279796063899994, 0.05421808734536171]
+PHASE transfer_via 6.6 [0.046185147017240524, -0.17023494839668274, 0.053822413086891174]
+PHASE transfer_via 7.0 [0.0846342071890831, -0.15792186558246613, 0.05374545976519585]
+PHASE transfer_via 7.4 [0.12052040547132492, -0.13661587238311768, 0.053812529891729355]
+PHASE transfer_via 7.8 [0.15079475939273834, -0.10713058710098267, 0.05395417660474777]
+PHASE transfer 8.2 [0.16029676795005798, -0.11472813040018082, 0.05378706008195877]
+PHASE place 9.2 [0.16026417911052704, -0.11499844491481781, 0.01226440817117691]
+PHASE release 10.0 [0.16003240644931793, -0.11060813814401627, 0.01099996268749237]
+OBJECT_VALIDATION {'max_lift_m': 0.052927400916814804, 'final_object_m': [0.16003267467021942, -0.11060812324285507, 0.01099996268749237], 'min_object_workspace_clearance_m': -0.0005968166771258554}
+EPISODE_TIMING 640110 54 {'physics': 21.978, 'capture': 4.153, 'write': 0.419} total 30.467
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640110-c1ac5f0a
+EPISODE_START train cube 640112
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.4 [0.014172609895467758, -0.18715475499629974, 0.010999954305589199]
+PHASE descend 3.4 [0.014705713838338852, -0.1878208965063095, 0.010999953374266624]
+PHASE close 4.2 [0.015101383440196514, -0.186616912484169, 0.010961456224322319]
+PHASE lift 5.2 [0.014863559044897556, -0.18632492423057556, 0.05471716821193695]
+PHASE transfer 7.4 [0.15317943692207336, -0.03759928420186043, 0.05542956665158272]
+PHASE place 8.4 [0.15197066962718964, -0.03757106140255928, 0.01481788232922554]
+PHASE release 9.2 [0.1527232527732849, -0.03614870831370354, 0.010999985039234161]
+OBJECT_VALIDATION {'max_lift_m': 0.044434916228055954, 'final_object_m': [0.15272320806980133, -0.036148637533187866, 0.010999985039234161], 'min_object_workspace_clearance_m': -0.002496382448688661}
+EPISODE_TIMING 640112 50 {'physics': 20.014, 'capture': 3.744, 'write': 0.384} total 27.689
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640112-cac33a65
+EPISODE_START train cube 640121
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.016059542074799538, 0.13215647637844086, 0.010999995283782482]
+PHASE descend 3.4 [0.01369516458362341, 0.12212168425321579, 0.011113538406789303]
+PHASE close 4.2 [0.01279594749212265, 0.13310715556144714, 0.011071093380451202]
+PHASE lift 6.2 [0.013358459807932377, 0.13158608973026276, 0.05461814999580383]
+PHASE transfer_via 7.0 [0.01826104335486889, 0.1728663593530655, 0.05433384329080582]
+PHASE transfer_via 7.4 [0.04477931186556816, 0.16741706430912018, 0.05433245003223419]
+PHASE transfer_via 7.8 [0.07013813406229019, 0.15792569518089294, 0.05434206500649452]
+PHASE transfer 8.2 [0.07684630155563354, 0.17244282364845276, 0.05416271463036537]
+PHASE place 8.8 [0.07635519653558731, 0.16912010312080383, 0.01123450044542551]
+PHASE release 9.6 [0.07685887813568115, 0.17183135449886322, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.06018887832760811, 'final_object_m': [0.07685907930135727, 0.1718313843011856, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.011540812942581496}
+EPISODE_TIMING 640121 52 {'physics': 21.27, 'capture': 3.823, 'write': 0.385} total 29.214
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640121-bbf18f93
+EPISODE_START train cube 640126
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.13128124177455902, 0.17500053346157074, 0.010999954305589199]
+PHASE descend 2.8 [0.1312285214662552, 0.174795001745224, 0.01099995244294405]
+PHASE close 3.6 [0.13113585114479065, 0.17491838335990906, 0.011108570732176304]
+PHASE lift 4.8 [0.1307607889175415, 0.17473186552524567, 0.05503472685813904]
+PHASE transfer 6.4 [0.010588339529931545, 0.1494443714618683, 0.055890489369630814]
+PHASE place 7.4 [0.011134982109069824, 0.14922557771205902, 0.01601432077586651]
+PHASE release 8.2 [0.010533636435866356, 0.15325403213500977, 0.010999953374266624]
+OBJECT_VALIDATION {'max_lift_m': 0.046549394726753235, 'final_object_m': [0.010533826425671577, 0.15325407683849335, 0.010999953374266624], 'min_object_workspace_clearance_m': -0.0033693651375998057}
+EPISODE_TIMING 640126 45 {'physics': 17.508, 'capture': 3.283, 'write': 0.336} total 24.409
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640126-499abd42
+EPISODE_START train cube 640128
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 0.6 [0.17505857348442078, 0.026157423853874207, 0.010999954305589199]
+PHASE descend 1.6 [0.17505869269371033, 0.02615751512348652, 0.010999954305589199]
+PHASE close 2.4 [0.1755681037902832, 0.02734234184026718, 0.010973543860018253]
+PHASE lift 3.6 [0.1748141497373581, 0.02729569561779499, 0.055074118077754974]
+PHASE transfer_via 3.8 [0.17284394800662994, 0.026998143643140793, 0.05509680509567261]
+PHASE transfer_via 4.4 [0.17435234785079956, -0.011813129298388958, 0.055000435560941696]
+PHASE transfer_via 5.0 [0.16719132661819458, -0.05009566619992256, 0.05488894507288933]
+PHASE transfer_via 5.6 [0.15167629718780518, -0.08593027293682098, 0.05477470904588699]
+PHASE transfer_via 6.2 [0.12855294346809387, -0.11749542504549026, 0.05467163771390915]
+PHASE transfer_via 6.8 [0.09896542131900787, -0.14316092431545258, 0.05459127202630043]
+PHASE transfer_via 7.2 [0.06589607894420624, -0.1603320986032486, 0.05438416823744774]
+PHASE transfer_via 7.6 [0.02886008471250534, -0.17062950134277344, 0.05429663136601448]
+PHASE transfer 8.0 [0.024068811908364296, -0.1546405702829361, 0.054677579551935196]
+PHASE place 9.2 [0.022729918360710144, -0.15330633521080017, 0.014969062991440296]
+PHASE release 10.0 [0.023289505392313004, -0.15153634548187256, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.05000744387507439, 'final_object_m': [0.02328972890973091, -0.15153631567955017, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.0014616417736354193}
+EPISODE_TIMING 640128 54 {'physics': 20.961, 'capture': 3.841, 'write': 0.404} total 28.734
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640128-a0e62a88
+EPISODE_START train cube 640132
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.2 [0.004069631453603506, -0.1301579624414444, 0.010999995283782482]
+PHASE descend 3.6 [0.0072625731118023396, -0.12548716366291046, 0.011002669110894203]
+PHASE close 4.4 [0.0067270915023982525, -0.1297266185283661, 0.03089972585439682]
+PHASE lift 5.8 [0.008685515262186527, -0.12903472781181335, 0.07941816747188568]
+PHASE transfer_via 6.8 [0.010119646787643433, -0.1735733449459076, 0.07906180620193481]
+PHASE transfer_via 7.2 [0.04520914703607559, -0.16890032589435577, 0.07905862480401993]
+PHASE transfer_via 7.6 [0.07865884155035019, -0.157186359167099, 0.07907155156135559]
+PHASE transfer_via 8.0 [0.10904908925294876, -0.13893821835517883, 0.0790962353348732]
+PHASE transfer 8.4 [0.10867150872945786, -0.13838370144367218, 0.07909920811653137]
+OBJECT_VALIDATION {'max_lift_m': 0.07806690782308578, 'final_object_m': [0.10843003541231155, -0.13792487978935242, 0.03770540654659271], 'min_object_workspace_clearance_m': -0.01659451560199092}
+EPISODE_TIMING 640132 89 {'physics': 38.469, 'capture': 7.53, 'write': 0.737} total 51.261
+EPISODE_RESULT stalled_place /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640132-a218526c
+EPISODE_START train cube 640136
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.10405782610177994, 0.08600491285324097, 0.01099995244294405]
+PHASE descend 2.8 [0.10553567111492157, 0.07599571347236633, 0.010995323769748211]
+PHASE close 3.6 [0.10549648106098175, 0.08551862090826035, 0.010968021117150784]
+PHASE lift 5.4 [0.10530121624469757, 0.08557901531457901, 0.05521625280380249]
+PHASE transfer_via 6.0 [0.13589024543762207, 0.11106478422880173, 0.05490316450595856]
+PHASE transfer_via 6.4 [0.11227778345346451, 0.1346047967672348, 0.05491435155272484]
+PHASE transfer_via 6.8 [0.08456457406282425, 0.15320953726768494, 0.05492759868502617]
+PHASE transfer_via 7.2 [0.053800564259290695, 0.16619868576526642, 0.05493224412202835]
+PHASE transfer 7.6 [0.05441492423415184, 0.16826558113098145, 0.05490734428167343]
+PHASE place 8.4 [0.05441690981388092, 0.1679876148700714, 0.013213724829256535]
+PHASE release 9.2 [0.05428240820765495, 0.1706184446811676, 0.010999948717653751]
+OBJECT_VALIDATION {'max_lift_m': 0.05877884104847908, 'final_object_m': [0.05428250879049301, 0.17061856389045715, 0.010999948717653751], 'min_object_workspace_clearance_m': -0.006277224697539607}
+EPISODE_TIMING 640136 50 {'physics': 19.636, 'capture': 3.572, 'write': 0.37} total 27.324
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640136-c616e991
+EPISODE_START train cube 640138
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.19822074472904205, -0.10331915318965912, 0.01099995244294405]
+PHASE descend 2.0 [0.19822093844413757, -0.10331910103559494, 0.01099995244294405]
+PHASE close 2.8 [0.19954778254032135, -0.10247617214918137, 0.011135172098875046]
+PHASE lift 3.6 [0.1985960602760315, -0.10198704153299332, 0.054658193141222]
+PHASE transfer 4.8 [0.12828877568244934, -0.10323835909366608, 0.055530939251184464]
+PHASE place 5.8 [0.1259503960609436, -0.10226529836654663, 0.014781543053686619]
+PHASE release 6.6 [0.1272030770778656, -0.10071277618408203, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.059260327368974686, 'final_object_m': [0.12720328569412231, -0.10071273148059845, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.001069550769511235}
+EPISODE_TIMING 640138 37 {'physics': 15.877, 'capture': 2.784, 'write': 0.287} total 22.016
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640138-a721d685
+EPISODE_START train cube 640139
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.6 [0.16130834817886353, 0.14622561633586884, 0.010999954305589199]
+PHASE descend 2.4 [0.16130848228931427, 0.146225705742836, 0.010999954305589199]
+PHASE close 3.2 [0.1612854152917862, 0.1464131623506546, 0.01109407190233469]
+PHASE lift 4.4 [0.16084234416484833, 0.1462608277797699, 0.0550365075469017]
+PHASE transfer 5.6 [0.053548529744148254, 0.16748854517936707, 0.05572820454835892]
+PHASE place 6.4 [0.05354081094264984, 0.16721953451633453, 0.01405268907546997]
+PHASE release 7.2 [0.053593043237924576, 0.17014656960964203, 0.011000005528330803]
+OBJECT_VALIDATION {'max_lift_m': 0.04598354548215866, 'final_object_m': [0.053593117743730545, 0.1701468676328659, 0.011000038124620914], 'min_object_workspace_clearance_m': -0.0010975647579278547}
+EPISODE_TIMING 640139 40 {'physics': 16.313, 'capture': 3.117, 'write': 0.321} total 22.656
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640139-e93bde20
+EPISODE_START train cube 640149
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.2 [0.10701797157526016, 0.1899852603673935, 0.01099995244294405]
+PHASE descend 3.0 [0.10697807371616364, 0.18974973261356354, 0.010999995283782482]
+PHASE close 3.8 [0.10688765347003937, 0.18978673219680786, 0.011117571033537388]
+PHASE lift 5.0 [0.10655881464481354, 0.1895769089460373, 0.05504787340760231]
+PHASE transfer 6.2 [0.013696705922484398, 0.20138701796531677, 0.05536029115319252]
+PHASE place 6.8 [0.013743945397436619, 0.20112717151641846, 0.013694075867533684]
+PHASE release 7.6 [0.013672481290996075, 0.2038360834121704, 0.010999957099556923]
+OBJECT_VALIDATION {'max_lift_m': 0.047087546437978745, 'final_object_m': [0.013672598637640476, 0.20383614301681519, 0.010999957099556923], 'min_object_workspace_clearance_m': -0.00354800705590827}
+EPISODE_TIMING 640149 42 {'physics': 16.779, 'capture': 2.968, 'write': 0.318} total 23.336
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640149-275f932c
+EPISODE_START train cube 640158
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.2 [0.10032151639461517, 0.18751873075962067, 0.01099995244294405]
+PHASE descend 3.0 [0.10059958696365356, 0.18647606670856476, 0.01099995244294405]
+PHASE close 3.8 [0.10052693635225296, 0.18730895221233368, 0.011106186546385288]
+PHASE lift 5.0 [0.10023993253707886, 0.18710178136825562, 0.05507352203130722]
+PHASE transfer 6.0 [0.027017368003726006, 0.1866859346628189, 0.05545464903116226]
+PHASE place 6.8 [0.027048153802752495, 0.18643923103809357, 0.013775269500911236]
+PHASE release 7.6 [0.027012530714273453, 0.1891438513994217, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.04796580970287323, 'final_object_m': [0.02701273374259472, 0.18914389610290527, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.00020845598494931283}
+EPISODE_TIMING 640158 42 {'physics': 16.317, 'capture': 3.146, 'write': 0.305} total 22.834
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640158-9a0f20a2
+EPISODE_START train cube 640170
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.2 [0.1285984069108963, 0.1077805608510971, 0.010999954305589199]
+PHASE descend 2.2 [0.1301191747188568, 0.10390709340572357, 0.011000006459653378]
+PHASE close 3.0 [0.13010455667972565, 0.10746795684099197, 0.010987930931150913]
+PHASE lift 4.4 [0.1297534853219986, 0.10739341378211975, 0.05521870404481888]
+PHASE transfer_via 4.6 [0.13523544371128082, 0.11201520264148712, 0.05515067279338837]
+PHASE transfer_via 5.2 [0.1573934108018875, 0.07838409394025803, 0.05509858578443527]
+PHASE transfer_via 5.8 [0.1711946725845337, 0.040519535541534424, 0.05503181740641594]
+PHASE transfer_via 6.4 [0.17588981986045837, 0.00043165849638171494, 0.054943230003118515]
+PHASE transfer_via 7.0 [0.17119702696800232, -0.03974932059645653, 0.05483848229050636]
+PHASE transfer_via 7.6 [0.15733039379119873, -0.07786483317613602, 0.05472757667303085]
+PHASE transfer_via 8.2 [0.13500414788722992, -0.1118323877453804, 0.054625120013952255]
+PHASE transfer_via 8.8 [0.10540773719549179, -0.13976474106311798, 0.05454335734248161]
+PHASE transfer_via 9.4 [0.07014550268650055, -0.16009479761123657, 0.054488617926836014]
+PHASE transfer_via 9.8 [0.03307662159204483, -0.1706516444683075, 0.0542786680161953]
+PHASE transfer 10.4 [0.027344610542058945, -0.14922864735126495, 0.05467262119054794]
+PHASE place 11.8 [0.026515036821365356, -0.14912885427474976, 0.01557872910052538]
+PHASE release 12.6 [0.026915816590189934, -0.1473802775144577, 0.011000003665685654]
+OBJECT_VALIDATION {'max_lift_m': 0.05389745533466339, 'final_object_m': [0.02691575698554516, -0.1473802924156189, 0.011000003665685654], 'min_object_workspace_clearance_m': -0.006845145290947555}
+EPISODE_TIMING 640170 67 {'physics': 26.614, 'capture': 4.829, 'write': 0.5} total 36.068
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640170-2910ffd7
+EPISODE_START train cube 640172
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 3.0 [0.011632355861365795, 0.22435258328914642, 0.010999954305589199]
+PHASE descend 3.8 [0.01165209524333477, 0.2240443229675293, 0.010999998077750206]
+PHASE close 4.6 [0.011348715052008629, 0.22414623200893402, 0.011131662875413895]
+PHASE lift 5.8 [0.01156364195048809, 0.223695307970047, 0.05485254153609276]
+PHASE transfer 8.6 [0.16803817451000214, 0.062679223716259, 0.055450111627578735]
+PHASE place 9.4 [0.1678866744041443, 0.06255146116018295, 0.013719507493078709]
+PHASE release 10.2 [0.1685023307800293, 0.06502774357795715, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.04684152454137802, 'final_object_m': [0.168502539396286, 0.06502777338027954, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.0065200608377528335}
+EPISODE_TIMING 640172 55 {'physics': 21.126, 'capture': 3.886, 'write': 0.409} total 28.749
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640172-5950bb2c
+EPISODE_START train cube 640181
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.4 [0.09045534580945969, 0.10424792766571045, 0.01099995244294405]
+PHASE descend 3.0 [0.09262535721063614, 0.09303014725446701, 0.01099518034607172]
+PHASE close 3.8 [0.09251030534505844, 0.1034405305981636, 0.010961014777421951]
+PHASE lift 5.6 [0.09238889813423157, 0.10361018031835556, 0.05522164702415466]
+PHASE transfer_via 6.2 [0.11640789359807968, 0.1314944177865982, 0.0549345426261425]
+PHASE transfer_via 6.6 [0.14098705351352692, 0.10510765761137009, 0.05484030023217201]
+PHASE transfer_via 7.2 [0.1607470065355301, 0.07214096188545227, 0.05484750494360924]
+PHASE transfer_via 7.8 [0.1724282205104828, 0.036732301115989685, 0.05478517338633537]
+PHASE transfer_via 8.4 [0.1762775033712387, -0.00040569252450950444, 0.05470491945743561]
+PHASE transfer 8.8 [0.15555307269096375, -0.00030121527379378676, 0.05492018163204193]
+PHASE place 9.8 [0.15463459491729736, -0.0002564172027632594, 0.014416715130209923]
+PHASE release 10.6 [0.15520040690898895, 0.0011098667746409774, 0.010999953374266624]
+OBJECT_VALIDATION {'max_lift_m': 0.058901529759168625, 'final_object_m': [0.15520057082176208, 0.001109916134737432, 0.010999953374266624], 'min_object_workspace_clearance_m': -0.001691283512557526}
+EPISODE_TIMING 640181 57 {'physics': 23.974, 'capture': 5.04, 'write': 0.445} total 33.242
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640181-1dfe5766
+EPISODE_START train cube 640183
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.2 [0.008175918832421303, 0.1311243325471878, 0.010999995283782482]
+PHASE descend 3.6 [0.0068164728581905365, 0.12118688970804214, 0.01130592543631792]
+PHASE close 4.4 [0.006164367776364088, 0.13218700885772705, 0.01114505436271429]
+PHASE lift 6.2 [0.00680309534072876, 0.13061818480491638, 0.05467574670910835]
+PHASE transfer_via 7.2 [0.009394384920597076, 0.1738501936197281, 0.054371848702430725]
+PHASE transfer_via 7.6 [0.047333985567092896, 0.16703209280967712, 0.05437988415360451]
+PHASE transfer_via 8.0 [0.08249333500862122, 0.15223722159862518, 0.05436856299638748]
+PHASE transfer_via 8.4 [0.11270927637815475, 0.13080888986587524, 0.054300885647535324]
+PHASE transfer_via 9.0 [0.13988378643989563, 0.10086945444345474, 0.05436117574572563]
+PHASE transfer_via 9.6 [0.15855427086353302, 0.06716375052928925, 0.054316651076078415]
+PHASE transfer 10.0 [0.16991302371025085, 0.07188145816326141, 0.05416518449783325]
+PHASE place 10.8 [0.16976138949394226, 0.07173451781272888, 0.012428216636180878]
+PHASE release 11.6 [0.1699455827474594, 0.07379866391420364, 0.01099995244294405]
+OBJECT_VALIDATION {'max_lift_m': 0.059467580169439316, 'final_object_m': [0.16994576156139374, 0.07379870861768723, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.010350758783848668}
+EPISODE_TIMING 640183 62 {'physics': 25.056, 'capture': 5.093, 'write': 0.483} total 34.765
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640183-a19c583f
+EPISODE_START train cube 640185
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.4 [0.011860058642923832, -0.1834692806005478, 0.010999954305589199]
+PHASE descend 3.4 [0.01310010626912117, -0.1835770159959793, 0.010999994352459908]
+PHASE close 4.2 [0.01352890394628048, -0.18297362327575684, 0.010974370874464512]
+PHASE lift 5.2 [0.013322612270712852, -0.18255674839019775, 0.05490948259830475]
+PHASE transfer 6.0 [0.06301954388618469, -0.14469169080257416, 0.05520312860608101]
+PHASE place 7.2 [0.06209278851747513, -0.14475424587726593, 0.01485111191868782]
+PHASE release 8.0 [0.06293116509914398, -0.14312498271465302, 0.010999953374266624]
+OBJECT_VALIDATION {'max_lift_m': 0.044205356389284134, 'final_object_m': [0.06293128430843353, -0.14312487840652466, 0.010999953374266624], 'min_object_workspace_clearance_m': -0.002818277831783622}
+EPISODE_TIMING 640185 44 {'physics': 17.625, 'capture': 3.619, 'write': 0.337} total 24.939
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640185-e4993d45
+EPISODE_START train cube 640190
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 2.0 [0.11895619332790375, -0.18126823008060455, 0.010999954305589199]
+PHASE descend 2.8 [0.1189563199877739, -0.1812681406736374, 0.010999954305589199]
+PHASE close 3.6 [0.11980719864368439, -0.18080386519432068, 0.010967627167701721]
+PHASE lift 4.4 [0.11942141503095627, -0.1801021546125412, 0.054595183581113815]
+PHASE transfer 5.8 [0.015705471858382225, -0.14744175970554352, 0.055403415113687515]
+PHASE place 7.2 [0.015228171832859516, -0.1473771333694458, 0.015294959768652916]
+PHASE release 8.0 [0.015593712218105793, -0.14578023552894592, 0.011000002734363079]
+OBJECT_VALIDATION {'max_lift_m': 0.05301996320486069, 'final_object_m': [0.015593656338751316, -0.14578023552894592, 0.011000002734363079], 'min_object_workspace_clearance_m': -0.010250859231451567}
+EPISODE_TIMING 640190 44 {'physics': 18.022, 'capture': 3.314, 'write': 0.332} total 24.896
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640190-c4b2a4e4
+EPISODE_START train cube 640192
+2026-11-12T17:02:43Z [18,738ms] [Warning] [omni.syntheticdata.plugin] OgnSdPostRenderVarToHost : rendervar copy from texture directly to host buffer is counter-performant. Please use copy from texture to device buffer first.
+2026-11-12T17:02:43Z [18,749ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:03:15Z [50,227ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:03:43Z [78,313ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:04:14Z [110,083ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:04:43Z [138,982ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:05:22Z [177,201ms] [Warning] [carb] Client omni.hydratexture.plugin has acquired [carb::settings::ISettings v1.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-11-12T17:05:22Z [177,729ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:05:52Z [207,826ms] [Warning] [carb] Client omni.hydratexture.plugin has acquired [carb::dictionary::IDictionary v1.2] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-11-12T17:05:53Z [208,482ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:06:23Z [238,282ms] [Warning] [carb] Client omni.kit.viewport.legacy_gizmos has acquired [carb::settings::ISettings v1.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-11-12T17:06:23Z [238,282ms] [Warning] [carb] Client omni.kit.viewport.legacy_gizmos has acquired [carb::dictionary::IDictionary v1.2] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-11-12T17:06:23Z [238,851ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:06:51Z [266,541ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:07:20Z [295,670ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:07:44Z [320,065ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:08:13Z [348,924ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:09:05Z [400,320ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:09:32Z [427,526ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:09:54Z [449,371ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:10:17Z [472,240ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:10:40Z [495,440ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:11:03Z [518,535ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:11:39Z [554,366ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:12:08Z [583,211ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:12:41Z [616,623ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:13:16Z [651,357ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:13:41Z [676,160ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-11-12T17:14:06Z [701,231ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.6 [0.04740842059254646, -0.12172526866197586, 0.01099995244294405]
+PHASE descend 2.8 [0.059719447046518326, -0.1272335797548294, 0.01099846139550209]
+PHASE close 3.6 [0.06475100666284561, -0.12170066684484482, 0.01099820714443922]
+PHASE lift 5.4 [0.08004829287528992, -0.13295279443264008, 0.010999983176589012]
+OBJECT_VALIDATION {'max_lift_m': 0.0001683942973613739, 'final_object_m': [0.08004829287528992, -0.13295279443264008, 0.010999983176589012], 'min_object_workspace_clearance_m': -7.543204657799174e-05}
+EPISODE_TIMING 640192 28 {'physics': 11.198, 'capture': 2.149, 'write': 0.201} total 16.611
+EPISODE_RESULT object_did_not_lift /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640192-ca201358
+EPISODE_START train cube 640193
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+PHASE pregrasp 1.0 [0.1798972338438034, 0.08309881389141083, 0.01099995244294405]
+PHASE descend 1.8 [0.17989742755889893, 0.08309885859489441, 0.01099995244294405]
+PHASE close 2.6 [0.1801745444536209, 0.08396274596452713, 0.010999159887433052]
+PHASE lift 3.8 [0.17954914271831512, 0.0837644413113594, 0.05506933107972145]
+PHASE transfer_via 4.2 [0.15861915051937103, 0.07406803220510483, 0.05538441985845566]
+PHASE transfer_via 4.8 [0.1720474362373352, 0.03149059787392616, 0.05530029535293579]
+PHASE transfer_via 5.4 [0.174175426363945, -0.013205908238887787, 0.05518706142902374]
+PHASE transfer_via 6.0 [0.1647983193397522, -0.05709308013319969, 0.0550544373691082]
+PHASE transfer_via 6.6 [0.14448203146457672, -0.09725908190011978, 0.05492202192544937]
+PHASE transfer_via 7.2 [0.11453399807214737, -0.13098286092281342, 0.05481063947081566]
+PHASE transfer_via 7.8 [0.07693661004304886, -0.1559426188468933, 0.054734308272600174]
+PHASE transfer_via 8.4 [0.0342097170650959, -0.17041082680225372, 0.05469522997736931]
+PHASE transfer 9.0 [0.030554456636309624, -0.15159179270267487, 0.054879698902368546]
+PHASE place 10.4 [0.029989009723067284, -0.15161435306072235, 0.015298399142920971]
+PHASE release 11.2 [0.03045695461332798, -0.14924322068691254, 0.011000009253621101]
+OBJECT_VALIDATION {'max_lift_m': 0.04966134577989578, 'final_object_m': [0.030457358807325363, -0.14924313127994537, 0.01099995244294405], 'min_object_workspace_clearance_m': -0.0038736414978074174}
+EPISODE_TIMING 640193 60 {'physics': 22.968, 'capture': 4.01, 'write': 0.448} total 31.285
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/data/mycobot-advanced-180-20261112/yellow-rule-replay/episodes/train-cube-640193-0e19347e
+COLLECTION_SUMMARY {'attempts': 25, 'successes': 23}
+2026-11-12T17:14:22Z [717,832ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+[747.589s] Simulation App Shutting Down

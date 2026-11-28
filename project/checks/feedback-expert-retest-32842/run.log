@@ -1,0 +1,5 @@
+START sphere 1794541031.5987558
+EXIT sphere 0 [[680039, 'stalled_retreat'], [680041, 'stalled_retreat'], [680050, 'stalled_retreat']]
+START cube 1794541185.5531962
+EXIT cube 0 [[633110, 'placed_and_stable']]
+DONE

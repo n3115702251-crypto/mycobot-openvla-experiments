@@ -1,0 +1,39 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-formal-clean-lr5e4-14400-20261115/checkpoints/step-00014400",
+  "cases": [
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": 2
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 6,
+        "yaw": 0
+      }
+    }
+  ],
+  "workers": 1,
+  "horizon_s": 20,
+  "table_protection": "physx_collision_and_joint_drive_limits",
+  "renderer": "PathTracing-64spp-OptiX-requested-unavailable-1subframe-no-background-props"
+}

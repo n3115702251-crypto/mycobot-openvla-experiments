@@ -1,0 +1,46 @@
+{
+  "command": [
+    "/root/autodl-tmp/vla-project/envs/openvla/bin/python",
+    "-B",
+    "-u",
+    "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/train.py",
+    "--dataset",
+    "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/dataset-manifest.json",
+    "--start",
+    "/root/autodl-tmp/vla-project/runs/mycobot-mixed-180-rim-20261114/checkpoints/step-00000320",
+    "--history-version",
+    "previous-grip-and-tool-travel-v2",
+    "--lr",
+    "0.00008",
+    "--seed",
+    "1623",
+    "--micro-batch",
+    "28",
+    "--steps",
+    "4800",
+    "--save-every",
+    "1200"
+  ],
+  "data": "/root/autodl-tmp/vla-project/data/mycobot-mixed-180-rim-20261114/rlds/dataset-manifest.json",
+  "step_budget": 4800,
+  "effective_batch": 28,
+  "requested_frame_draws": 134400,
+  "initial_validation_step": 1200,
+  "maximum_lr": 8e-05,
+  "minimum_lr": 2e-05,
+  "preprocessing": {
+    "enabled_from_step": 1201,
+    "workers": 6,
+    "checked_batches": 8,
+    "serial_seconds_per_batch": 0.6,
+    "parallel_seconds_per_batch": 0.111,
+    "equal_tensors": true
+  },
+  "extension": {
+    "interval": 1200,
+    "check_same_scenes": 15,
+    "confirmation_scenes": 30,
+    "fixed_lr_after_4800": 2e-05,
+    "criterion": "gain at least two completions versus best checkpoint, no shape down by more than one; confirm marginal results on 30"
+  }
+}

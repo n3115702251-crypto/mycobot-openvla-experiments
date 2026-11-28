@@ -1,0 +1,307 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+  "cases": [
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800001,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 1,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 2,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cube",
+      "seed": 1800005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 5,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 2,
+        "yaw": 0
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801001,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": 1
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": 2
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 5,
+        "yaw": 3
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 6,
+        "yaw": 4
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 7,
+        "yaw": 5
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802001,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 5,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 6,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 7,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder",
+      "seed": 1802005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 1,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 6,
+        "yaw": 0
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803001,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 7,
+        "yaw": 1
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": 2
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 1,
+        "yaw": 3
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 2,
+        "yaw": 4
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "cylinder-side",
+      "seed": 1803005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": 5
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804000,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 0,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804001,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 1,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 2,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804004,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": null
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804005,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 5,
+        "yaw": null
+      }
+    }
+  ],
+  "workers": 4,
+  "horizon_s": 20
+}

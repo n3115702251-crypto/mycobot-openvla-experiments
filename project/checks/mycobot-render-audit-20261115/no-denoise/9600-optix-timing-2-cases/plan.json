@@ -1,0 +1,29 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/checkpoints/step-00009600",
+  "cases": [
+    {
+      "split": "validation",
+      "shape": "box",
+      "seed": 1801002,
+      "appearance": "nominal",
+      "sampling": {
+        "direction": 4,
+        "yaw": 2
+      }
+    },
+    {
+      "split": "validation",
+      "shape": "sphere",
+      "seed": 1804003,
+      "appearance": "everyday",
+      "sampling": {
+        "direction": 3,
+        "yaw": null
+      }
+    }
+  ],
+  "workers": 1,
+  "horizon_s": 20,
+  "table_protection": "physx_collision_and_joint_drive_limits",
+  "renderer": "PathTracing-64spp-OptiX-full-spatial-1subframe"
+}

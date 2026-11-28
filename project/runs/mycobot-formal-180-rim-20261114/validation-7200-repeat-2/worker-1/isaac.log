@@ -1,0 +1,696 @@
+
+NEW WORKER ATTEMPT 1 missing=[1800001, 1800003, 1800005, 1801001, 1801003, 1801005, 1802001, 1802003, 1802005, 1803001, 1803003, 1803005, 1804001, 1804003, 1804005]
+Starting kit application with the following args:  ['/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=160', '--/app/renderer/resolution/height=120', '--/app/window/width=160', '--/app/window/height=120', '--/renderer/multiGpu/enabled=False', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts', '--ext-folder', '/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/apps', '--/renderer/skipWhileMinimized=false', '--/app/content/emptyStageOnStart=false', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=4', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=4', '--portable', '--no-window', '--/app/window/hideUi=1', '--allow-root']
+Passing the following args to the base kit application:  ['--config', '/root/autodl-tmp/vla-project/configs/mycobot-collection-rounded-rim.json', '--trial-manifest', '/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/worker-1/cases.json', '--shape', 'cube', '--split', 'validation', '--seed', '1800001', '--appearance', 'everyday', '--output', '/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes', '--policy-port', '52255', '--policy-horizon-seconds', '20', '--policy-floor-margin-m', '0.002', '--physics-only', '--capture-subframes', '4', '--min-free-gb', '15']
+2026-11-14T12:48:32Z [Info] [carb] Logging to file: /root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/logs/Kit/Isaac-Sim Python/6.0/kit_20261114_204832.log
+[0.091s] [ext: omni.assets.plugins-0.0.0] startup
+[0.091s] [ext: omni.blobkey-1.1.2] startup
+[0.092s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.551s] [ext: omni.client.lib-1.1.1] startup
+[0.564s] [ext: omni.client-1.3.0] startup
+[0.570s] [ext: omni.protobuf.lib-1.0.0] startup
+[0.571s] [ext: omni.grpc.lib-1.0.0] startup
+[0.575s] [ext: omni.metrics.core-0.0.3] startup
+[0.575s] [ext: omni.datastore-0.0.0] startup
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1794660512.709855   38828 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1794660512.709874   38828 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+[0.575s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.578s] [ext: omni.hsscclient-1.1.4] startup
+[0.578s] [ext: omni.stats-1.0.1] startup
+[0.579s] [ext: omni.ujitso.default-1.0.0] startup
+[0.586s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.899s] [ext: carb.windowing.plugins-1.0.1] startup
+[0.900s] [ext: omni.kit.renderer.init-1.0.1] startup
+2026-11-14T12:48:33Z [945ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.82.09     | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA RTX PRO 6000 Blackwell .. | Yes: 0 |     | 97887   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2bb5      | bf272577.. |
+|     |                                  |        |     |            | 49        |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 5.15.0-78-generic
+| Processor: Intel(R) Xeon(R) Platinum 8470Q
+| Bare Metal Cores: 104 | Bare Metal Logical Cores: 208
+| Core Usage Quota: 22
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 112640 | Free Memory: 81581
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0
+|---------------------------------------------------------------------------------------------|
+2026-11-14T12:48:34Z [1,939ms] [Warning] [omni.rtx] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+[2.443s] [ext: omni.kit.pipapi-0.0.0] startup
+[2.445s] [ext: omni.kit.pip_archive-0.0.0] startup
+[2.445s] [ext: isaacsim.pip.newton-0.6.0] startup
+[2.445s] [ext: omni.pip.compute-1.9.0] startup
+[2.446s] [ext: omni.isaac.core_archive-5.3.0] startup
+[2.446s] [ext: omni.kit.telemetry-0.5.2] startup
+[2.473s] [ext: omni.kit.loop-isaac-1.6.0] startup
+[2.474s] [ext: omni.kit.test-2.0.7] startup
+[2.544s] [ext: omni.materialx.libs-1.0.9] startup
+[2.552s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[2.553s] [ext: omni.usd.config-1.0.7] startup
+[2.557s] [ext: omni.usd.libs-1.0.3] startup
+[2.646s] [ext: omni.iray.libs-0.0.1] startup
+[2.653s] [ext: omni.mdl-57.0.3] startup
+[2.731s] [ext: omni.mdl.neuraylib-0.2.20] startup
+[2.734s] [ext: omni.kit.usd.mdl-1.1.9] startup
+[2.889s] [ext: omni.appwindow-1.2.2] startup
+[2.892s] [ext: omni.kit.renderer.core-1.2.2] startup
+2026-11-14T12:48:35Z [2,937ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-14T12:48:35Z [2,937ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[3.037s] [ext: omni.kit.renderer.capture-2.0.1] startup
+[3.039s] [ext: omni.kit.renderer.imgui-2.0.6] startup
+2026-11-14T12:48:35Z [3,004ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-14T12:48:35Z [3,004ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+2026-11-14T12:48:35Z [3,005ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.
+2026-11-14T12:48:35Z [3,005ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)
+[3.154s] [ext: omni.ui-3.1.3] startup
+[3.167s] [ext: omni.kit.mainwindow-1.0.3] startup
+[3.168s] [ext: carb.audio-0.1.0] startup
+[3.173s] [ext: omni.uiaudio-1.0.0] startup
+[3.174s] [ext: omni.kit.uiapp-0.0.0] startup
+[3.174s] [ext: omni.usd.schema.metrics.assembler-110.1.0] startup
+[3.177s] [ext: omni.usd.schema.audio-0.0.1] startup
+[3.180s] [ext: omni.usd_resolver-1.0.0] startup
+[3.184s] [ext: omni.usd.core-1.8.3] startup
+[3.187s] [ext: omni.metropolis.schema-0.0.3] startup
+[3.188s] [ext: isaacsim.anim.robot.schema-0.1.1] startup
+[3.189s] [ext: omni.usd.schema.anim-0.0.1] startup
+[3.209s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[3.212s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[3.218s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[3.221s] [ext: omni.activity.core-1.0.3] startup
+[3.222s] [ext: omni.cubric-0.1.0] startup
+[3.222s] [ext: omni.graph.exec-0.9.6] startup
+[3.223s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[3.227s] [ext: usdrt.scenegraph-7.6.3] startup
+[3.258s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[3.264s] [ext: omni.inspect-1.0.2] startup
+[3.266s] [ext: omni.kit.actions.core-1.0.0] startup
+[3.268s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[3.269s] [ext: omni.kit.commands-1.5.0] startup
+[3.273s] [ext: omni.kit.exec.core-0.13.5] startup
+[3.274s] [ext: omni.kit.usd_undo-0.1.8] startup
+[3.275s] [ext: omni.kit.window.popup_dialog-2.0.25] startup
+[3.279s] [ext: omni.kit.widget.nucleus_connector-2.3.1] startup
+[3.282s] [ext: omni.timeline-1.1.0] startup
+[3.284s] [ext: omni.usd-1.15.2] startup
+[3.327s] [ext: omni.graph.core-3.1.2] startup
+[3.329s] [ext: omni.kit.notification_manager-1.0.11] startup
+[3.331s] [ext: isaacsim.core.deprecation_manager-0.4.2] startup
+[3.332s] [ext: isaacsim.replicator.agent.schema-0.1.1] startup
+[3.333s] [ext: isaacsim.robot.schema-6.3.6] startup
+[3.338s] [ext: isaacsim.robot_motion.schema-0.2.0] startup
+[3.339s] [ext: omni.anim.behavior.schema-110.1.0] startup
+[3.343s] [ext: omni.anim.graph.schema-110.1.1] startup
+[3.349s] [ext: omni.anim.navigation.schema-110.1.0] startup
+[3.352s] [ext: omni.behavior.tree.schema-110.1.0] startup
+[3.353s] [ext: omni.isaac.ml_archive-3.3.0] startup
+[3.353s] [ext: omni.kit.asset_converter-5.1.4] startup
+[3.366s] [ext: omni.pip.cloud-1.5.3] startup
+[3.369s] [ext: omni.usd.schema.flow-110.0.0] startup
+[3.369s] [ext: omni.usd.schema.mujoco-1.1.0] startup
+[3.370s] [ext: omni.usd.schema.newton-1.2.0] startup
+[3.370s] [ext: omni.usd.schema.omni_lens_distortion-1.0.0] startup
+[3.371s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[3.371s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[3.380s] [ext: omni.usd.schema.omniscripting-1.0.1] startup
+[3.384s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[3.388s] [ext: omni.usd.schema.physx-110.1.11] startup
+[3.422s] [ext: omni.usd.schema.render_settings.rtx-1.0.2] startup
+[3.426s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[3.426s] [ext: isaacsim.core.version-2.1.0] startup
+[3.427s] [ext: omni.kit.menu.core-1.2.0] startup
+[3.428s] [ext: omni.kit.menu.utils-2.2.3] startup
+[3.436s] [ext: isaacsim.app.about-2.3.0] startup
+[3.441s] [ext: isaacsim.asset.transformer-1.2.3] startup
+[3.445s] [ext: omni.scene.optimizer.core-110.1.0] startup
+[3.497s] [ext: isaacsim.asset.importer.utils-1.8.0] startup
+[3.500s] [ext: omni.convexdecomposition-110.1.11] startup
+[3.502s] [ext: omni.physics-110.1.11] startup
+[3.505s] [ext: omni.physx.gpu-110.1.11] startup
+[3.506s] [ext: omni.physx.foundation-110.1.11] startup
+[3.507s] [ext: omni.usdphysics-110.1.11] startup
+[3.509s] [ext: omni.physx.cooking-110.1.11] startup
+[3.511s] [ext: omni.physx-110.1.11] startup
+[3.522s] [ext: omni.physics.physx-110.1.11] startup
+[3.524s] [ext: isaacsim.asset.exporter.urdf-2.0.3] startup
+[3.534s] [ext: omni.kit.clipboard-1.1.1] startup
+[3.535s] [ext: omni.kit.usd.layers-2.6.1] startup
+[3.543s] [ext: omni.kit.widget.context_menu-1.4.0] startup
+[3.545s] [ext: omni.kit.context_menu-1.9.0] startup
+[3.546s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[3.548s] [ext: omni.kit.widget.nucleus_info-2.0.2] startup
+[3.549s] [ext: omni.kit.search_core-1.0.8] startup
+[3.549s] [ext: omni.kit.widget.path_field-2.0.13] startup
+[3.550s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[3.551s] [ext: omni.kit.widget.filebrowser-2.13.4] startup
+[3.556s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[3.559s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[3.560s] [ext: omni.kit.widget.search_delegate-1.0.9] startup
+[3.561s] [ext: omni.ui.scene-2.0.1] startup
+[3.566s] [ext: omni.kit.window.filepicker-2.15.5] startup
+[3.581s] [ext: omni.kit.window.file_importer-1.1.21] startup
+[3.583s] [ext: omni.kit.material.library-3.1.2] startup
+[3.590s] [ext: isaacsim.asset.transformer.rules-1.7.8] startup
+[3.603s] [ext: omni.usdex.libs-2.2.2] startup
+[3.611s] [ext: isaacsim.asset.importer.mjcf-3.10.0] startup
+[3.614s] [ext: isaacsim.asset.importer.urdf-3.11.0] startup
+[3.619s] [ext: omni.kit.primitive.mesh-1.1.0] startup
+[3.622s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[3.622s] [ext: omni.kit.stage_templates-2.0.2] startup
+[3.624s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[3.627s] [ext: omni.warp.core-1.13.0] startup
+[3.922s] [ext: isaacsim.core.experimental.utils-0.17.1] startup
+[3.923s] [ext: omni.physics.stageupdate-110.1.11] startup
+[3.925s] [ext: omni.physics.tensors-110.1.11] startup
+[3.931s] [ext: omni.physx.tensors-110.1.11] startup
+[3.936s] [ext: isaacsim.core.simulation_manager-1.15.4] startup
+2026-11-14T12:48:36Z [3,913ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+2026-11-14T12:48:36Z [3,913ms] [Warning] [isaacsim.core.simulation_manager.plugin] USD stage is not available; stage-opened subscription is deferred
+[3.952s] [ext: isaacsim.storage.native-1.9.2] startup
+[3.953s] [ext: omni.usd.metrics.assembler.physics-110.1.11] startup
+[3.955s] [ext: isaacsim.core.utils-4.1.6] startup
+[3.958s] [ext: isaacsim.core.prims-0.11.6] startup
+[5.361s] [ext: isaacsim.core.api-5.2.12] startup
+[5.370s] [ext: isaacsim.core.cloner-1.7.2] startup
+[5.371s] [ext: isaacsim.test.docstring-1.3.1] startup
+[5.376s] [ext: isaacsim.core.experimental.prims-1.8.8] startup
+[5.405s] [ext: isaacsim.core.experimental.primdata-0.3.2] startup
+[5.407s] [ext: omni.graph.tools-1.81.0] startup
+[5.436s] [ext: omni.graph-1.142.5] startup
+[5.485s] [ext: isaacsim.core.experimental.actuators-0.1.0] startup
+[8.528s] [ext: isaacsim.core.experimental.materials-0.7.0] startup
+[8.532s] [ext: isaacsim.core.experimental.objects-0.8.0] startup
+[8.619s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[8.622s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[8.623s] [ext: omni.index.libs-387500.3473.0] startup
+[8.623s] [ext: omni.index-1.0.1] startup
+[8.624s] [ext: omni.ujitso.client-0.0.0] startup
+[8.624s] [ext: omni.usd.schema.playback-1.0.0] startup
+[8.629s] [ext: omni.volume-0.5.2] startup
+[8.637s] [ext: omni.hydra.rtx-1.0.3] startup
+2026-11-14T12:48:40Z [8,619ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[8.675s] [ext: omni.kit.hydra_texture-1.6.0] startup
+[8.680s] [ext: omni.kit.raycast.query-1.2.0] startup
+[8.685s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[8.688s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[8.689s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[8.693s] [ext: omni.kit.widget.viewport-109.2.0] startup
+[8.699s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[8.700s] [ext: omni.kit.viewport.window-109.0.2] startup
+[8.721s] [ext: omni.kit.viewport.utility-2.0.1] startup
+[8.723s] [ext: isaacsim.core.rendering_manager-0.4.2] startup
+[8.755s] [ext: omni.graph.action_core-1.1.9] startup
+[8.758s] [ext: omni.graph.action_nodes_core-2.10.2] startup
+[8.761s] [ext: omni.graph.action_nodes-2.10.3] startup
+[8.807s] [ext: omni.graph.action-2.10.2] startup
+[8.809s] [ext: omni.graph.image.core-0.6.1] startup
+[8.810s] [ext: omni.graph.image.nodes-1.3.1] startup
+[8.811s] [ext: omni.graph.nodes_core-2.10.3] startup
+[8.818s] [ext: omni.graph.nodes-2.11.1] startup
+[8.825s] [ext: omni.kit.hotkeys.core-1.3.12] startup
+[8.826s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[8.829s] [ext: omni.kit.property.adapter.usd-1.0.5] startup
+[8.831s] [ext: omni.kit.widget.filter-1.1.5] startup
+[8.833s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[8.834s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[8.836s] [ext: omni.kit.window.file_exporter-1.0.36] startup
+[8.838s] [ext: omni.kit.widget.stage-4.3.0] startup
+[8.849s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[8.850s] [ext: omni.kit.window.file-2.0.10] startup
+[8.854s] [ext: omni.kit.window.content_browser-3.1.8] startup
+[8.867s] [ext: omni.kit.window.property-1.15.1] startup
+[8.881s] [ext: omni.kit.property.usd-4.8.1] startup
+[8.895s] [ext: omni.graph.scriptnode-2.10.2] startup
+[8.911s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[8.912s] [ext: omni.kit.widget.settings-2.0.0] startup
+[8.915s] [ext: omni.kit.window.preferences-1.8.3] startup
+[8.923s] [ext: omni.kit.viewport.menubar.core-107.2.2] startup
+[8.940s] [ext: omni.syntheticdata-0.6.15] startup
+[8.986s] [ext: omni.replicator.nv-1.1.1] startup
+[8.994s] [ext: omni.videoencoding-0.2.1] startup
+[8.996s] [ext: omni.replicator.core-1.13.25] startup
+2026-11-14T12:48:41Z [8,969ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+Warp 1.13.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA RTX PRO 6000 Blackwell Server Edition" (95 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.13.0
+2026-11-14T12:48:41Z [9,087ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[9.344s] [ext: isaacsim.core.nodes-5.10.4] startup
+[9.392s] [ext: isaacsim.core.throttling-2.3.3] startup
+[9.394s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[9.395s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[9.418s] [ext: omni.kit.window.extensions-1.5.7] startup
+[9.425s] [ext: isaacsim.gui.components-1.8.4] startup
+[9.431s] [ext: isaacsim.robot.surface_gripper-3.6.1] startup
+[9.451s] [ext: isaacsim.robot.manipulators-3.4.4] startup
+[9.468s] [ext: isaacsim.robot_motion.lula-4.1.2] startup
+[9.476s] [ext: isaacsim.robot_motion.motion_generation-8.2.8] startup
+[9.484s] [ext: isaacsim.cortex.framework-1.0.17] startup
+[9.486s] [ext: isaacsim.cortex.behaviors-2.0.16] startup
+[9.488s] [ext: isaacsim.examples.base-1.3.1] startup
+[9.490s] [ext: omni.kit.widget.zoombar-1.0.7] startup
+[9.492s] [ext: omni.kit.browser.core-2.3.18] startup
+[9.496s] [ext: omni.kit.browser.folder.core-2.0.2] startup
+[9.502s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[9.503s] [ext: omni.kit.window.stage-2.6.1] startup
+[9.507s] [ext: omni.kit.menu.stage-1.2.7] startup
+[9.509s] [ext: omni.kit.usd.collect-3.0.5] startup
+[9.512s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[9.513s] [ext: omni.kit.tool.collect-2.2.19] startup
+[9.516s] [ext: isaacsim.examples.browser-0.3.1] startup
+[9.519s] [ext: omni.kit.search.files-1.0.4] startup
+[9.521s] [ext: omni.kit.widget.calendar-1.0.9] startup
+[9.523s] [ext: omni.kit.widget.extended_searchfield-1.0.31] startup
+[9.533s] [ext: omni.simready.content.browser-0.3.7] startup
+[9.670s] [ext: isaacsim.gui.content_browser-0.4.2] startup
+[9.674s] [ext: omni.kit.selection-0.1.6] startup
+[9.676s] [ext: isaacsim.gui.menu-2.10.5] startup
+[9.687s] [ext: isaacsim.gui.property-1.6.2] startup
+[9.696s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[9.702s] [ext: omni.kit.viewport.menubar.display-107.1.3] startup
+[9.704s] [ext: isaacsim.gui.sensors.icon-2.2.0] startup
+[9.708s] [ext: omni.behavior.scripting.core-110.1.0] startup
+[9.711s] [ext: isaacsim.replicator.behavior-1.5.3] startup
+[9.712s] [ext: isaacsim.replicator.experimental.domain_randomization-1.2.4] startup
+[9.740s] [ext: isaacsim.replicator.domain_randomization-1.2.1] startup
+[9.850s] [ext: isaacsim.replicator.writers-1.5.3] startup
+[9.887s] [ext: isaacsim.robot.experimental.wheeled_robots-0.2.9] startup
+[9.919s] [ext: isaacsim.robot.policy.examples-5.2.11] startup
+[9.951s] [ext: isaacsim.robot.wheeled_robots-5.2.3] startup
+[9.956s] [ext: isaacsim.robot.wheeled_robots.nodes-0.1.2] startup
+[9.986s] [ext: isaacsim.robot_motion.experimental.motion_generation-6.1.2] startup
+[10.002s] [ext: isaacsim.robot_motion.cumotion-1.3.0] startup
+[10.020s] [ext: omni.kit.numpy.common-0.1.3] startup
+[10.022s] [ext: isaacsim.sensors.camera-1.7.8] startup
+[10.069s] [ext: isaacsim.sensors.experimental.physics-3.0.1] startup
+[10.079s] [ext: omni.sensors.net-1.0.1] startup
+[10.086s] [ext: omni.sensors.nv.common-3.0.0] startup
+[10.102s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[10.106s] [ext: omni.sensors.nv.acoustic-3.0.0] startup
+[10.109s] [ext: omni.sensors.nv.ids-2.0.1] startup
+[10.112s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[10.116s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[10.120s] [ext: isaacsim.sensors.experimental.rtx-1.4.3] startup
+[10.530s] [ext: isaacsim.sensors.physics.nodes-1.5.2] startup
+[10.541s] [ext: isaacsim.util.debug_draw-3.2.2] startup
+[10.548s] [ext: isaacsim.sensors.physx-2.5.4] startup
+[10.559s] [ext: isaacsim.sensors.rtx-15.17.0] startup
+[10.574s] [ext: isaacsim.simulation_app-2.18.3] startup
+[10.575s] [ext: omni.anim.curve.core-1.6.0] startup
+[10.589s] [ext: omni.graph.ui_nodes-2.10.5] startup
+[10.635s] [ext: omni.hydra.scene_api-0.1.3] startup
+[10.643s] [ext: omni.kit.manipulator.camera-110.0.0] startup
+[10.648s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[10.650s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[10.656s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[10.664s] [ext: omni.kit.manipulator.tool.snap-1.5.14] startup
+[10.669s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[10.671s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[10.679s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[10.681s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[10.681s] [ext: omni.kit.manipulator.selection-109.0.1] startup
+[10.682s] [ext: omni.kit.menu.create-2.0.2] startup
+[10.685s] [ext: omni.kit.property.audio-1.0.16] startup
+[10.689s] [ext: omni.kit.property.camera-1.0.14] startup
+[10.690s] [ext: omni.kit.property.geometry-2.1.2] startup
+[10.695s] [ext: omni.kit.property.light-1.0.14] startup
+2026-11-14T12:48:42Z [10,693ms] [Warning] [omni.usd] Encountered USD Warnings but USD Diagnostics are currently muted. To view USD Warnings, please set the '/persistent/app/usd/muteUsdDiagnostics' setting to false in Preferences page.
+[10.740s] [ext: omni.kit.property.material-1.14.2] startup
+[10.747s] [ext: omni.kit.property.render-1.2.2] startup
+[10.749s] [ext: omni.kit.property.transform-1.6.9] startup
+[10.753s] [ext: omni.kit.property.bundle-1.5.1] startup
+[10.755s] [ext: omni.kit.usdz_export-1.1.0] startup
+[10.759s] [ext: omni.kit.tool.asset_importer-5.2.0] startup
+[10.767s] [ext: omni.kit.ui.actions-1.0.5] startup
+[10.769s] [ext: omni.kit.viewport.menubar.camera-107.0.10] startup
+[10.777s] [ext: omni.kit.viewport.menubar.lighting-107.3.2] startup
+[10.780s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[10.783s] [ext: omni.kit.viewport.menubar.settings-110.0.1] startup
+[10.788s] [ext: omni.kit.window.console-1.1.8] startup
+[10.793s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[10.796s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[10.799s] [ext: omni.ocio-0.1.1] startup
+[10.800s] [ext: omni.physx.commands-110.1.11] startup
+[10.805s] [ext: omni.replicator.replicator_yaml-2.0.12] startup
+[10.822s] [ext: omni.rtx.window.settings-0.8.0] startup
+[10.827s] [ext: omni.rtx.settings.core-0.7.0] startup
+[10.838s] [ext: omni.usd.metrics.assembler.ui-110.1.1] startup
+[10.847s] [ext: semantics.schema.editor-2.0.2] startup
+[10.851s] [ext: semantics.schema.property-2.0.1] startup
+[10.854s] [ext: omni.kit.menu.common-2.0.2] startup
+[10.855s] [ext: isaacsim.exp.base-6.0.0] startup
+[10.856s] [ext: isaacsim.exp.base.python-6.0.0] startup
+[10.858s] Simulation App Starting
+[10.907s] Viewport updates disabled
+[10.907s] Simulation App Startup Complete
+[10.907s] app ready
+EPISODE_START validation cube 1800001
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+2026-11-14T12:48:45Z [13,638ms] [Warning] [carb.audio.device] audio device is misconfigured or broken {deviceIndex = 0, name = 'default'} (The device is likely misconfigured, check your $HOME/.asoundrc)
+2026-11-14T12:48:45Z [13,638ms] [Warning] [carb.audio.output] failed to retrieve the capabilities for device 0 {result = eDeviceLost (2)}
+2026-11-14T12:48:45Z [13,638ms] [Warning] [carb.audio.context] failed to set the requested output during context creation.  Using a null streamer instead {result = eDeviceLost (2)}
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+2026-11-14T12:48:46Z [13,986ms] [Warning] [omni.rtx] Trying to initialize NGX without vkGetInstanceProcAddr and vkGetDeviceProcAddr pointer-to-functions.
+2026-11-14T12:48:46Z [13,986ms] [Error] [omni.rtx] Could not get NGX parameters block because NGX isn't enabled.
+2026-11-14T12:48:46Z [13,986ms] [Error] [omni.rtx] Failed to create NGX context.
+2026-11-14T12:48:46Z [13,986ms] [Warning] [carb.scenerenderer-rtx.plugin] Failed to create NGX context.
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.35385513305664e-05, 'gripper_error_rad': 0.000431507229805006, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938480943441391, 0.0025555130559951067, 0.387871116399765, 0.139568492770195, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950495421886444], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+2026-11-14T12:48:47Z [15,695ms] [Warning] [omni.syntheticdata.plugin] OgnSdPostRenderVarToHost : rendervar copy from texture directly to host buffer is counter-performant. Please use copy from texture to device buffer first.
+OBJECT_VALIDATION {'max_lift_m': 0.040483321994543076, 'final_object_m': [0.14940771460533142, -0.09413539618253708, 0.010999948717653751], 'min_object_workspace_clearance_m': 0.0352171855976421}
+EPISODE_TIMING 1800001 47 {'physics': 14.984, 'capture': 4.029, 'write': 0.524} total 37.518
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cube-1800001-a51fa80f
+EPISODE_START validation cube 1800003
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/socket.py", line 720 in readinto
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 297 in _read_status
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 336 in begin
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 1450 in getresponse
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1348 in do_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1373 in http_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 492 in _call_chain
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 532 in _open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 515 in open
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 470 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 0.047204699367284775, 'final_object_m': [0.11301683634519577, 0.040735770016908646, 0.010999943129718304], 'min_object_workspace_clearance_m': -0.02646230250621756}
+EPISODE_TIMING 1800003 101 {'physics': 31.444, 'capture': 5.695, 'write': 1.186} total 72.185
+EPISODE_RESULT time_limit /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cube-1800003-c1fc40c8
+EPISODE_START validation cube 1800005
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 0.0, 'final_object_m': [0.20227476954460144, 0.023799926042556763, 0.010999954305589199], 'min_object_workspace_clearance_m': 0.022755116330840403}
+EPISODE_TIMING 1800005 8 {'physics': 1.936, 'capture': 0.607, 'write': 0.072} total 6.625
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cube-1800005-404d9f6a
+EPISODE_START validation box 1801001
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+2026-11-14T12:50:41Z [129,102ms] [Warning] [omni.physicsschema.plugin] ScaleOrientation is not supported for rigid bodies, prim path: /World/Object. You may ignore this if the scale is close to uniform.
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/object_lookup.py", line 550 in split_graph_from_node_path
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/graph_controller.py", line 311 in __create_node
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/graph_controller.py", line 226 in create_node
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/controller.py", line 515 in _process_create_nodes
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/controller.py", line 1290 in __do_the_edits
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/controller.py", line 1374 in __edit
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.graph-1.142.5+6312fa25.lx64.r.cp312/omni/graph/core/_impl/controller.py", line 1173 in edit
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.replicator.core-1.13.25+110.1.1.lx64.r.cp312/omni/replicator/core/scripts/orchestrator.py", line 995 in _set_tick_graph
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.replicator.core-1.13.25+110.1.1.lx64.r.cp312/omni/replicator/core/scripts/orchestrator.py", line 716 in _initialize
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.replicator.core-1.13.25+110.1.1.lx64.r.cp312/omni/replicator/core/scripts/orchestrator.py", line 1774 in step
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 217 in observe
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 436 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 0.001605725847184658, 'final_object_m': [0.16049042344093323, -0.024566709995269775, 0.008999936282634735], 'min_object_workspace_clearance_m': 0.02868828797577587}
+EPISODE_TIMING 1801001 18 {'physics': 4.72, 'capture': 1.427, 'write': 0.189} total 14.38
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-box-1801001-c04628d8
+EPISODE_START validation box 1801003
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+2026-11-14T12:50:55Z [143,760ms] [Warning] [omni.physicsschema.plugin] ScaleOrientation is not supported for rigid bodies, prim path: /World/Object. You may ignore this if the scale is close to uniform.
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/socket.py", line 720 in readinto
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 297 in _read_status
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 336 in begin
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 1450 in getresponse
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1348 in do_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1373 in http_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 492 in _call_chain
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 532 in _open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 515 in open
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 470 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 0.06843548268079758, 'final_object_m': [0.06924210488796234, -0.011006655171513557, 0.06442834436893463], 'min_object_workspace_clearance_m': -0.062491026523645216}
+EPISODE_TIMING 1801003 101 {'physics': 28.389, 'capture': 6.333, 'write': 1.162} total 71.071
+EPISODE_RESULT time_limit /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-box-1801003-c6169e2d
+EPISODE_START validation box 1801005
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+2026-11-14T12:52:06Z [214,531ms] [Warning] [carb] Client omni.hydratexture.plugin has acquired [carb::settings::ISettings v1.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 0.04200815036892891, 'final_object_m': [0.1797984391450882, 0.06518548727035522, 0.00899994932115078], 'min_object_workspace_clearance_m': 0.016068731440654238}
+EPISODE_TIMING 1801005 58 {'physics': 16.375, 'capture': 3.703, 'write': 0.619} total 40.938
+EPISODE_RESULT placed_and_stable /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-box-1801005-781388d2
+EPISODE_START validation cylinder 1802001
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+2026-11-14T12:52:47Z [255,492ms] [Warning] [carb] Client omni.hydratexture.plugin has acquired [carb::dictionary::IDictionary v1.2] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/socket.py", line 720 in readinto
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 297 in _read_status
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 336 in begin
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 1450 in getresponse
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1348 in do_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1373 in http_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 492 in _call_chain
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 532 in _open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 515 in open
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 470 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 0.035419199615716934, 'final_object_m': [0.11118370294570923, -0.1123998761177063, 0.012483612634241581], 'min_object_workspace_clearance_m': 0.002463626309846201}
+EPISODE_TIMING 1802001 35 {'physics': 11.553, 'capture': 2.022, 'write': 0.42} total 27.537
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cylinder-1802001-65b0dd96
+EPISODE_START validation cylinder 1802003
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 0.0, 'final_object_m': [0.026784926652908325, 0.22104409337043762, 0.01199999637901783], 'min_object_workspace_clearance_m': 0.004899656312457618}
+EPISODE_TIMING 1802003 19 {'physics': 4.605, 'capture': 1.424, 'write': 0.196} total 14.074
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cylinder-1802003-76b3ee14
+EPISODE_START validation cylinder 1802005
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+2026-11-14T12:53:30Z [298,280ms] [Warning] [carb] Client omni.kit.viewport.legacy_gizmos has acquired [carb::settings::ISettings v1.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+2026-11-14T12:53:30Z [298,280ms] [Warning] [carb] Client omni.kit.viewport.legacy_gizmos has acquired [carb::dictionary::IDictionary v1.2] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+OBJECT_VALIDATION {'max_lift_m': 0.0, 'final_object_m': [0.1024918407201767, -0.09921771287918091, 0.012000013142824173], 'min_object_workspace_clearance_m': 0.01209487738123309}
+EPISODE_TIMING 1802005 10 {'physics': 2.362, 'capture': 0.772, 'write': 0.099} total 7.814
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cylinder-1802005-c7eca16f
+EPISODE_START validation cylinder-side 1803001
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 1.5747733414173126e-05, 'final_object_m': [0.11943067610263824, 0.17292407155036926, 0.01001542154699564], 'min_object_workspace_clearance_m': 0.006283257759629957}
+EPISODE_TIMING 1803001 16 {'physics': 4.441, 'capture': 1.187, 'write': 0.164} total 12.188
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cylinder-side-1803001-528f41f4
+EPISODE_START validation cylinder-side 1803003
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/socket.py", line 720 in readinto
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 297 in _read_status
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 336 in begin
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/http/client.py", line 1450 in getresponse
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1348 in do_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 1373 in http_open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 492 in _call_chain
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 532 in _open
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/urllib/request.py", line 515 in open
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 470 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 2.6561319828033447e-06, 'final_object_m': [0.03102012164890766, -0.17628522217273712, 0.00999999139457941], 'min_object_workspace_clearance_m': 0.007640922284579202}
+EPISODE_TIMING 1803003 21 {'physics': 5.868, 'capture': 1.628, 'write': 0.214} total 17.12
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cylinder-side-1803003-635f3311
+EPISODE_START validation cylinder-side 1803005
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 0.008487695828080177, 'final_object_m': [0.23797543346881866, 0.08211242407560349, 0.009954025037586689], 'min_object_workspace_clearance_m': -0.03353608379864376}
+EPISODE_TIMING 1803005 63 {'physics': 17.351, 'capture': 4.015, 'write': 0.708} total 44.303
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-cylinder-side-1803005-d54b05cd
+EPISODE_START validation sphere 1804001
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.kit.pip_archive-0.0.0+6312fa25.lx64.cp312/pip_prebundle/PIL/ImageFile.py", line 697 in _encode_tile
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.kit.pip_archive-0.0.0+6312fa25.lx64.cp312/pip_prebundle/PIL/ImageFile.py", line 662 in _save
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.kit.pip_archive-0.0.0+6312fa25.lx64.cp312/pip_prebundle/PIL/JpegImagePlugin.py", line 853 in _save
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/extscache/omni.kit.pip_archive-0.0.0+6312fa25.lx64.cp312/pip_prebundle/PIL/Image.py", line 2590 in save
+  File "/root/autodl-tmp/vla-project/tools/mycobot_dataset.py", line 39 in append
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 643 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 0.03881943225860596, 'final_object_m': [0.1694062352180481, -0.01554827019572258, 0.011750218458473682], 'min_object_workspace_clearance_m': 0.005230483695280411}
+EPISODE_TIMING 1804001 101 {'physics': 34.716, 'capture': 5.826, 'write': 1.031} total 76.154
+EPISODE_RESULT time_limit /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-sphere-1804001-b9152939
+EPISODE_START validation sphere 1804003
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py", line 746 in update
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 172 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+Timeout (0:01:05)!
+Thread 0x00007f6af11ac640 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/concurrent/futures/thread.py", line 90 in _worker
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1012 in run
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1075 in _bootstrap_inner
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/kit/python/lib/python3.12/threading.py", line 1032 in _bootstrap
+
+Thread 0x00007f72dbb79780 (most recent call first):
+  File "/root/autodl-tmp/vla-project/envs/isaac-sim-6.0.0/exts/isaacsim.core.simulation_manager/isaacsim/core/simulation_manager/impl/simulation_manager.py", line 932 in step
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 193 in advance
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 669 in execute
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 858 in main
+  File "/root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/collect.py", line 878 in <module>
+OBJECT_VALIDATION {'max_lift_m': 0.0, 'final_object_m': [0.8845590353012085, -16.701818466186523, -1331.32861328125], 'min_object_workspace_clearance_m': -16.49784770585567}
+EPISODE_TIMING 1804003 97 {'physics': 31.499, 'capture': 5.827, 'write': 1.147} total 71.302
+EPISODE_RESULT policy_target_outside_workspace /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-sphere-1804003-243795f4
+EPISODE_START validation sphere 1804005
+EVAL_SETUP USD scene ready
+EVAL_SETUP opening stage
+EVAL_SETUP USD stage opened
+EVAL_SETUP PhysX ['/World/PhysicsScene']
+EVAL_SETUP render product attached, starting timeline
+EVAL_SETUP initial app updates complete
+EVAL_SETUP physics clock 0.11666666666666667 0.016666666666666666 7 ['/World/PhysicsScene']
+HOME_DRIVE_CHECK {'arm_error_rad': 0.0047983219771781105, 'mimic_error_rad': 6.350874900817871e-05, 'gripper_error_rad': 0.00043152213096619985, 'actual_rad': [0.38817042112350464, 0.13088203966617584, -1.624609351158142, -0.0938481017947197, 0.0025555132888257504, 0.387871116399765, 0.1395684778690338, 0.1395273208618164, -0.1395677626132965, -0.1395321786403656, -0.1395120769739151, 0.13950496912002563], 'target_rad': [0.38809385895729065, 0.13442248106002808, -1.6198110580444336, -0.0929977223277092, 0.003097068751230836, 0.3880784511566162, 0.14000000059604645]}
+OBJECT_VALIDATION {'max_lift_m': 9.313225746154785e-10, 'final_object_m': [1.9400293827056885, -4.409087657928467, -1195.8082275390625], 'min_object_workspace_clearance_m': -4.592849551768993}
+EPISODE_TIMING 1804005 94 {'physics': 13.315, 'capture': 4.413, 'write': 0.983} total 43.464
+EPISODE_RESULT policy_ik_failed /root/autodl-tmp/vla-project/runs/mycobot-formal-180-rim-20261114/validation-7200-repeat-2/episodes/validation-sphere-1804005-d2540021
+COLLECTION_SUMMARY {'attempts': 15, 'successes': 2}
+[568.811s] Simulation App Shutting Down

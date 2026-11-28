@@ -1,0 +1,496 @@
+"""Collect an expert episode or evaluate a local OpenVLA policy in Isaac Sim 6.0."""
+from __future__ import annotations
+
+import argparse
+import faulthandler
+import io
+import json
+import os
+from pathlib import Path
+import sys
+
+sys.path.insert(0, "/root/autodl-tmp/vla-project/tools")
+from tempfile import TemporaryDirectory
+import traceback
+from urllib.request import ProxyHandler, Request, build_opener
+
+from isaacsim import SimulationApp
+
+
+def configure_physics(stage, robot_path, urdf, drives):
+    """Author the actuator and mimic constraints in the episode's own USD layer."""
+    from math import degrees
+    from xml.etree import ElementTree
+
+    from pxr import PhysxSchema, Usd, UsdPhysics
+
+    from mycobot_robot import ARM_JOINTS, GRIPPER_JOINT
+
+    joints = {p.GetName(): p for p in Usd.PrimRange(stage.GetPrimAtPath(robot_path))
+              if p.IsA(UsdPhysics.RevoluteJoint)}
+    for name in (*ARM_JOINTS, GRIPPER_JOINT):
+        gains = drives["gripper" if name == GRIPPER_JOINT else "arm"]
+        drive = UsdPhysics.DriveAPI.Apply(joints[name], "angular")
+        drive.CreateTypeAttr("force")
+        drive.CreateStiffnessAttr(gains["stiffness"])
+        drive.CreateDampingAttr(gains["damping"])
+        drive.CreateMaxForceAttr(gains["max_torque_nm"])
+
+    followers = {}
+    for joint in ElementTree.parse(urdf).getroot().findall("joint"):
+        mimic = joint.find("mimic")
+        if mimic is None:
+            continue
+        name = joint.get("name")
+        leader = mimic.get("joint")
+        if leader != GRIPPER_JOINT:
+            raise ValueError(f"Unexpected mimic leader {leader} for {name}")
+        multiplier = float(mimic.get("multiplier", 1))
+        offset = float(mimic.get("offset", 0))
+        axis = UsdPhysics.RevoluteJoint(joints[name]).GetAxisAttr().Get()
+        schema = PhysxSchema.PhysxMimicJointAPI.Apply(joints[name], f"rot{axis}")
+        schema.CreateReferenceJointRel().SetTargets([joints[leader].GetPath()])
+        schema.CreateGearingAttr(-multiplier)
+        schema.CreateOffsetAttr(-degrees(offset))
+        followers[name] = (multiplier, offset)
+    if not followers:
+        raise ValueError("The official adaptive gripper must contain mimic joints")
+    return followers
+
+
+def execute(app, args, cfg, directory):
+    from time import perf_counter
+
+    import numpy as np
+    import omni.timeline
+    from PIL import Image
+    from pxr import PhysxSchema, Usd, UsdPhysics
+    from scipy.spatial.transform import Rotation
+    from isaacsim.core.experimental.prims import Articulation, RigidPrim
+    from isaacsim.core.experimental.utils.stage import is_stage_loading, open_stage
+    from isaacsim.core.simulation_manager import SimulationManager
+    import omni.replicator.core as rep
+
+    from mycobot_dataset import ACTION_CONVENTION, EpisodeRecorder
+    from mycobot_history import RobotHistory
+    from mycobot_robot import (ARM_JOINTS, GRIPPER_JOINT, Arm, decode_action, encode_action,
+                               make_transform, pose_state, within_policy_reach)
+    from mycobot_scene import ROOT, camera_info, make_episode_scene
+    from mycobot_workspace import valid_placement, transfer_waypoints, workspace_clearance
+
+    episode_started = perf_counter()
+    timings = dict(physics=0.0, capture=0.0, write=0.0)
+    task = cfg["task"]
+    wood_sphere = task.get("wood_sphere") if args.shape == "sphere" else None
+    release_profile = wood_sphere.get("controlled_release") if wood_sphere else None
+    expert_motion = task.get("expert_motion") if not args.policy_port else None
+    smooth_phases = {"descend", "lift", "place", "retreat"}
+    calibration = cfg["robot_calibration"]
+    base = ROOT / cfg["scene"]
+    stage_file = directory / "episode.usda"
+    start, goal, size, appearance = make_episode_scene(stage_file, base, cfg, args.shape, args.seed, args.appearance)
+    stage = Usd.Stage.Open(str(stage_file))
+    camera = camera_info(stage, cfg)
+    if not args.commission and camera != cfg["camera"]["locked"]:
+        raise ValueError("Camera has changed since confirmation. Lock a new camera version before collection.")
+    print("EVAL_SETUP USD scene ready", flush=True)
+    roots = [str(prim.GetPath()) for prim in Usd.PrimRange(stage.GetPrimAtPath("/World/MyCobot"))
+             if prim.HasAPI(UsdPhysics.ArticulationRootAPI)]
+    if len(roots) != 1:
+        raise ValueError(f"Expected one imported myCobot articulation, found {roots}")
+    release_contact_names = []
+    release_contact_paths = ["/World/Table"]
+    if release_profile and release_profile.get("trace_finger_contact"):
+        fingertip_names = ("gripper_left1", "gripper_right1")
+        fingertips = {
+            prim.GetName(): str(prim.GetPath())
+            for prim in Usd.PrimRange(stage.GetPrimAtPath("/World/MyCobot"))
+            if prim.GetName() in fingertip_names and prim.HasAPI(UsdPhysics.RigidBodyAPI)
+        }
+        if set(fingertips) != set(fingertip_names):
+            raise ValueError(f"Expected two fingertip rigid bodies, found {fingertips}")
+        release_contact_names = list(fingertip_names)
+        release_contact_paths.extend(fingertips[name] for name in release_contact_names)
+    followers = configure_physics(stage, "/World/MyCobot", ROOT / cfg["robot_urdf"], task["joint_drives"])
+    physics_scene = stage.GetPrimAtPath("/World/PhysicsScene")
+    PhysxSchema.PhysxSceneAPI.Apply(physics_scene).CreateTimeStepsPerSecondAttr(int(task["physics_hz"]))
+    stage.GetRootLayer().Save()
+    del stage
+
+    opener = build_opener(ProxyHandler({}))
+    object_name = "horizontal cylinder" if args.shape == "cylinder-side" else args.shape
+    instruction = f"Pick up the {object_name} and place it inside the green target area."
+    history = None
+    if args.policy_port:
+        host = f"http://127.0.0.1:{args.policy_port}"
+        with opener.open(host + "/health", timeout=15) as response:
+            health = json.load(response)
+        if (health.get("camera"), health.get("action_convention")) != (camera, ACTION_CONVENTION):
+            raise ValueError("The policy camera or action convention does not match this scene.")
+        if health.get("history_version") is not None:
+            history = RobotHistory(health["history_version"])
+
+    print("EVAL_SETUP opening stage", flush=True)
+    opened_stage, _ = open_stage(str(stage_file))
+    if not opened_stage:
+        raise RuntimeError("Failed to open the episode stage in Isaac Sim")
+    for _ in range(600):
+        if not is_stage_loading():
+            break
+        app.update()
+    else:
+        raise RuntimeError("The local episode stage did not finish loading")
+    print("EVAL_SETUP USD stage opened", flush=True)
+    timeline = omni.timeline.get_timeline_interface()
+    app.set_setting("/app/player/useFixedTimeStepping", True)
+    physics_hz = task["physics_hz"]
+    control_hz = task["control_hz"]
+    if physics_hz % control_hz:
+        raise ValueError("Control rate must divide the physics rate")
+    stage_now = Usd.Stage.Open(str(stage_file))
+    scene_paths = [str(x.GetPath()) for x in stage_now.Traverse() if x.IsA(UsdPhysics.Scene)]
+    del stage_now
+    if scene_paths != ["/World/PhysicsScene"]:
+        raise ValueError(f"Unexpected physics scenes: {scene_paths}")
+    SimulationManager.set_default_physics_scene(scene_paths[0])
+    if SimulationManager.get_default_physics_scene() != scene_paths[0]:
+        raise RuntimeError("Could not bind the authored tabletop physics scene")
+    print("EVAL_SETUP PhysX", scene_paths, flush=True)
+    timeline.set_time_codes_per_second(physics_hz)
+    width, height = camera["resolution_wh"]
+    rep.orchestrator.set_capture_on_play(False)
+    render_product = rep.create.render_product(camera["prim"], (width, height))
+    rgb_annotator = rep.AnnotatorRegistry.get_annotator("rgb")
+    rgb_annotator.attach(render_product)
+    render_product.hydra_texture.set_updates_enabled(True)
+    robot = Articulation(roots[0])
+    obj = RigidPrim("/World/Object", contact_filter_paths=release_contact_paths if release_profile else None)
+    if release_profile:
+        obj.set_enabled_contact_tracking(True)
+    print("EVAL_SETUP render product attached, starting timeline", flush=True)
+    timeline.play()
+    for _ in range(5):
+        app.update()
+
+    print("EVAL_SETUP initial app updates complete", flush=True)
+    arm = Arm(ROOT / cfg["robot_urdf"], calibration["tcp_offset_m"])
+    ids = robot.get_dof_indices(list(ARM_JOINTS)).numpy().tolist()
+    gripper = robot.get_dof_indices([GRIPPER_JOINT]).numpy().tolist()
+    home = np.asarray(calibration["home_joints_rad"], dtype=float)
+    opened, closed = calibration["gripper_open_rad"], calibration["gripper_closed_rad"]
+
+    def command(q, grip, actual_grip=None):
+        robot.set_dof_position_targets([q.tolist()], dof_indices=ids)
+        grip_target = opened if grip else closed
+        if release_profile and grip and actual_grip is not None:
+            grip_target = min(opened, actual_grip + release_profile["open_speed_rad_s"] / control_hz)
+        robot.set_dof_position_targets([[grip_target]], dof_indices=gripper)
+
+    def advance(duration, physics_callback=None):
+        started = perf_counter()
+        now = SimulationManager.get_simulation_time()
+        if args.physics_only:
+            steps = round(duration * physics_hz)
+            SimulationManager.step(steps=steps - 1, callback=physics_callback)
+            SimulationManager.step(callback=physics_callback,
+                                   update_fabric=SimulationManager.is_fabric_enabled())
+            elapsed = SimulationManager.get_simulation_time() - now
+            if abs(elapsed - duration) > 1e-5:
+                raise RuntimeError(f"Manual physics stepped {elapsed:.6f} s, expected {duration:.6f} s")
+            timings["physics"] += perf_counter() - started
+            return
+        for _ in range(240):
+            app.update()
+            elapsed = SimulationManager.get_simulation_time() - now
+            if elapsed >= duration - 1e-5:
+                if elapsed > duration + 1 / physics_hz + 1e-5:
+                    raise RuntimeError(f"Physics tick exceeded control budget: {elapsed:.4f}s")
+                timings["physics"] += perf_counter() - started
+                return
+        raise RuntimeError("Simulation time stopped advancing")
+
+    def observe():
+        started = perf_counter()
+        before = SimulationManager.get_simulation_time()
+        timeline.pause()
+        try:
+            for _ in range(3):
+                rep.orchestrator.step(rt_subframes=args.capture_subframes, delta_time=0.0, pause_timeline=True)
+                rgb = np.asarray(rgb_annotator.get_data())
+                if rgb.dtype == np.uint8 and rgb.shape[:2] == (height, width):
+                    image = rgb[..., :3].copy()
+                    if image.std() > 3 and image.mean() > 8:
+                        break
+            else:
+                raise RuntimeError("ObservationCamera returned no valid RGB frame")
+        finally:
+            if not args.physics_only:
+                timeline.play()
+        if abs(SimulationManager.get_simulation_time() - before) > 1e-5:
+            raise RuntimeError("Simulation advanced while capturing a control observation")
+        q = robot.get_dof_positions(dof_indices=ids).numpy()[0].copy()
+        if not np.isfinite(q).all():
+            raise RuntimeError("Unexpected joint data")
+        timings["capture"] += perf_counter() - started
+        return q, arm.fk(q), image
+
+    def object_orientation():
+        quat = obj.get_world_poses()[1].numpy()[0]
+        return Rotation.from_quat(quat[[1,2,3,0]])
+
+    def object_footprint(rotation):
+        if args.shape == "sphere":
+            return np.full(2,size[0]/2)
+        matrix = rotation.as_matrix()
+        if args.shape in ("cylinder","cylinder-side"):
+            axis = matrix[:2,0 if args.shape == "cylinder-side" else 2]
+            return .013*np.abs(axis)+.011*np.sqrt(np.maximum(0.,1-axis**2))
+        return np.abs(matrix[:2]) @ (np.array(size)/2)
+
+    def object_position():
+        p = obj.get_world_poses()[0].numpy()[0].copy()
+        if not np.isfinite(p).all():
+            raise RuntimeError("Invalid object position")
+        return p
+
+    follower_ids = robot.get_dof_indices(list(followers)).numpy().tolist()
+    multipliers, offsets = np.asarray(list(followers.values())).T
+    reset_ids = ids + gripper + follower_ids
+    reset_pose = np.r_[home, opened, multipliers * opened + offsets]
+    robot.set_dof_positions([reset_pose.tolist()], dof_indices=reset_ids)
+    robot.set_dof_velocities(np.zeros((1, len(reset_ids))), dof_indices=reset_ids)
+    command(home, True)
+    if args.commission:
+        print("RESET_BEFORE_PHYSICS", robot.get_dof_positions(dof_indices=reset_ids).numpy()[0].tolist(), flush=True)
+    if args.physics_only:
+        timeline.pause()
+        app.update()
+    print("EVAL_SETUP physics clock", SimulationManager.get_simulation_time(),
+          SimulationManager.get_physics_dt(), SimulationManager.get_num_physics_steps(),
+          [str(x.prim.GetPath()) for x in SimulationManager.get_physics_scenes()], flush=True)
+    for _ in range(5):
+        advance(1 / control_hz)
+    actual = robot.get_dof_positions(dof_indices=reset_ids).numpy()[0]
+    home_error = float(np.max(np.abs(actual[:len(ids)] - home)))
+    mimic_error = float(np.max(np.abs(actual[len(ids)+1:] - (multipliers * actual[len(ids)] + offsets))))
+    targets = robot.get_dof_position_targets(dof_indices=ids + gripper).numpy()[0]
+    gripper_error = abs(float(actual[len(ids)]) - opened)
+    print("HOME_DRIVE_CHECK", {"arm_error_rad": home_error, "mimic_error_rad": mimic_error,
+                               "gripper_error_rad": gripper_error, "actual_rad": actual.tolist(),
+                               "target_rad": targets.tolist()}, flush=True)
+    if home_error > .12 or mimic_error > .04 or gripper_error > .04:
+        raise RuntimeError("Position drives or gripper mimic constraints did not hold at reset")
+    start = object_position()
+    goal[2] = start[2]
+    import carb
+    settings = carb.settings.get_settings()
+    print("RENDER_SETTINGS", {k:settings.get(k) for k in (
+        "/rtx/rendermode", "/rtx/pathtracing/spp", "/rtx/pathtracing/optixDenoiser/enabled",
+        "/rtx/post/dlss/execMode")},flush=True)
+    results = []
+    material = settings.get("/rtx/pathtracing/optixDenoiser/blendFactor")
+    print("ORIGINAL_BLEND_FACTOR", material, flush=True)
+    try:
+        for name, denoise, blend, subframes in (
+            ("original", False, 1.0, 1),
+            ("optix-0.35", True, 0.35, 1),
+            ("optix-0.00", True, 0.0, 1),
+            ("samples-x4", False, 1.0, 4),
+        ):
+            settings.set_bool("/rtx/pathtracing/optixDenoiser/enabled", denoise)
+            settings.set_bool("/rtx/pathtracing/optixDenoiser/temporalMode/enabled", False)
+            settings.set_bool("/rtx/pathtracing/optixDenoiser/AOV", True)
+            settings.set_float("/rtx/pathtracing/optixDenoiser/blendFactor", blend)
+            args.capture_subframes = subframes
+            stage_pause = SimulationManager.get_simulation_time()
+            if subframes == 1:
+                # Flush a setting change. The scene is held at one physics timestamp.
+                observe()
+            for i in range(3):
+                begun = perf_counter()
+                joint, tcp, image = observe()
+                elapsed = perf_counter() - begun
+                if abs(SimulationManager.get_simulation_time() - stage_pause) > 1e-5:
+                    raise RuntimeError("The scene changed during the controlled comparison")
+                filename = f"{name}-{i+1}.png"
+                Image.fromarray(image).save(args.output/filename)
+                row = dict(name=name, file=filename, seconds=elapsed,
+                           camera=camera, joint=joint.tolist(),
+                           actual_blend=settings.get("/rtx/pathtracing/optixDenoiser/blendFactor"),
+                           actual_optix=settings.get("/rtx/pathtracing/optixDenoiser/enabled"),
+                           configured_spp=settings.get("/rtx/pathtracing/spp"),
+                           subframes=subframes)
+                results.append(row)
+                print("GRAIN_FRAME",name,i+1,round(elapsed,3),flush=True)
+                (args.output/"grain-study.json").write_text(json.dumps(results,indent=2)+"\n")
+        return 0
+    finally:
+        timeline.stop()
+        rgb_annotator.detach(render_product)
+        render_product.destroy()
+
+
+def main():
+    faulthandler.dump_traceback_later(65, repeat=True)
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--config", type=Path)
+    cli.add_argument("--direction-bin",type=int,choices=range(8),help="Stratify direction in 45-degree bins from +X")
+    cli.add_argument("--yaw-bin",type=int,choices=range(6),help="Stratify object yaw in 30-degree bins from -90 degrees")
+    cli.add_argument("--split", choices=["train", "validation", "test"], required=True)
+    cli.add_argument("--shape", choices=["cube", "box", "cylinder", "cylinder-side", "sphere"], required=True)
+    cli.add_argument("--seed", type=int, required=True)
+    cli.add_argument("--appearance", choices=["nominal", "everyday"], required=True)
+    cli.add_argument("--output", type=Path, required=True)
+    cli.add_argument("--commission", action="store_true", help="Single cube checkout with draft calibration")
+    cli.add_argument("--policy-port", type=int)
+    cli.add_argument("--policy-horizon-seconds", type=int)
+    cli.add_argument("--renderer",choices=("RayTracedLighting","RealTimePathTracing","PathTracing"))
+    cli.add_argument("--capture-subframes", type=int, choices=(1, 2, 4, 16), default=4)
+    cli.add_argument("--physics-only", action="store_true",
+                     help="Advance fixed physics steps between camera observations")
+    cli.add_argument("--trial-manifest", type=Path, help="Evaluate frozen scenarios in one Isaac Sim process")
+    cli.add_argument("--replay-manifest", type=Path, help="Replay the original sampled scenes from a JSON list")
+    cli.add_argument("--balance-sampling", action="store_true",
+                     help="Cycle through movement directions and applicable yaw bins as episodes are accepted")
+    cli.add_argument("--min-free-gb", type=float, default=0,
+                     help="Stop before starting an episode if output disk space is below this many GB")
+    cli.add_argument("--count", type=int, default=1, help="Number of successful expert episodes or evaluated policy trials")
+    cli.add_argument("--max-attempts", type=int, help="Bound expert retries over consecutive unused seeds")
+    args = cli.parse_args()
+    if args.policy_port is not None and (args.split == "train" or not 1 <= args.policy_port <= 65535):
+        cli.error("Policy evaluation requires a held-out split and a valid localhost port")
+    if args.count <= 0 or (args.max_attempts is not None and args.max_attempts < args.count):
+        cli.error("Set a positive count and allow at least that many attempts")
+    replay = {}
+    if args.replay_manifest:
+        if args.policy_port or args.commission or args.balance_sampling or args.direction_bin is not None or args.yaw_bin is not None:
+            cli.error("Replay requires expert collection using the original scene settings")
+        rows = json.loads(args.replay_manifest.read_text())
+        replay = {row["seed"]: row for row in rows}
+        if not replay or len(replay) != len(rows) or any(
+            row["shape"] != args.shape or row["split"] != args.split for row in rows
+        ):
+            cli.error("Replay manifest must contain unique seeds for this split and shape")
+    trials = {}
+    if args.trial_manifest:
+        if not args.policy_port or args.replay_manifest or args.balance_sampling or args.commission:
+            cli.error("A trial manifest requires policy evaluation")
+        rows = json.loads(args.trial_manifest.read_text())
+        trials = {row["seed"]: row for row in rows}
+        if not trials or len(trials) != len(rows) or any(row["split"] != args.split for row in rows):
+            cli.error("A trial manifest requires unique seeds in the requested split")
+    args.replay_of = None
+    threads = int(os.environ.get("MYCOBOT_KIT_THREADS", "32"))
+    if threads < 1:
+        cli.error("MYCOBOT_KIT_THREADS must be positive")
+    app = SimulationApp({"headless": True, "limit_cpu_threads": threads,
+                         "create_new_stage": False, "disable_viewport_updates": True,
+                         "multi_gpu": False, "width": 160, "height": 120,
+                         "window_width": 160, "window_height": 120,
+                         "extra_args": ["--/renderer/skipWhileMinimized=false"],
+                         "samples_per_pixel_per_frame": 64, "denoiser": False,
+                         **({"renderer":args.renderer} if args.renderer else {})})
+    try:
+        from mycobot_scene import ROOT, config
+        cfg = config() if args.config is None else config(args.config)
+        if args.balance_sampling and (
+            not cfg.get("advanced_shapes") or args.policy_port or
+            args.direction_bin is not None or args.yaw_bin is not None
+        ):
+            cli.error("Balanced expert sampling requires the advanced config without fixed bins")
+        if args.direction_bin is not None or args.yaw_bin is not None:
+            if not cfg.get("advanced_shapes"):
+                cli.error("Stratified sampling requires the advanced workspace configuration")
+            if args.yaw_bin is not None and args.shape not in ("box","cylinder-side"):
+                cli.error("Yaw bins apply to box and cylinder-side")
+            cfg["sampling"] = {"direction":args.direction_bin,"yaw":args.yaw_bin}
+        if args.shape in ("sphere","cylinder-side") and not cfg.get("advanced_shapes"):
+            cli.error("This shape requires the advanced workspace configuration")
+        if args.policy_horizon_seconds is not None and (
+            not args.policy_port or not 1 <= args.policy_horizon_seconds <= cfg["task"]["max_episode_seconds"]
+        ):
+            cli.error("A custom horizon requires policy evaluation and must be within the configured maximum.")
+        lo, hi = cfg["seed_ranges"][args.split]
+        if replay and any(not lo <= seed <= hi for seed in replay):
+            cli.error("A replay seed is outside the requested split")
+        if trials and any(not lo <= seed <= hi for seed in trials):
+            cli.error("A trial seed is outside the requested split")
+        if not lo <= args.seed <= hi:
+            cli.error(f"Seed {args.seed} is outside {args.split} [{lo}, {hi}]")
+        if args.commission:
+            if (args.policy_port or args.shape != "cube" or args.count != 1 or args.max_attempts not in (None, 1)
+                    or not args.output.resolve().is_relative_to(ROOT / "checks")):
+                cli.error("Commissioning uses one expert cube and writes only under the project checks directory.")
+        elif not cfg["camera"]["confirmed"] or not cfg["robot_calibration"]["confirmed"]:
+            cli.error("Lock the edited camera and confirm robot calibration before collecting.")
+        if not (ROOT / cfg["robot_usd"]).is_file():
+            cli.error("Import the official myCobot asset before collecting.")
+        args.output = args.output.resolve()
+        args.output.mkdir(parents=True, exist_ok=True)
+        episodes = [
+            json.loads(path.read_text(encoding="utf-8"))
+            for path in args.output.glob("*/episode.json")
+            if not path.parent.name.endswith(".partial")
+        ]
+        existing = {episode["seed"] for episode in episodes}
+        accepted = sum(
+            bool(episode["success"]) and episode["shape"] == args.shape and episode["split"] == args.split
+            and not episode.get("replay_of")
+            for episode in episodes
+        )
+        attempted = 0
+        successes = 0
+        result = 4
+        max_attempts = args.max_attempts or args.count
+        selected_seeds = sorted(trials or replay) if trials or replay else range(args.seed, hi + 1)
+        for seed in selected_seeds:
+            if seed in existing:
+                continue
+            if not replay and not trials and attempted >= max_attempts:
+                break
+            if args.min_free_gb:
+                from shutil import disk_usage
+                if disk_usage(args.output).free < args.min_free_gb * 1e9:
+                    print("COLLECTION_STOP disk_space", args.min_free_gb, flush=True)
+                    break
+            if args.balance_sampling:
+                index = accepted + successes
+                direction = index % 8
+                yaw = (index // 8 + direction) % 6 if args.shape in ("box", "cylinder-side") else None
+                cfg["sampling"] = {"direction": direction, "yaw": yaw}
+            if replay:
+                scene = replay[seed]
+                cfg["sampling"] = scene["sampling"]
+                args.appearance = scene["appearance"]
+                args.physics_only = scene["physics_only"]
+                args.replay_of = scene
+            if trials:
+                case = trials[seed]
+                args.shape = case["shape"]
+                args.appearance = case["appearance"]
+                cfg["sampling"] = case["sampling"]
+            args.seed = seed
+            attempted += 1
+            print("EPISODE_START", args.split, args.shape, seed, flush=True)
+            with TemporaryDirectory(dir=args.output, prefix=".scene-") as work:
+                result = execute(app, args, cfg, Path(work))
+            successes += result == 0
+            if not replay and not trials and (attempted if args.policy_port else successes) >= args.count:
+                break
+        print("COLLECTION_SUMMARY", {"attempts": attempted, "successes": successes}, flush=True)
+        if trials:
+            return 0 if attempted + len(set(trials) & existing) == len(trials) else 4
+        if replay:
+            return 0 if attempted + len(set(replay) & existing) == len(replay) else 4
+        if args.policy_port and args.count == 1:
+            return result
+        return 0 if (attempted if args.policy_port else successes) >= args.count else 4
+    except Exception:
+        traceback.print_exc()
+        raise
+    finally:
+        app.close()
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,9 @@
+START pilot sphere 27054 2
+PILOT RESULT sphere 2
+START pilot cylinder-side 28670 2
+PILOT RESULT cylinder-side 2
+START train sphere 29444 150
+START train cylinder-side 29940 100
+EXIT cylinder-side 0 100 100
+EXIT sphere 0 150 150
+DONE {'sphere': 150, 'cylinder-side': 100}

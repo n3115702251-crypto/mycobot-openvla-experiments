@@ -1,0 +1,70 @@
+{
+  "checkpoint": "/root/autodl-tmp/vla-project/runs/mycobot-placement-audit/placement-checkpoints/step-00000160",
+  "horizon_seconds": 16,
+  "floor_margin_m": 0.002,
+  "cases": [
+    {
+      "shape": "cube",
+      "seed": 2500100,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2500101,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cube",
+      "seed": 2500102,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2500200,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2500201,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "box",
+      "seed": 2500202,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2500300,
+      "appearance": {
+        "profile": "nominal"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2500301,
+      "appearance": {
+        "profile": "everyday"
+      }
+    },
+    {
+      "shape": "cylinder",
+      "seed": 2500302,
+      "appearance": {
+        "profile": "everyday"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+HISTORY_DATA {'train': 480, 'validation': 9} {'uniform': 17577, 'release': 480, 'retreat': 480, 'close': 480, 'before_place': 480, 'place': 480, 'transfer': 480, 'lift': 480, 'settle': 480, 'approach': 480, 'place_lower': 480, 'grasp_descent': 435} validation_frames 117 guard_excluded_actions 46
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  3.77it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  4.17it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  4.31it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  4.22it/s]
+{"step": 1, "loss": 0.6033040285110474, "samples_per_second": 11.072406503992521, "peak_reserved_gib": 87.63671875}
+{"step": 2, "loss": 0.6230705976486206, "samples_per_second": 15.95553248553796, "peak_reserved_gib": 87.640625}
+{"step": 3, "loss": 0.6699331402778625, "samples_per_second": 16.11419109689721, "peak_reserved_gib": 87.640625}
+{"step": 4, "loss": 0.7187711000442505, "samples_per_second": 16.145470689105128, "peak_reserved_gib": 87.640625}

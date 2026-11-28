@@ -1,0 +1,101 @@
+{
+  "tfds_dir": "/root/autodl-tmp/vla-project/checks/front-high-multi-start/rlds/mycobot_pick_place/1.0.0",
+  "counts": {
+    "train": 2,
+    "validation": 1,
+    "test": 1
+  },
+  "camera": {
+    "version": "workbench-front-high-v1",
+    "prim": "/World/ObservationCamera",
+    "resolution_wh": [
+      640,
+      480
+    ],
+    "usd_camera_to_world": [
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        -0.7384854939281261,
+        0.0,
+        0.6742693640213325,
+        0.0
+      ],
+      [
+        0.6742693640213324,
+        0.0,
+        0.738485493928126,
+        0.0
+      ],
+      [
+        0.4700000000000001,
+        0.0,
+        0.42000000000000004,
+        1.0
+      ]
+    ],
+    "focal_length": 24.0,
+    "horizontal_aperture": 24.0,
+    "vertical_aperture": 18.0
+  },
+  "action_convention": {
+    "frame": "robot_base",
+    "translation": "delta metres",
+    "rotation": "extrinsic xyz delta radians, left-compose in robot base",
+    "gripper": "absolute target: 0 closed, 1 open",
+    "recording": "observation before command; last observation has no action"
+  },
+  "dataset_id": "mycobot_pick_place",
+  "action_statistics": {
+    "q01": [
+      -0.010914418573884574,
+      -0.016328860061062836,
+      -0.012997542856282433,
+      -0.04660945271136203,
+      -0.097754526316512,
+      -0.0006461997065185717,
+      0.0
+    ],
+    "q99": [
+      0.015332100065673754,
+      0.019984951301263387,
+      0.015351208984270268,
+      0.006081379726805766,
+      0.06325409373502698,
+      0.04300019812473124,
+      1.0
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "constant_mask": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "constant_values": [
+      0.006804770017182993,
+      -0.015567597180442115,
+      -0.010552015117538588,
+      0.003977666701240284,
+      -0.00830051513504082,
+      -0.00030701052241821755,
+      1.0
+    ],
+    "training_actions": 72
+  }
+}

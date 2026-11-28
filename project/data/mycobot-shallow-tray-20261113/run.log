@@ -1,0 +1,11 @@
+START pilot sphere 21144 2
+RESTART stalled 21144
+START pilot sphere 22007 2
+PILOT RESULT sphere 0
+RETRY 1.2 mm rim after correcting USD token
+START pilot sphere 22908 2
+PILOT RESULT sphere 2
+START pilot cylinder-side 23781 2
+PILOT RESULT cylinder-side 2
+START train sphere 25268 150
+START train cylinder-side 25780 100
