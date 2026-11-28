@@ -51,19 +51,36 @@ def run():
  checkpoints=json.loads((ROOT/"checkpoints.json").read_text())
  assert len(checkpoints)==41 and sum(bool(c["resume"]) for c in checkpoints)==3
  assert json.loads((ROOT/"image-decoding-verified.json").read_text())["full_pixel_decode"]
- credentials=json.loads((ROOT/"credentials.json").read_text())
- api=HfApi(token=credentials["huggingface"])
- assert api.whoami()["name"]=="jklrc"
- repos={"dataset":"jklrc/mycobot-openvla-experiments","model":"jklrc/mycobot-openvla-adapters"}
- versions={}
- for kind,repo in repos.items():
-  for p in [ROOT/"image-decoding-verified.json",ROOT/"cleanup-plan-summary.json"]:
-   api.upload_file(path_or_fileobj=str(p),path_in_repo="verification/"+p.name,repo_id=repo,repo_type=kind,commit_message="Record size and SHA-256 archive verification")
-  for p in sorted((ROOT/"receipts").glob(kind+"-*.json")):
-   api.upload_file(path_or_fileobj=str(p),path_in_repo="verification/receipts/"+p.name,repo_id=repo,repo_type=kind,commit_message="Record verified shard "+p.stem)
-  versions[kind]={"repo":repo,"commit":api.repo_info(repo,repo_type=kind).sha}
- dump(ROOT/"archive-complete.json",{"status":"ARCHIVE_VERIFIED_BEFORE_CLEANUP","shards":65,"adapters":41,"resume_states":3,"verification_mode":"official_platform_file_size_and_LFS_SHA256","repositories":versions})
- subprocess.run([PY,str(ROOT/"verify-platform-metadata.py")],check=True)
+ proof_path=ROOT/"platform-metadata-verification.json"
+ if proof_path.exists() and (ROOT/"archive-complete.json").exists():
+  proof=json.loads(proof_path.read_text())
+  assert proof["status"]=="PASS" and proof["shards"]==65 and proof["metadata_files"]==12 and not proof["full_archive_redownload"]
+  versions=json.loads((ROOT/"archive-complete.json").read_text())["repositories"]
+  expected_shards={(r["repo"],"shards/"+r["name"]):(r["size"],r["sha256"]) for r in rows}
+  for item in proof["files"]:
+   assert item["revision"]==versions[item["kind"]]["commit"]
+   if item["is_shard"]:
+    assert expected_shards[(item["kind"],item["path"])]==(item["size"],item["sha256"])
+   else:
+    name=Path(item["path"]).name
+    assert name in {"files.jsonl","aliases.jsonl","shards.json","summary.json","checkpoints.json","episode-collections.json"}
+    local=ROOT/"manifests"/name if name in {"files.jsonl","aliases.jsonl","shards.json"} else ROOT/name
+    assert local.stat().st_size==item["size"] and sha(local)==item["sha256"]
+  log("REUSING_VERIFIED_PLATFORM_RECORDS")
+ else:
+  credentials=json.loads((ROOT/"credentials.json").read_text())
+  api=HfApi(token=credentials["huggingface"])
+  assert api.whoami()["name"]=="jklrc"
+  repos={"dataset":"jklrc/mycobot-openvla-experiments","model":"jklrc/mycobot-openvla-adapters"}
+  versions={}
+  for kind,repo in repos.items():
+   for p in [ROOT/"image-decoding-verified.json",ROOT/"cleanup-plan-summary.json"]:
+    api.upload_file(path_or_fileobj=str(p),path_in_repo="verification/"+p.name,repo_id=repo,repo_type=kind,commit_message="Record size and SHA-256 archive verification")
+   for p in sorted((ROOT/"receipts").glob(kind+"-*.json")):
+    api.upload_file(path_or_fileobj=str(p),path_in_repo="verification/receipts/"+p.name,repo_id=repo,repo_type=kind,commit_message="Record verified shard "+p.stem)
+   versions[kind]={"repo":repo,"commit":api.repo_info(repo,repo_type=kind).sha}
+  dump(ROOT/"archive-complete.json",{"status":"ARCHIVE_VERIFIED_BEFORE_CLEANUP","shards":65,"adapters":41,"resume_states":3,"verification_mode":"official_platform_file_size_and_LFS_SHA256","repositories":versions})
+  subprocess.run([PY,str(ROOT/"verify-platform-metadata.py")],check=True)
  guide=(ROOT/"RESTORE.template.md").read_text().replace("@DATASET_REVISION@",versions["dataset"]["commit"]).replace("@MODEL_REVISION@",versions["model"]["commit"])
  assert "@DATASET_REVISION@" not in guide and "@MODEL_REVISION@" not in guide
  (ROOT/"github/RESTORE.md").write_text(guide)
