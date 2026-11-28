@@ -4,9 +4,9 @@
     "repo": "dataset",
     "files": 1117,
     "content_bytes": 1072667881,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071247360,
+    "sha256": "5c76ce200e59c3b4e7718ca640955c4166ea9ba09b0ba25f61d388238bcd39c2",
+    "status": "staged"
   },
   {
     "name": "dataset-0002.tar",
