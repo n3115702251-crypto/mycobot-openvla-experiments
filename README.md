@@ -2,6 +2,10 @@
 
 从 OpenVLA-7B 预训练权重开始对 myCobot 280 Pi 与官方 Adaptive Gripper 进行仿真抓放微调。
 
+归档进度以 [验收记录](archive/archive-complete.json) 和 [清理结果](archive/cleanup-result.json) 为准；对应文件尚未发布时，该步骤仍未完成。
+
+[下载实验总结 Word 文档](docs/OpenVLA-experiment-report-20261128.docx)
+
 ## 结果
 
 - 早期三类任务从 0/9 提升到独立 60 场中的 49/60。

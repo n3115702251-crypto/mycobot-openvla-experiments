@@ -1,0 +1,8 @@
+{
+  "python": "3.12.3",
+  "sources": {
+    "openvla": "c8f03f48af692657d3060c19588038c7220e9af9",
+    "mycobot_ros2": "d42ff61a78122c79246623391540d75738b03b23",
+    "rlds_dataset_builder": "cff9f536c53518baa744b0f31e66d53ef445d2a1"
+  }
+}
