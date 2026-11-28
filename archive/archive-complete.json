@@ -1,0 +1,17 @@
+{
+  "status": "ARCHIVE_VERIFIED_BEFORE_CLEANUP",
+  "shards": 65,
+  "adapters": 41,
+  "resume_states": 3,
+  "verification_mode": "official_platform_file_size_and_LFS_SHA256",
+  "repositories": {
+    "dataset": {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "commit": "0f7cc4257c5176c25035ad93d99d8177319f7c66"
+    },
+    "model": {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "commit": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc"
+    }
+  }
+}

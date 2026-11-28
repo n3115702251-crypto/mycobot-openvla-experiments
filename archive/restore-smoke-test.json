@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checks": [
+    "deduplicated_objects_restored",
+    "relative_alias_restored",
+    "model_only_restore",
+    "path_traversal_rejected"
+  ],
+  "real_archive_redownload": false,
+  "time": "2026-11-29 00:27:17"
+}

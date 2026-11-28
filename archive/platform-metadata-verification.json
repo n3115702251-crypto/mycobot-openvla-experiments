@@ -1,0 +1,704 @@
+{
+  "status": "PASS",
+  "method": "Official public platform file size and LFS SHA-256; git blob hash for small metadata",
+  "full_archive_redownload": false,
+  "public_access": true,
+  "shards": 65,
+  "metadata_files": 12,
+  "files": [
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0001.tar",
+      "size": 1071247360,
+      "sha256": "5c76ce200e59c3b4e7718ca640955c4166ea9ba09b0ba25f61d388238bcd39c2",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0002.tar",
+      "size": 1070202880,
+      "sha256": "cac9b0a8c13555a0705395e803275ab1c8ae05b3755e084be59e74e252beb0fc",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0003.tar",
+      "size": 1066106880,
+      "sha256": "d70328fccbcff43ec9def34126dcf0037510b5b543953811e7a77324645589ec",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0004.tar",
+      "size": 1064878080,
+      "sha256": "aac1a5386ec70e76c1ddf4c53c8a276b5e16d6b4b2bff07d9fe8ae6b87ec8b3c",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0005.tar",
+      "size": 1064919040,
+      "sha256": "8abc7b5131e577fb4ae8c62911b02855a0ed541a871707c8d34337b799f99968",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0006.tar",
+      "size": 1064939520,
+      "sha256": "e1b3cdaff73f6ea819b2dd671abd7285e0887fefa3aba2fa9cde84095e95625f",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0007.tar",
+      "size": 1064755200,
+      "sha256": "41292eaf5ebcc8c97eca9b93d53e0577a559d88924ef7f9e042257c729dd9049",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0008.tar",
+      "size": 1064847360,
+      "sha256": "f925b57909c45f89c8edb481ddbe39b0ae7a7887519d48f1c8c956d850395cd5",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0009.tar",
+      "size": 1064775680,
+      "sha256": "52068f96ddcc5e93e370cb42c42765b85d5fe9b16c333f2474e34893312bc1f2",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0010.tar",
+      "size": 1066598400,
+      "sha256": "3a1562accaabf9802fe853dbbe0a2510949a59068a7b8b18ce51b4805a4cc54b",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0011.tar",
+      "size": 1065093120,
+      "sha256": "1cc702d8a31e7e957d0579488e94d546e109c754960a8a2c8306fc1142fc9563",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0012.tar",
+      "size": 1065246720,
+      "sha256": "ccf69f75539872d0175412106563d615f57773de6e182ab7ab73c0a67c12578a",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0013.tar",
+      "size": 1067376640,
+      "sha256": "75720ac254390e63e2d51ab4e22d980883928b05be79503f3fa79df291029edb",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0014.tar",
+      "size": 1065359360,
+      "sha256": "3affb07ef021e2fbe453d209da2b74eceb62c0a9646de465343ed999a129b373",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0015.tar",
+      "size": 1050982400,
+      "sha256": "d568752547a4180c062e952d64f51f1151a9ea45604582a02fa4864de2d840a7",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0016.tar",
+      "size": 1062533120,
+      "sha256": "17d0a0164d854f066c580abb81c206393c70e0962916af12ecb1fc7545126315",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0017.tar",
+      "size": 1064796160,
+      "sha256": "7d0067b0d7684aad68ca052ee712254b08956636dd7ccf876b86393271614ce0",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0018.tar",
+      "size": 1068124160,
+      "sha256": "79486b5191e143c6ff240f37ac667955fa75394796f9a1022022caa00f47d983",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0019.tar",
+      "size": 1072189440,
+      "sha256": "cbd8ffa6fc7b59cd0ef0c53f28365f9e687c66d1d5c548746358e28a944c4539",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0020.tar",
+      "size": 1072302080,
+      "sha256": "db89c16e55fa87810abbea08bf4dfb0b499bb31e412cc87e221739a1aae836d7",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0021.tar",
+      "size": 1071585280,
+      "sha256": "6625229cccbf02ea2c388e6d3e146a5429c69b2845a816be516c086136a8de66",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0022.tar",
+      "size": 1071912960,
+      "sha256": "b748b4480d204dfdacf36d132b156ed4381a1812d48619603a6ad3ae98cc83ca",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0023.tar",
+      "size": 1072322560,
+      "sha256": "bb8473683390eec03cfc661f58fa4dd995fa0906cbb5ccd4264e4d60b9210125",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0024.tar",
+      "size": 1071779840,
+      "sha256": "b8be677bba90a2b0fe3476632e4cd92024b66f5d192d9e003c5b2c01186c0b8b",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0025.tar",
+      "size": 1072107520,
+      "sha256": "0298429a9b37cb8ed6a9e6de8bc977d32de80bbc9e652cec5a8552faac5a17f8",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0026.tar",
+      "size": 1072353280,
+      "sha256": "d59e451d01dff41dd0226105c70d5c84b055113b3b7bc9bfca3053d135c26436",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0027.tar",
+      "size": 1072373760,
+      "sha256": "ffab3e51cd5441b31e13ed318ccd9b48db963d734494519c2915f43dd712af73",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0028.tar",
+      "size": 1071626240,
+      "sha256": "137dcb9b53a9339d8dcaeba37c610ecb1175e338a364d8648ce4634cf6c53d0d",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0029.tar",
+      "size": 1072496640,
+      "sha256": "7bd96938c4eb9fc572ceb8d97385aff9d3c7df13f1ca94103d3eb993991615c6",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0030.tar",
+      "size": 1071749120,
+      "sha256": "3a976756f8aa9eae535f03a1874216caee44ef92a2530ff512f0552fe53d7226",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0031.tar",
+      "size": 1072445440,
+      "sha256": "3744b8af8e92b1dd6055701d47d9223933328e98e97e25b6919183147e5a4226",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0032.tar",
+      "size": 1072097280,
+      "sha256": "fba7c2f9f402b3963b65eb1073dd9c9e99a5f2a69aece79475034f587955d57d",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0033.tar",
+      "size": 1072261120,
+      "sha256": "6571710f8f7abc87668b8194d0888b941f693e554ada9f82a6271cbdedb8bdc9",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0034.tar",
+      "size": 1072209920,
+      "sha256": "9fee5566fbd410011cea6e9f74f39a4506878a6e5e12a8c0ef4ec6532c0a551d",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0035.tar",
+      "size": 1071923200,
+      "sha256": "d7975db34e23cdfe6fe7785f35d95db6b46a252f58fbe12804325812c9979327",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0036.tar",
+      "size": 1071400960,
+      "sha256": "b77705281bdfccc2a6564c388618c724b159787f4fabe21314fec65db96abc1d",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0037.tar",
+      "size": 1071790080,
+      "sha256": "8a494a77f92f45fac24d167a41af4687bf1ab4615a7b611e91d2c417cf0e2ac1",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0038.tar",
+      "size": 999659520,
+      "sha256": "dc26b35675b4a5b65b49f14b240d0ee640e0eb4fc1ba86fa77a43ea709342824",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0039.tar",
+      "size": 1069506560,
+      "sha256": "0fdd71e6333a40e1871216e189a30f3375b84725491a2616477c36d2c8675dfa",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0040.tar",
+      "size": 1072271360,
+      "sha256": "5858022abd536e46dd7054316b60b2addaa29e461b4ebc79e61ed92062873fbf",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0041.tar",
+      "size": 1072097280,
+      "sha256": "6603955886fbeab4da518f9ecc77a30524113fba2f34b6a90acf9244c0f2dc21",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0042.tar",
+      "size": 1063034880,
+      "sha256": "3e7b68a3f9df227de5e269b702933ee081ffc62d09fa42c43b663904f1851e44",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "shards/dataset-0043.tar",
+      "size": 18124800,
+      "sha256": "04b56dcd47be7aded57178889d2f442613726ac29a96f3a06d9260dd69f5a1ac",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "manifests/files.jsonl",
+      "size": 43612096,
+      "sha256": "c7e0e25354c9f26d8c01d8560338f76e5c341fe0c79204681f39e37561926fa2",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "manifests/aliases.jsonl",
+      "size": 29617949,
+      "sha256": "7a854aae6e00334dc65933d7eec61d1cbab95a876a94b1f75913a3132934bf7f",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "manifests/shards.json",
+      "size": 16375,
+      "sha256": "ee04f4e9a2dc152b14b17c1c9e215e9250e3b02c0739ba44e89eeb6f6114eb9e",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "manifests/summary.json",
+      "size": 455,
+      "sha256": "f6554a3180d96dfeb8254616b46613394a08d6b18db08128f182f2aeb65f9c4f",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "manifests/checkpoints.json",
+      "size": 4416,
+      "sha256": "8f6f6aa19d4fae90ff4486f2588e365bd9c1cabf93c6dca51ba1df2efd8ee056",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "kind": "dataset",
+      "revision": "0f7cc4257c5176c25035ad93d99d8177319f7c66",
+      "path": "manifests/episode-collections.json",
+      "size": 1347408,
+      "sha256": "4ba913e99c6ddb6f12a5fbeb44b62c465f63bd60d4d54585d849a4cb800fffea",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0001.tar",
+      "size": 971304960,
+      "sha256": "f1a034026174c2f22d1f834e9381aff1360a6d474d0fdc7b6a8e5ec4098d655c",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0002.tar",
+      "size": 968929280,
+      "sha256": "181838a6f8be1a8d5c4ee8ee5c2273c17d0fa2ced41a58b50af93b8103a91db3",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0003.tar",
+      "size": 968929280,
+      "sha256": "83c8ab0e473f665ebdbf5820a351912046dfb34d59fabd33c00cc33a14c37a99",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0004.tar",
+      "size": 968929280,
+      "sha256": "2599cd3dca021d897488dfbf1a56ce1b986b183e9159244976c4cdee455f1db8",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0005.tar",
+      "size": 968929280,
+      "sha256": "eacde8a089bda79d2af937211fe870389cb909a2279b2567a225dfd6bdcb0255",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0006.tar",
+      "size": 922122240,
+      "sha256": "d93380c32ca4f9f46ee9b98776427f40a7861c7de6585f863012baa3db0dc8a8",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0007.tar",
+      "size": 922122240,
+      "sha256": "344ccbfc089f37678c5b9052901b665d25a14396c0738e88eb28535ed47527d8",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0008.tar",
+      "size": 968929280,
+      "sha256": "89e47f0913a03bec8ea2faab5e2ab269e600d34a03dea6acf61152df5443ba85",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0009.tar",
+      "size": 968929280,
+      "sha256": "76790b6b4dd7efd029fda3b17b6ef1f99235bd77df76e8ef809f33eec1eec335",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0010.tar",
+      "size": 968929280,
+      "sha256": "356aab6ebdcf41b261e42fec952f9f8bcd7d38b9ac60c8a5bcf50ad66a88fdea",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0011.tar",
+      "size": 968929280,
+      "sha256": "728f30aae4c2c78dd43a5aef34ecf8705ef4ebb207fa8a59edeebdd4588463c1",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0012.tar",
+      "size": 968929280,
+      "sha256": "844fcf25eb9f057c8182beb2692843de8ed6ab417c49a99d200fecb0207856e8",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0013.tar",
+      "size": 968929280,
+      "sha256": "ba2639bbcb14fb0359d991a0054b24dc191e421d1e936b8001ec1d9b4eb8f896",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0014.tar",
+      "size": 968929280,
+      "sha256": "405cdb7f61b0514318d7ac0eb693bd65510143cdbdb085918d666183e573e5e8",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0015.tar",
+      "size": 968929280,
+      "sha256": "4a18d30559e1cbf7352d2024e3348e7fd30b8757bd215b2790df2647383db415",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0016.tar",
+      "size": 968929280,
+      "sha256": "e0e53a558dad4fbdde8b4d4813833c01ac582a3844c88a3668e7de6d318f12f9",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0017.tar",
+      "size": 968929280,
+      "sha256": "46157e26fe7f497ec8f0f85a03fa125174854cb822e8620ce64d183d4f0750e2",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0018.tar",
+      "size": 968929280,
+      "sha256": "baacd71965900b2f1ea3a58bac29a0ee63e940499aa884779f9110215b1e5550",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0019.tar",
+      "size": 968929280,
+      "sha256": "eec299eca494783f0e7c878cd960bc0646c40b5373d892ffe18bb13fea5344db",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0020.tar",
+      "size": 968929280,
+      "sha256": "de00ceb98ecc91d3c9f22dda2f3c3254780c2f4d83ef649dc4a4aac7a85b2e79",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0021.tar",
+      "size": 922122240,
+      "sha256": "16fc04ef0974d4108bdb7939d01ec29dafe3ffc518833e34afd0d48a03f8e822",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "shards/model-0022.tar",
+      "size": 968929280,
+      "sha256": "104c3f2f050c63aa9aa176215c93d7016900ae2c4ce69cd5ba10fbe0edd3fc23",
+      "is_shard": true
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "manifests/files.jsonl",
+      "size": 43612096,
+      "sha256": "c7e0e25354c9f26d8c01d8560338f76e5c341fe0c79204681f39e37561926fa2",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "manifests/aliases.jsonl",
+      "size": 29617949,
+      "sha256": "7a854aae6e00334dc65933d7eec61d1cbab95a876a94b1f75913a3132934bf7f",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "manifests/shards.json",
+      "size": 16375,
+      "sha256": "ee04f4e9a2dc152b14b17c1c9e215e9250e3b02c0739ba44e89eeb6f6114eb9e",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "manifests/summary.json",
+      "size": 455,
+      "sha256": "f6554a3180d96dfeb8254616b46613394a08d6b18db08128f182f2aeb65f9c4f",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "manifests/checkpoints.json",
+      "size": 4416,
+      "sha256": "8f6f6aa19d4fae90ff4486f2588e365bd9c1cabf93c6dca51ba1df2efd8ee056",
+      "is_shard": false
+    },
+    {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "kind": "model",
+      "revision": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc",
+      "path": "manifests/episode-collections.json",
+      "size": 1347408,
+      "sha256": "4ba913e99c6ddb6f12a5fbeb44b62c465f63bd60d4d54585d849a4cb800fffea",
+      "is_shard": false
+    }
+  ],
+  "time": "2026-11-29 01:48:07"
+}

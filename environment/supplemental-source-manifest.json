@@ -1,0 +1,50 @@
+[
+  {
+    "path": "tools/prepare_resources.py.before-parallel-installer",
+    "size": 10292,
+    "sha256": "501a4309b9f386d245c947dbd5ed440513246806cc7ae2996f3ddc33eb0d14a0",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "tools/training-monitor/index.html",
+    "size": 3622538,
+    "sha256": "48fd0b8066061237ad882680c8dd3ed3c531c250b0529a11adb1b87e0cf3d8df",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "tools/training-monitor/index.plotly-template.html",
+    "size": 23559,
+    "sha256": "f8482345697f4763bea815d6de23de239ed183e7932afe3121d65d52e2d8a270",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "configs/remote-ui-jammy.list",
+    "size": 192,
+    "sha256": "8e5e55a3aae4e2ee8b028966e49e0ee7e3adfce2197569181d6f21515e3586d7",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "logs/migration-isaac-first-frame.png",
+    "size": 172535,
+    "sha256": "b9bd1bae891f3150bb4c343f79279432711c9195ddcae72ba477655073201dce",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "logs/mycobot-camera-preview.png",
+    "size": 158366,
+    "sha256": "062339c1434d99746f1ce72ad9a3dc8e331c94007e62d25f496a4ffa248eb37f",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "logs/migration-isaac-menu.png",
+    "size": 147941,
+    "sha256": "f40790ba756afb59c0a7324847ed07fc090c2ae87c7f5cd608f4548ab49193ac",
+    "location": "GitHub project tree"
+  },
+  {
+    "path": "logs/migration-isaac-windows-input.png",
+    "size": 108828,
+    "sha256": "bd3c6dfef86361a4732f53e074917cd323872a047049003560f1d855f8c76d02",
+    "location": "GitHub project tree"
+  }
+]

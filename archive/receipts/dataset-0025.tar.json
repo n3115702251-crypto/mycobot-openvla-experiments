@@ -1,0 +1,12 @@
+{
+  "repo": "jklrc/mycobot-openvla-experiments",
+  "repo_type": "dataset",
+  "shard": "dataset-0025.tar",
+  "commit": "294fe34bcda2fc56209ecd217e64364a9f36bb72",
+  "size": 1072107520,
+  "sha256": "0298429a9b37cb8ed6a9e6de8bc977d32de80bbc9e652cec5a8552faac5a17f8",
+  "verified": true,
+  "objects": 959,
+  "verification_method": "platform_lfs_size_sha256",
+  "objects_checked_after_download": false
+}

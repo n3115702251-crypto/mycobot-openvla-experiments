@@ -1,0 +1,12 @@
+{
+  "repo": "jklrc/mycobot-openvla-adapters",
+  "repo_type": "model",
+  "shard": "model-0010.tar",
+  "commit": "40b003f3cec08ace6585af4a9b333ee2f451b8fc",
+  "size": 968929280,
+  "sha256": "356aab6ebdcf41b261e42fec952f9f8bcd7d38b9ac60c8a5bcf50ad66a88fdea",
+  "verified": true,
+  "objects": 4,
+  "verification_method": "platform_lfs_size_sha256",
+  "objects_checked_after_download": false
+}

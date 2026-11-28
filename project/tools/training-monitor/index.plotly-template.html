@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- PLOTLY_BUNDLE -->
+<title>OpenVLA 训练监控</title>
+<style>
+:root{color-scheme:dark;--ink:#f1f4f2;--muted:#a6b4af;--bg:#000;--paper:#000;--line:#272d2a;--accent:#76e8b1;--raw:#80a497;--warn:#ffbc72}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--paper);border-bottom:1px solid var(--line);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}header strong{font-size:19px}#link{font-size:13px;color:var(--muted)}#link.bad{color:var(--warn)}
+.shell{padding:14px 18px;display:grid;grid-template-columns:196px minmax(0,1fr);gap:16px}
+aside{align-self:start}h1,h2,h3,p{margin:0}aside h2{font-size:13px;margin:5px 8px 12px;color:var(--muted)}
+nav{display:grid;gap:5px}button,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:8px 11px;cursor:pointer}
+nav button{text-align:left;white-space:normal;overflow-wrap:anywhere}nav button[aria-current="page"]{color:var(--accent);border-color:var(--accent);font-weight:650}
+main{min-width:0}h1{font-size:clamp(23px,3vw,32px);letter-spacing:-.03em}h2{font-size:16px}.top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px}.phase{color:var(--accent);font-weight:650}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}.muted,small{color:var(--muted)}
+label{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}select{color:var(--ink);min-width:0;max-width:100%}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px}.metrics div{min-width:0}.metrics dt{color:var(--muted);font-size:12px}.metrics dd{margin:6px 0 0;font-size:20px;font-weight:650}
+#lossChart,#gpuChart{width:100%;min-width:0;display:block;margin-top:10px}#lossChart{height:clamp(340px,54vh,640px)}.chart-controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.chart-controls button{padding:6px 10px}.chart-controls input{accent-color:var(--accent)}#gpuChart{height:190px}.chartfoot{display:flex;justify-content:space-between;flex-wrap:wrap;margin-top:8px;gap:5px}.annotation{padding-top:10px;margin-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.checkpoints{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.checkpoint{border-radius:7px;background:var(--bg);padding:6px 10px;font-size:13px}
+@media(max-width:760px){.shell{grid-template-columns:1fr;padding:13px;gap:12px}nav{display:flex;overflow-x:auto}nav button{min-width:145px}#lossChart{height:clamp(275px,48vh,480px)}}
+</style>
+<header><strong>OpenVLA 训练监控</strong><span id="link" role="status">连接中</span></header>
+<div class="shell"><aside><h2>训练配置</h2><nav id="configs" aria-label="训练配置"></nav></aside>
+<main>
+<div class="top"><h1 id="title">训练记录</h1><span id="phase" class="phase"></span></div>
+<div class="panel top">
+<label for="segments">训练段 <select id="segments"></select></label>
+<button type="button" id="export">导出当前训练段 CSV</button>
+</div>
+<dl id="metrics" class="panel metrics"></dl>
+<section class="panel">
+<div class="top"><h2>本配置训练损失</h2><div class="chart-controls">
+<label for="range">范围 <select id="range"><option value="all">配置全程</option><option value="400">最近 400 步</option><option value="1200">最近 1200 步</option></select></label>
+<button id="zoomOut" type="button" aria-label="缩小横轴">X−</button><button id="zoomIn" type="button" aria-label="放大横轴">X＋</button><button id="yOut" type="button" aria-label="缩小纵轴">Y−</button><button id="yIn" type="button" aria-label="放大纵轴">Y＋</button><button id="resetPlot" type="button">恢复全程</button>
+</div></div>
+<div class="chart-controls chartfoot"><label for="validationSource">验证来源 <select id="validationSource"><option value="filtered30" selected>筛选后 30 条</option><option value="merged30">筛选前 30 条</option><option value="validation">原验证示范 15 条</option><option value="heldout15">留出示范抽样 15 条</option></select></label><label for="showRaw"><input id="showRaw" type="checkbox" checked>显示单步损失</label><small id="yDomain"></small></div>
+<div id="lossChart" aria-label="可缩放和拖动的损失曲线"></div>
+<div class="chartfoot"><small>细灰线 单步损失　绿线 200 步移动平均　虚线 检查点<span id="validationLegend" hidden>　橙点 验证损失</span></small><small id="segmentsLoaded"></small></div>
+<div class="chartfoot"><small>用 X、Y 按钮分别缩放，拖动画面平移。滚轮可围绕鼠标位置缩放。</small></div>
+<p class="annotation" id="dataset" hidden></p>
+<p class="annotation" id="runDescription" hidden></p>
+</section>
+<section class="panel"><h2>检查点</h2><div id="checkpoints" class="checkpoints"></div></section>
+<section class="panel">
+<div class="top"><h2>GPU 历史</h2><label for="gpuMetric">指标 <select id="gpuMetric"><option value="3">利用率 (%)</option><option value="4">显存占用 (GiB)</option><option value="6">温度 (°C)</option><option value="7">功耗 (W)</option></select></label></div>
+<div id="gpuChart" aria-label="可缩放和拖动的 GPU 历史曲线"></div>
+<small id="gpuNote">历史从监控开始采样。</small>
+</section>
+</main></div>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const num = (n,d=0) => Number.isFinite(n) ? n.toLocaleString("zh-CN",{maximumFractionDigits:d,minimumFractionDigits:d}) : "—";
+const time = t => Number.isFinite(t) ? new Date(t*1000).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",hour12:false}) : "—";
+const groups = [
+  ["retreat","退爪专项 · 25200 起训",/^mycobot-retreat-training-25200\//,"合爪 4%，开始抬手 6%，继续抬手 3%，通用池 49%。"],
+  ["lr5e4","学习率 5e-4",/^mycobot-(?:formal-clean-lr5e4|expert-filter-v2)/],
+  ["lr2e5","早期学习率 2e-5",/^mycobot-(?:mixed-180-rim|formal-(?:180-rim|clean-13200))/,"图表按累计更新次数显示。前 320 次是混合示范适配，此后接原主线第 1–12000 步。下拉菜单和 CSV 保留原始步号与实际学习率。"],
+  ["basic","基础抓放训练",/^mycobot-(?:front-high-160|transition-fix|placement-audit)/,"从上方选择训练段，查看该段的损失曲线。"],
+];
+const names={active:"训练中",saving:"正在保存或验证",saved:"保存完成",stale:"训练进程仍在，暂无新步数",interrupted:"目标检查点未验证",history:"历史记录"};
+let selected="", group="", payload=null, detection=0;
+function profile(id){
+  const run=id.split("/")[0];
+  return groups.find(entry=>entry[2].test(id)) || [run,run];
+}
+function setText(id,text){$(id).textContent=text;}
+function option(value,label){const el=document.createElement("option");el.value=value;el.textContent=label;return el;}
+function stat(label,value){
+  const el=document.createElement("div"),dt=document.createElement("dt"),dd=document.createElement("dd");
+  dt.textContent=label;dd.textContent=value;el.append(dt,dd);return el;
+}
+const historyCache=new Map();
+let plotGroup="",lossTracks=[],lossMarks=[],lossDomain=null,chartError=false;
+const datasetBoundary=()=>group==="lr5e4"?14400:null;
+const hiddenRecord=id=>id.startsWith("mycobot-front-high-v2/")||id.endsWith("/training-b24-initial.log");
+function chartOffset(id){
+  return profile(id)[0]==="lr2e5"&&!id.startsWith("mycobot-mixed-180-rim")?320:0;
+}
+function segmentLabel(id){
+  if(id.startsWith("mycobot-mixed-180-rim"))return "混合示范适配";
+  if(id.startsWith("mycobot-formal-180-rim"))return "原主线";
+  if(id.startsWith("mycobot-formal-clean-13200"))return "2e-5 续训";
+  if(id.startsWith("mycobot-front-high-160"))return "480 条示范抓放";
+  if(id.startsWith("mycobot-transition-fix"))return id.includes("report-error")?"抓起与搬运衔接（报告中断）":"抓起与搬运衔接";
+  if(id.startsWith("mycobot-placement-audit"))return "下放动作优化";
+  return "";
+}
+function joinTracks(parts){
+  const result=[];
+  for(const part of parts.sort((a,b)=>a.rows[0][0]-b.rows[0][0]||a.rows.at(-1)[0]-b.rows.at(-1)[0])){
+    const first=part.rows[0][0];
+    // Preserve independent trials if their step ranges overlap.
+    const tail=result.find(track=>track.at(-1)[0]<first);
+    if(tail)tail.push(...part.rows);
+    else result.push([...part.rows]);
+  }
+  return result.map(track=>{
+    let window=[],sum=0,previous=null;
+    return track.map(row=>{
+      const [step,loss]=row;
+      if(previous===null||step!==previous+1||(datasetBoundary()!==null&&step===datasetBoundary()+1)){window=[];sum=0;}
+      if(window.length===200)sum-=window.shift();
+      window.push(loss);sum+=loss;previous=step;
+      return [step,loss,sum/window.length];
+    });
+  });
+}
+function rebuildPlot(){
+  const data=payload;
+  if(!data?.current)return;
+  const local=data.series.filter(r=>group==="basic"?r.id===data.current.id:profile(r.id)[0]===group);
+  const parts=local.flatMap(item=>{
+    const record=historyCache.get(item.id)?.record;
+    if(!record)return [];
+    const offset=chartOffset(item.id);
+    if(!offset)return [record];
+    return [{...record,rows:record.rows.map(row=>[row[0]+offset,...row.slice(1)]),
+      checkpoints:record.checkpoints.map(cp=>({...cp,step:cp.step+offset}))}];
+  });
+  lossTracks=joinTracks(parts);
+  lossMarks=[...new Set(parts.flatMap(p=>p.checkpoints.map(cp=>cp.step)))].sort((a,b)=>a-b);
+  if(lossTracks.length){
+    const first=Math.min(...lossTracks.map(t=>t[0][0]));
+    const last=Math.max(...lossTracks.map(t=>t.at(-1)[0]));
+    lossDomain=[first,Math.max(first+1,last)];
+  }else{
+    lossDomain=null;
+  }
+  const plotted=lossDomain?num(lossDomain[0])+"–"+num(Math.max(...parts.map(p=>p.rows.at(-1)[0])))+" 步":"";
+  const details=group==="basic"?plotted:parts.length+"/"+local.length+" 段 · "+plotted;
+  setText("segmentsLoaded",details+(chartError?" · 部分历史暂未加载":"")+(lossTracks.length>1?" · 步数重叠的试验分线显示":""));
+  charts();
+}
+async function loadGroupHistory(data,revision){
+  const current=data.current;
+  if(!current)return;
+  const label=profile(current.id)[0];
+  const local=data.series.filter(r=>label==="basic"?r.id===current.id:profile(r.id)[0]===label);
+  const currentMeta=local.find(r=>r.id===current.id);
+  if(currentMeta)historyCache.set(current.id,{updated:currentMeta.updated,record:current});
+  const missing=local.filter(item=>item.id!==current.id&&historyCache.get(item.id)?.updated!==item.updated);
+  if(!missing.length){chartError=false;rebuildPlot();return;}
+  const results=await Promise.allSettled(missing.map(async item=>{
+    const res=await fetch("/api/status?series="+encodeURIComponent(item.id),{signal:AbortSignal.timeout(4300)});
+    if(!res.ok)throw Error("HTTP "+res.status);
+    const record=(await res.json()).current;
+    if(record?.id!==item.id)throw Error("Unexpected training segment");
+    return [item,record];
+  }));
+  if(revision!==detection||label!==group)return;
+  chartError=results.some(result=>result.status==="rejected");
+  for(const item of results){
+    if(item.status==="fulfilled"){
+      const [meta,record]=item.value;
+      historyCache.set(meta.id,{updated:meta.updated,record});
+    }
+  }
+  rebuildPlot();
+}
+
+const lossPlot=$("lossChart");
+const gpuPlot=$("gpuChart");
+const plotConfig={responsive:true,displaylogo:false,scrollZoom:true,doubleClick:false,
+  modeBarButtonsToRemove:["autoScale2d","resetScale2d","select2d","lasso2d"]};
+let ranges={x:null,y:null};
+let gpuRevision="";
+let viewRevision=0;
+let lossBound=false;
+let lossQueue=Promise.resolve();
+let gpuQueue=Promise.resolve();
+function axis(title,range){
+  return {title:{text:title,standoff:9},range:range?[...range]:undefined,
+    autorange:!range,showgrid:true,gridcolor:"#282f2c",zeroline:false,fixedrange:false,
+    tickfont:{color:"#becbc5"},spikecolor:"#616d67"};
+}
+function baseLayout(){
+  return {autosize:true,paper_bgcolor:"#000",plot_bgcolor:"#000",font:{color:"#e7f1eb",family:"system-ui, sans-serif",size:13},
+    dragmode:"pan",hovermode:"closest",showlegend:false,margin:{l:68,r:22,t:32,b:50},
+    hoverlabel:{bgcolor:"#17231e",bordercolor:"#416355",font:{color:"#fff"}}};
+}
+function plotSegment(track){
+  const x=[],raw=[],mean=[];
+  let last=null;
+  for(const [step,loss,average] of track){
+    if(last!==null&&step!==last+1){x.push(last+0.5);raw.push(null);mean.push(null);}
+    x.push(step);raw.push(loss);mean.push(average);last=step;
+  }
+  return {x,raw,mean};
+}
+function displayedValidation(){
+  return (payload?.validation_losses||[])
+    .filter(point=>profile(point.run+"/")[0]===group&&point.sample_set===$("validationSource").value)
+    .map(point=>({...point, x:point.step+chartOffset(point.run+"/")}))
+    .sort((a,b)=>a.x-b.x);
+}
+function initialRange(kind){
+  if(!lossDomain)return null;
+  const [first,last]=lossDomain;
+  if(kind==="x"){
+    const mode=$("range").value;
+    return [mode==="all"?first:Math.max(first,last-Number(mode)+1),last];
+  }
+  let min=Infinity,max=-Infinity;
+  const x=ranges.x||initialRange("x");
+  for(const track of lossTracks){
+    for(const row of track){
+      if(row[0]<x[0]||row[0]>x[1])continue;
+      min=Math.min(min,row[2]);max=Math.max(max,row[2]);
+    }
+  }
+  for(const point of displayedValidation()){
+    if(point.x<x[0]||point.x>x[1])continue;
+    min=Math.min(min,point.loss);max=Math.max(max,point.loss);
+  }
+  if(min===Infinity)return [0,1];
+  const pad=Math.max((max-min)*0.055,Math.abs(max)*0.005,0.0001);
+  return [Math.max(0,min-pad),max+pad];
+}
+function setRangeFromInteraction(event, name, key){
+  const range=event[name+".range"];
+  if(Array.isArray(range)&&range.length===2&&range.every(Number.isFinite)){
+    ranges[key]=[...range];return;
+  }
+  const min=event[name+".range[0]"],max=event[name+".range[1]"];
+  if(Number.isFinite(min)&&Number.isFinite(max))ranges[key]=[min,max];
+}
+function updateYLabel(){
+  setText("yDomain",ranges.y?"纵轴 "+ranges.y.map(value=>num(value,4)).join("–"):"");
+}
+function drawLoss(){
+  if(!lossTracks.length||!window.Plotly)return;
+  if(!ranges.x)ranges.x=initialRange("x");
+  if(!ranges.y)ranges.y=initialRange("y");
+  const key=plotGroup+":"+viewRevision;
+  const traces=[];
+  for(let i=0;i<lossTracks.length;i++){
+    const points=plotSegment(lossTracks[i]);
+    const base={type:"scatter",mode:"lines",x:points.x,connectgaps:false};
+    if($("showRaw").checked)traces.push({...base,y:points.raw,uid:"raw-"+i,name:"单步损失",
+      line:{color:"rgba(128,164,151,0.19)",width:0.7},hoverinfo:"skip"});
+    const customdata=group==="lr2e5"?points.x.map(step=>step>320?step-320:step):null;
+    traces.push({...base,y:points.mean,uid:"mean-"+i,name:"移动平均",customdata,line:{color:"#76e8b1",width:2},
+      hovertemplate:group==="lr2e5"?"累计 %{x:,} · 原日志 %{customdata:,} 步<br>平均损失 %{y:.5f}<extra></extra>":"%{x:,} 步<br>平均损失 %{y:.5f}<extra></extra>"});
+  }
+  const validation=displayedValidation();
+  $("validationLegend").hidden=!validation.length;
+  if(validation.length)traces.push({
+    type:"scatter",mode:"markers",uid:"validation-loss",name:"验证损失",
+    x:validation.map(point=>point.x),y:validation.map(point=>point.loss),
+    customdata:validation.map(point=>[point.step,point.frames,num(point.retreat_loss,4)]),
+    marker:{color:"#ffbc72",size:10,symbol:"diamond",line:{color:"#000",width:1}},
+    hovertemplate:"%{customdata[0]:,} 步<br>平均验证损失 %{y:.5f}<br>退爪损失 %{customdata[2]}<br>验证帧 %{customdata[1]}<extra></extra>"
+  });
+  const markers=lossMarks.map(step=>({type:"line",xref:"x",yref:"paper",x0:step,x1:step,y0:0,y1:1,
+    line:{color:"#66746f",width:1,dash:"dot"},layer:"below"}));
+  const boundary=group==="lr2e5"?320:datasetBoundary();
+  const annotations=[];
+  if(boundary!==null){
+    markers.push({type:"line",xref:"x",yref:"paper",x0:boundary,x1:boundary,y0:0,y1:1,line:{color:"#ffbc72",width:1}});
+    annotations.push({x:boundary,y:1,xref:"x",yref:"paper",xanchor:"left",yanchor:"top",xshift:5,yshift:-8,
+      text:group==="lr2e5"?"正式主线开始":"数据集调整",showarrow:false,font:{color:"#ffbc72",size:12}});
+  }
+  lossQueue=lossQueue.catch(()=>{}).then(async()=>{
+    if(key!==plotGroup+":"+viewRevision)return;
+    await Plotly.react(lossPlot,traces,{...baseLayout(),uirevision:key,xaxis:axis(group==="lr2e5"?"累计更新次数":"训练步数",ranges.x),
+      yaxis:axis("损失",ranges.y),shapes:markers,annotations},plotConfig);
+    if(!lossBound){
+      lossPlot.on("plotly_relayout",event=>{
+        setRangeFromInteraction(event,"xaxis","x");
+        setRangeFromInteraction(event,"yaxis","y");
+        updateYLabel();
+      });
+      lossBound=true;
+    }
+    updateYLabel();
+  });
+}
+function drawGpu(current){
+  if(!window.Plotly)return;
+  const selector=$("gpuMetric"),metric=Number(selector.value);
+  const title=selector.selectedOptions[0].textContent;
+  const revision=current.id+":"+metric;
+  gpuRevision=revision;
+  const x=[],y=[];
+  let previous=null;
+  for(const row of current.gpu_history){
+    if(previous!==null&&row[0]-previous>20){x.push(new Date((previous+1)*1000));y.push(null);}
+    const value=row[metric];
+    x.push(new Date(row[0]*1000));y.push(value===null?null:metric===4?value/1024:value);previous=row[0];
+  }
+  const layout={...baseLayout(),uirevision:revision,xaxis:{...axis("时间"),type:"date"},yaxis:axis(title),
+    margin:{l:65,r:20,t:20,b:47},annotations:x.length?[]:[{xref:"paper",yref:"paper",x:0.5,y:0.55,
+      text:"该训练段暂无 GPU 采样",showarrow:false,font:{color:"#a6b4af"}}]};
+  gpuQueue=gpuQueue.catch(()=>{}).then(()=>{
+    if(gpuRevision!==revision)return;
+    return Plotly.react(gpuPlot,[{type:"scatter",mode:"lines",x,y,connectgaps:false,line:{color:"#76e8b1",width:1.7},
+       hovertemplate:"%{x|%H:%M:%S}<br>%{y:.1f}<extra></extra>"}],layout,plotConfig);
+  });
+}
+function charts(){
+  if(!payload?.current)return;
+  drawLoss();drawGpu(payload.current);
+}
+function zoomAxis(key,factor){
+  const current=ranges[key];
+  if(!current)return;
+  const center=(current[0]+current[1])/2;
+  const half=(current[1]-current[0])*factor/2;
+  ranges[key]=[center-half,center+half];
+  viewRevision++;
+  drawLoss();
+}
+function resetPlot(){
+  ranges={x:null,y:null};viewRevision++;
+  $("range").value="all";drawLoss();
+}
+function render(data){
+  payload=data;
+  const c=data.current;
+  if(!c){setText("title","暂无训练记录");return;}
+  const [g,title,,description]=profile(c.id);
+  group=g;selected=c.id;
+  const viewKey=g==="basic"?c.id:g;
+  if(plotGroup!==viewKey){
+    plotGroup=viewKey;viewRevision++;ranges={x:null,y:null};lossTracks=[];lossMarks=[];lossDomain=null;chartError=false;$("range").value="all";
+  }
+  setText("title",title);
+  const navs=new Map();
+  for(const item of [...data.series].sort((a,b)=>b.updated-a.updated)){
+    const itemProfile=profile(item.id);
+    if(!navs.has(itemProfile[0]))navs.set(itemProfile[0],[itemProfile[1],item.id]);
+  }
+  $("configs").replaceChildren(...Array.from(navs,([id, [label,record]])=>{
+    const el=document.createElement("button");el.type="button";el.textContent=label;el.dataset.config=id;
+    if(id===group)el.setAttribute("aria-current","page");
+    el.onclick=()=>loadRecord(record);
+    return el;
+  }));
+  const local=data.series.filter(r=>profile(r.id)[0]===group);
+  $("segments").replaceChildren(...local.map(r=>option(r.id,[segmentLabel(r.id),num(r.first)+"–"+num(r.last)+" 步",time(r.updated)].filter(Boolean).join(" · "))));
+  $("segments").value=c.id;
+  const r=c.rows.at(-1), d=c.comparison;
+  setText("phase",names[c.phase]||"");
+  const delta=d&&d[2]>0 ? (r[5]-d[2])/d[2]*100:null;
+  $("metrics").replaceChildren(
+    stat("步数 / 本段目标",num(r[0])+(c.target?" / "+num(c.target):"")),
+    stat("单步损失",num(r[1],4)),stat("近 "+r[6]+" 步均值",num(r[5],4)),
+    stat("相对十分钟前",delta===null?"—":(delta>0?"+":"")+num(delta,2)+"%"),
+    stat("学习率",Number.isFinite(r[2])?r[2].toExponential():"—"),
+    stat("样本 / 秒",num(r[3],1)),stat("预计保存（北京）",c.eta?time(c.eta).split(" ").at(-1):"—"),
+    stat("GPU 利用率",c.gpu&&c.gpu.util!==null?num(c.gpu.util)+"%":"—"),
+    stat("显存 GiB",c.gpu&&c.gpu.memory!==null?num(c.gpu.memory/1024,1)+" / "+num(c.gpu.total/1024,1):"—"),
+    stat("GPU 温度 / 功耗",c.gpu?num(c.gpu.temp)+" °C / "+num(c.gpu.power)+" W":"—")
+  );
+  $("runDescription").hidden=!description;
+  if(description)setText("runDescription",description);
+  $("dataset").hidden=g!=="lr5e4";
+  if(g==="lr5e4")setText("dataset",r[0]>14400?"训练数据记录 · 14400 步后切换为筛选后的 v2 数据，当前为 1061 条；与调整前的损失结合数据版本比较。":"训练数据记录 · 14400 步后调整到筛选数据，调整前后均保留在本页的训练段中。");
+  $("checkpoints").replaceChildren(...c.checkpoints.map(p=>{
+    const el=document.createElement("span");el.className="checkpoint";el.textContent=num(p.step)+" · "+(p.verified?"已验证":"有权重");return el;
+  }));
+  if(!c.checkpoints.length)setText("checkpoints","本段无已记录的检查点");
+  setText("gpuNote",c.gpu_history.length?"已保存 "+num(c.gpu_history.length)+" 个采样点，间隔超过 20 秒的时段会断开。":"GPU 历史从监控上线开始记录；旧日志仍保留损失和吞吐。");
+  charts();
+}
+async function refresh(){
+  const revision=++detection;
+  try{
+    const res=await fetch("/api/status?series="+encodeURIComponent(selected),{signal:AbortSignal.timeout(4500)});
+    if(!res.ok)throw Error("HTTP "+res.status);
+    const data=await res.json();
+    if(revision!==detection)return;
+    data.series=data.series.filter(item=>!hiddenRecord(item.id));
+    if(data.current&&hiddenRecord(data.current.id)){
+      const fallback=data.series[0];
+      if(fallback){loadRecord(fallback.id);return;}
+      data.current=null;
+    }
+    render(data);
+    void loadGroupHistory(data,revision);
+    $("link").classList.remove("bad");
+    setText("link","已连接 · "+time(Date.now()/1000).split(" ").at(-1));
+  } catch {
+    if(revision!==detection)return;
+    $("link").classList.add("bad");
+    setText("link",payload?"连接中断 · 保留最后一次读数":"连接中断 · 请重新运行启动脚本");
+  }
+}
+function loadRecord(record){selected=record;refresh();}
+$("segments").onchange=e=>loadRecord(e.target.value);
+$("range").onchange=()=>{ranges.x=initialRange("x");viewRevision++;drawLoss();};
+$("gpuMetric").onchange=charts;$("showRaw").onchange=drawLoss;$("validationSource").onchange=drawLoss;
+$("zoomIn").onclick=()=>zoomAxis("x",0.65);
+$("zoomOut").onclick=()=>zoomAxis("x",1.55);
+$("yIn").onclick=()=>zoomAxis("y",0.65);
+$("yOut").onclick=()=>zoomAxis("y",1.55);
+$("resetPlot").onclick=resetPlot;
+$("export").onclick=()=>{
+  const c=payload?.current;if(!c)return;
+  const csv="step,loss,learning_rate,samples_per_second,peak_reserved_gib,rolling_mean,rolling_count\n"+c.rows.map(row=>row.join(",")).join("\n");
+  const url=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+  const a=document.createElement("a");a.href=url;a.download=c.id.replaceAll("/","-").replace(/\.log$/,"")+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+refresh();setInterval(refresh,5000);
+</script>
+</html>

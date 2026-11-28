@@ -25,13 +25,17 @@
 
 ## 恢复
 
+[固定版本恢复步骤](RESTORE.md)提供本次归档的提交号、命令和环境说明。
+
 在空间充足的新目录运行 Python 3.9 以上版本。
 
 ```bash
 python restore_archive.py --output /path/to/restored-vla-project
 ```
 
-可用 --kind dataset 或 --kind model 分别恢复。正式归档完成后，以发布清单中的 dataset 和 model 提交号替换默认 main，即可固定版本。下载分片后检查大小、SHA-256 和每个对象的内容哈希，再展开到原实验相对路径。
+可用 --kind dataset 或 --kind model 分别恢复。正式归档完成后，以发布清单中的 dataset 和 model 提交号替换默认 main，即可固定版本。恢复下载时检查分片大小、SHA-256 和内部对象哈希，再展开到原实验相对路径。归档上传阶段比对平台登记的文件大小和 LFS SHA-256，不执行全部文件回下载。
+
+恢复后合并 GitHub 中的源码和配置，例如在克隆本仓库后执行 `cp -a mycobot-openvla-experiments/project/. /path/to/restored-vla-project/`。补充的仪表盘 HTML 与环境截图见 `environment/supplemental-source-manifest.json`。
 
 恢复完成还需按依赖清单恢复 Python 环境，并从 OpenVLA 官方模型页下载 openvla-7b。数据 manifest 与模型 policy 里记录的旧绝对路径需要改为恢复位置。动作统计、相机矩阵、历史编码版本、对应的专家和训练脚本均应一起使用。
 

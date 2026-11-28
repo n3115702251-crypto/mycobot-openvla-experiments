@@ -15,573 +15,573 @@
     "content_bytes": 1073621921,
     "size": 1070202880,
     "sha256": "cac9b0a8c13555a0705395e803275ab1c8ae05b3755e084be59e74e252beb0fc",
-    "status": "staged"
+    "status": "verified"
   },
   {
     "name": "dataset-0003.tar",
     "repo": "dataset",
     "files": 5946,
     "content_bytes": 1073700408,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1066106880,
+    "sha256": "d70328fccbcff43ec9def34126dcf0037510b5b543953811e7a77324645589ec",
+    "status": "verified"
   },
   {
     "name": "dataset-0004.tar",
     "repo": "dataset",
     "files": 6894,
     "content_bytes": 1073690073,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064878080,
+    "sha256": "aac1a5386ec70e76c1ddf4c53c8a276b5e16d6b4b2bff07d9fe8ae6b87ec8b3c",
+    "status": "verified"
   },
   {
     "name": "dataset-0005.tar",
     "repo": "dataset",
     "files": 6881,
     "content_bytes": 1073706223,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064919040,
+    "sha256": "8abc7b5131e577fb4ae8c62911b02855a0ed541a871707c8d34337b799f99968",
+    "status": "verified"
   },
   {
     "name": "dataset-0006.tar",
     "repo": "dataset",
     "files": 6872,
     "content_bytes": 1073741610,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064939520,
+    "sha256": "e1b3cdaff73f6ea819b2dd671abd7285e0887fefa3aba2fa9cde84095e95625f",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0007.tar",
     "repo": "dataset",
     "files": 6884,
     "content_bytes": 1073597569,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064755200,
+    "sha256": "41292eaf5ebcc8c97eca9b93d53e0577a559d88924ef7f9e042257c729dd9049",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0008.tar",
     "repo": "dataset",
     "files": 6880,
     "content_bytes": 1073658007,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064847360,
+    "sha256": "f925b57909c45f89c8edb481ddbe39b0ae7a7887519d48f1c8c956d850395cd5",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0009.tar",
     "repo": "dataset",
     "files": 6904,
     "content_bytes": 1073599265,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064775680,
+    "sha256": "52068f96ddcc5e93e370cb42c42765b85d5fe9b16c333f2474e34893312bc1f2",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0010.tar",
     "repo": "dataset",
     "files": 5284,
     "content_bytes": 1073346994,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1066598400,
+    "sha256": "3a1562accaabf9802fe853dbbe0a2510949a59068a7b8b18ce51b4805a4cc54b",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0011.tar",
     "repo": "dataset",
     "files": 6654,
     "content_bytes": 1073605854,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1065093120,
+    "sha256": "1cc702d8a31e7e957d0579488e94d546e109c754960a8a2c8306fc1142fc9563",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0012.tar",
     "repo": "dataset",
     "files": 6573,
     "content_bytes": 1073666236,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1065246720,
+    "sha256": "ccf69f75539872d0175412106563d615f57773de6e182ab7ab73c0a67c12578a",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0013.tar",
     "repo": "dataset",
     "files": 4882,
     "content_bytes": 1073635818,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1067376640,
+    "sha256": "75720ac254390e63e2d51ab4e22d980883928b05be79503f3fa79df291029edb",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0014.tar",
     "repo": "dataset",
     "files": 6235,
     "content_bytes": 1073326123,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1065359360,
+    "sha256": "3affb07ef021e2fbe453d209da2b74eceb62c0a9646de465343ed999a129b373",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0015.tar",
     "repo": "dataset",
     "files": 17731,
     "content_bytes": 1073725968,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1050982400,
+    "sha256": "d568752547a4180c062e952d64f51f1151a9ea45604582a02fa4864de2d840a7",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0016.tar",
     "repo": "dataset",
     "files": 8643,
     "content_bytes": 1073601949,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1062533120,
+    "sha256": "17d0a0164d854f066c580abb81c206393c70e0962916af12ecb1fc7545126315",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0017.tar",
     "repo": "dataset",
     "files": 6929,
     "content_bytes": 1073655190,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1064796160,
+    "sha256": "7d0067b0d7684aad68ca052ee712254b08956636dd7ccf876b86393271614ce0",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0018.tar",
     "repo": "dataset",
     "files": 4164,
     "content_bytes": 1073463407,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1068124160,
+    "sha256": "79486b5191e143c6ff240f37ac667955fa75394796f9a1022022caa00f47d983",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0019.tar",
     "repo": "dataset",
     "files": 919,
     "content_bytes": 1073355485,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072189440,
+    "sha256": "cbd8ffa6fc7b59cd0ef0c53f28365f9e687c66d1d5c548746358e28a944c4539",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0020.tar",
     "repo": "dataset",
     "files": 928,
     "content_bytes": 1073488738,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072302080,
+    "sha256": "db89c16e55fa87810abbea08bf4dfb0b499bb31e412cc87e221739a1aae836d7",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0021.tar",
     "repo": "dataset",
     "files": 944,
     "content_bytes": 1072784929,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071585280,
+    "sha256": "6625229cccbf02ea2c388e6d3e146a5429c69b2845a816be516c086136a8de66",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0022.tar",
     "repo": "dataset",
     "files": 958,
     "content_bytes": 1073138863,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071912960,
+    "sha256": "b748b4480d204dfdacf36d132b156ed4381a1812d48619603a6ad3ae98cc83ca",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0023.tar",
     "repo": "dataset",
     "files": 941,
     "content_bytes": 1073525291,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072322560,
+    "sha256": "bb8473683390eec03cfc661f58fa4dd995fa0906cbb5ccd4264e4d60b9210125",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0024.tar",
     "repo": "dataset",
     "files": 921,
     "content_bytes": 1072944966,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071779840,
+    "sha256": "b8be677bba90a2b0fe3476632e4cd92024b66f5d192d9e003c5b2c01186c0b8b",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0025.tar",
     "repo": "dataset",
     "files": 959,
     "content_bytes": 1073330464,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072107520,
+    "sha256": "0298429a9b37cb8ed6a9e6de8bc977d32de80bbc9e652cec5a8552faac5a17f8",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0026.tar",
     "repo": "dataset",
     "files": 924,
     "content_bytes": 1073534491,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072353280,
+    "sha256": "d59e451d01dff41dd0226105c70d5c84b055113b3b7bc9bfca3053d135c26436",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0027.tar",
     "repo": "dataset",
     "files": 966,
     "content_bytes": 1073599376,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072373760,
+    "sha256": "ffab3e51cd5441b31e13ed318ccd9b48db963d734494519c2915f43dd712af73",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0028.tar",
     "repo": "dataset",
     "files": 937,
     "content_bytes": 1072815622,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071626240,
+    "sha256": "137dcb9b53a9339d8dcaeba37c610ecb1175e338a364d8648ce4634cf6c53d0d",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0029.tar",
     "repo": "dataset",
     "files": 941,
     "content_bytes": 1073694952,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072496640,
+    "sha256": "7bd96938c4eb9fc572ceb8d97385aff9d3c7df13f1ca94103d3eb993991615c6",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0030.tar",
     "repo": "dataset",
     "files": 925,
     "content_bytes": 1072927680,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071749120,
+    "sha256": "3a976756f8aa9eae535f03a1874216caee44ef92a2530ff512f0552fe53d7226",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0031.tar",
     "repo": "dataset",
     "files": 945,
     "content_bytes": 1073650168,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072445440,
+    "sha256": "3744b8af8e92b1dd6055701d47d9223933328e98e97e25b6919183147e5a4226",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0032.tar",
     "repo": "dataset",
     "files": 928,
     "content_bytes": 1073275004,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072097280,
+    "sha256": "fba7c2f9f402b3963b65eb1073dd9c9e99a5f2a69aece79475034f587955d57d",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0033.tar",
     "repo": "dataset",
     "files": 926,
     "content_bytes": 1073428862,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072261120,
+    "sha256": "6571710f8f7abc87668b8194d0888b941f693e554ada9f82a6271cbdedb8bdc9",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0034.tar",
     "repo": "dataset",
     "files": 959,
     "content_bytes": 1073447335,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072209920,
+    "sha256": "9fee5566fbd410011cea6e9f74f39a4506878a6e5e12a8c0ef4ec6532c0a551d",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0035.tar",
     "repo": "dataset",
     "files": 913,
     "content_bytes": 1073080590,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071923200,
+    "sha256": "d7975db34e23cdfe6fe7785f35d95db6b46a252f58fbe12804325812c9979327",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0036.tar",
     "repo": "dataset",
     "files": 948,
     "content_bytes": 1072605919,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071400960,
+    "sha256": "b77705281bdfccc2a6564c388618c724b159787f4fabe21314fec65db96abc1d",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0037.tar",
     "repo": "dataset",
     "files": 923,
     "content_bytes": 1072965411,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1071790080,
+    "sha256": "8a494a77f92f45fac24d167a41af4687bf1ab4615a7b611e91d2c417cf0e2ac1",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0038.tar",
     "repo": "dataset",
     "files": 1943,
     "content_bytes": 1002128418,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 999659520,
+    "sha256": "dc26b35675b4a5b65b49f14b240d0ee640e0eb4fc1ba86fa77a43ea709342824",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0039.tar",
     "repo": "dataset",
     "files": 2869,
     "content_bytes": 1073172879,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1069506560,
+    "sha256": "0fdd71e6333a40e1871216e189a30f3375b84725491a2616477c36d2c8675dfa",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0040.tar",
     "repo": "dataset",
     "files": 947,
     "content_bytes": 1073474853,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072271360,
+    "sha256": "5858022abd536e46dd7054316b60b2addaa29e461b4ebc79e61ed92062873fbf",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0041.tar",
     "repo": "dataset",
     "files": 924,
     "content_bytes": 1073275103,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1072097280,
+    "sha256": "6603955886fbeab4da518f9ecc77a30524113fba2f34b6a90acf9244c0f2dc21",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0042.tar",
     "repo": "dataset",
     "files": 8354,
     "content_bytes": 1073703674,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1063034880,
+    "sha256": "3e7b68a3f9df227de5e269b702933ee081ffc62d09fa42c43b663904f1851e44",
+    "status": "metadata_verified"
   },
   {
     "name": "dataset-0043.tar",
     "repo": "dataset",
     "files": 461,
     "content_bytes": 18707668,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 18124800,
+    "sha256": "04b56dcd47be7aded57178889d2f442613726ac29a96f3a06d9260dd69f5a1ac",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0001.tar",
     "repo": "model",
     "files": 14,
     "content_bytes": 971313972,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 971304960,
+    "sha256": "f1a034026174c2f22d1f834e9381aff1360a6d474d0fdc7b6a8e5ec4098d655c",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0002.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968927314,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "181838a6f8be1a8d5c4ee8ee5c2273c17d0fa2ced41a58b50af93b8103a91db3",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0003.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968927314,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "83c8ab0e473f665ebdbf5820a351912046dfb34d59fabd33c00cc33a14c37a99",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0004.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968927314,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "2599cd3dca021d897488dfbf1a56ce1b986b183e9159244976c4cdee455f1db8",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0005.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "eacde8a089bda79d2af937211fe870389cb909a2279b2567a225dfd6bdcb0255",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0006.tar",
     "repo": "model",
     "files": 5,
     "content_bytes": 922121034,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 922122240,
+    "sha256": "d93380c32ca4f9f46ee9b98776427f40a7861c7de6585f863012baa3db0dc8a8",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0007.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 922118025,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 922122240,
+    "sha256": "344ccbfc089f37678c5b9052901b665d25a14396c0738e88eb28535ed47527d8",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0008.tar",
     "repo": "model",
     "files": 5,
     "content_bytes": 968931450,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "89e47f0913a03bec8ea2faab5e2ab269e600d34a03dea6acf61152df5443ba85",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0009.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968927314,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "76790b6b4dd7efd029fda3b17b6ef1f99235bd77df76e8ef809f33eec1eec335",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0010.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968927314,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "356aab6ebdcf41b261e42fec952f9f8bcd7d38b9ac60c8a5bcf50ad66a88fdea",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0011.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "728f30aae4c2c78dd43a5aef34ecf8705ef4ebb207fa8a59edeebdd4588463c1",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0012.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968928447,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "844fcf25eb9f057c8182beb2692843de8ed6ab417c49a99d200fecb0207856e8",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0013.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "ba2639bbcb14fb0359d991a0054b24dc191e421d1e936b8001ec1d9b4eb8f896",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0014.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "405cdb7f61b0514318d7ac0eb693bd65510143cdbdb085918d666183e573e5e8",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0015.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968925406,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "4a18d30559e1cbf7352d2024e3348e7fd30b8757bd215b2790df2647383db415",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0016.tar",
     "repo": "model",
     "files": 4,
     "content_bytes": 968928408,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "e0e53a558dad4fbdde8b4d4813833c01ac582a3844c88a3668e7de6d318f12f9",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0017.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "46157e26fe7f497ec8f0f85a03fa125174854cb822e8620ce64d183d4f0750e2",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0018.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "baacd71965900b2f1ea3a58bac29a0ee63e940499aa884779f9110215b1e5550",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0019.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968925463,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "eec299eca494783f0e7c878cd960bc0646c40b5373d892ffe18bb13fea5344db",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0020.tar",
     "repo": "model",
     "files": 3,
     "content_bytes": 968924305,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "de00ceb98ecc91d3c9f22dda2f3c3254780c2f4d83ef649dc4a4aac7a85b2e79",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0021.tar",
     "repo": "model",
     "files": 5,
     "content_bytes": 922122192,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 922122240,
+    "sha256": "16fc04ef0974d4108bdb7939d01ec29dafe3ffc518833e34afd0d48a03f8e822",
+    "status": "metadata_verified"
   },
   {
     "name": "model-0022.tar",
     "repo": "model",
     "files": 2,
     "content_bytes": 968921296,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 968929280,
+    "sha256": "104c3f2f050c63aa9aa176215c93d7016900ae2c4ce69cd5ba10fbe0edd3fc23",
+    "status": "metadata_verified"
   }
 ]

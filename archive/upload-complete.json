@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "verification_mode": "platform_size_sha256_without_full_redownload",
+  "repos": {
+    "dataset": "jklrc/mycobot-openvla-experiments",
+    "model": "jklrc/mycobot-openvla-adapters"
+  },
+  "shards": 65
+}

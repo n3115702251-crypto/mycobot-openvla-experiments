@@ -1,0 +1,47 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "requires": "All 65 uploaded shards matched against official platform file size and LFS SHA-256; image decoding verified; manifests published before cleanup",
+  "groups": {
+    "verified_archive_original": {
+      "files": 152457,
+      "bytes": 65865362295
+    },
+    "rebuildable_rlds": {
+      "files": 309,
+      "bytes": 27801660958
+    },
+    "installed_package_download": {
+      "files": 4,
+      "bytes": 13263557222
+    },
+    "nonselected_training_state": {
+      "files": 64,
+      "bytes": 16626880380
+    },
+    "rebuildable_smoke_rlds": {
+      "files": 12,
+      "bytes": 6293236
+    },
+    "unretained_one_step_probe": {
+      "files": 3,
+      "bytes": 922184786
+    },
+    "rebuildable_render_cache": {
+      "files": 184,
+      "bytes": 384531535
+    }
+  },
+  "bytes": 124870470412,
+  "preserve": [
+    "envs",
+    "models",
+    "assets",
+    "materials/source",
+    "configs",
+    "tools",
+    "logs",
+    "small run metadata",
+    "unarchived source evidence"
+  ],
+  "verification_change": "User clarified on 2026-11-28: no full redownload during upload verification"
+}
