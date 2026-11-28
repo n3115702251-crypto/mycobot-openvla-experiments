@@ -16,7 +16,7 @@
 在全新的目录运行；不要先把代码复制进恢复目标，以免与待恢复文件冲突。
 
 ~~~bash
-git clone --depth 1 --branch archive-20261129 https://github.com/n3115702251-crypto/mycobot-openvla-experiments.git /root/autodl-tmp/mycobot-openvla-archive
+git -c http.version=HTTP/1.1 clone --depth 1 --branch archive-20261129 https://github.com/n3115702251-crypto/mycobot-openvla-experiments.git /root/autodl-tmp/mycobot-openvla-archive
 python /root/autodl-tmp/mycobot-openvla-archive/restore_archive.py \
   --output /root/autodl-tmp/vla-restored \
   --dataset-revision 0f7cc4257c5176c25035ad93d99d8177319f7c66 \
