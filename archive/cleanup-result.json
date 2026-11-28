@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "deleted_files": 153033,
+  "logical_bytes_removed": 124870470412,
+  "free_bytes_before": 20621053952,
+  "free_bytes_after": 130571362304,
+  "actual_freed_bytes": 109950308352,
+  "retained": [
+    "Isaac Sim",
+    "OpenVLA Python environment",
+    "OpenVLA-7B",
+    "robot assets",
+    "source and configuration",
+    "small metrics and logs",
+    "unarchived evidence"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETE",
+  "date": "2026-11-29",
+  "github_tag": "archive-20261129",
+  "hf_repositories": {
+    "dataset": {
+      "repo": "jklrc/mycobot-openvla-experiments",
+      "commit": "0f7cc4257c5176c25035ad93d99d8177319f7c66"
+    },
+    "model": {
+      "repo": "jklrc/mycobot-openvla-adapters",
+      "commit": "2f7874f0d996d9674676edeb4b8478dbb6b2b2fc"
+    }
+  },
+  "shards": 65,
+  "formal_adapters": 41,
+  "recoverable_training_states": 3,
+  "integrity_method": "Platform file size and LFS SHA-256; git blob hashes for small metadata",
+  "full_redownload_performed_after_user_clarification": false,
+  "server_cleanup": {
+    "status": "COMPLETE",
+    "deleted_files": 153033,
+    "logical_bytes_removed": 124870470412,
+    "free_bytes_before": 20621053952,
+    "free_bytes_after": 130571362304,
+    "actual_freed_bytes": 109950308352,
+    "retained": [
+      "Isaac Sim",
+      "OpenVLA Python environment",
+      "OpenVLA-7B",
+      "robot assets",
+      "source and configuration",
+      "small metrics and logs",
+      "unarchived evidence"
+    ]
+  },
+  "retained_environment": "archive/retained-environment-verification.json",
+  "report": {
+    "path": "docs/OpenVLA-experiment-report.docx",
+    "sha256": "d14c003f1914c398e4fa7bc66aac62696fed1e19ebd3416d50e43169055e3623",
+    "pages": 5,
+    "rendered_and_visually_checked": true
+  }
+}

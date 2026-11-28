@@ -16,7 +16,7 @@ def publish():
  subprocess.run([PY,str(ROOT/"launch-github.py")],check=True)
 def copy_evidence():
  dest=ROOT/"github"/"archive";dest.mkdir(exist_ok=True)
- for name in ["summary.json","cleanup-plan-summary.json","image-decoding-verified.json","upload-complete.json","archive-complete.json","cleanup-result.json","restore-smoke-test.json","platform-metadata-verification.json"]:
+ for name in ["summary.json","cleanup-plan-summary.json","image-decoding-verified.json","upload-complete.json","archive-complete.json","cleanup-result.json","restore-smoke-test.json","platform-metadata-verification.json","retained-environment-verification.json"]:
   p=ROOT/name
   if p.is_file():shutil.copyfile(p,dest/name)
  for name in ["cleanup-plan.jsonl","cleanup-receipts.jsonl"]:
@@ -28,7 +28,7 @@ def copy_evidence():
  for name in ["prepare-cleanup.py","finalize-archive.py","archive.py","launch-upload.py","direct-upload.py","extend-cleanup.py","status.py","verify-platform-metadata.py"]:
   shutil.copyfile(ROOT/name,dest/name)
  docs=ROOT/"github"/"docs";docs.mkdir(exist_ok=True)
- shutil.copyfile(ROOT/"experiment-report.docx",docs/"OpenVLA-experiment-report-20261128.docx")
+ shutil.copyfile(ROOT/"experiment-report.docx",docs/"OpenVLA-experiment-report.docx")
 def run():
  log("WAITING_FOR_ALL_UPLOAD_VERIFICATIONS")
  while not (ROOT/"upload-complete.json").is_file():

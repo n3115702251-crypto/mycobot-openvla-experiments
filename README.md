@@ -4,7 +4,7 @@
 
 归档进度以 [验收记录](archive/archive-complete.json) 和 [清理结果](archive/cleanup-result.json) 为准；对应文件尚未发布时，该步骤仍未完成。
 
-[下载实验总结 Word 文档](docs/OpenVLA-experiment-report-20261128.docx)
+[下载实验总结 Word 文档](docs/OpenVLA-experiment-report.docx)
 
 ## 结果
 
