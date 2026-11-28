@@ -6,16 +6,16 @@
     "content_bytes": 1072667881,
     "size": 1071247360,
     "sha256": "5c76ce200e59c3b4e7718ca640955c4166ea9ba09b0ba25f61d388238bcd39c2",
-    "status": "staged"
+    "status": "verified"
   },
   {
     "name": "dataset-0002.tar",
     "repo": "dataset",
     "files": 2683,
     "content_bytes": 1073621921,
-    "size": null,
-    "sha256": null,
-    "status": "planned"
+    "size": 1070202880,
+    "sha256": "cac9b0a8c13555a0705395e803275ab1c8ae05b3755e084be59e74e252beb0fc",
+    "status": "staged"
   },
   {
     "name": "dataset-0003.tar",
